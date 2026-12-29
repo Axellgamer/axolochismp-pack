@@ -1,0 +1,48 @@
+name: seed-1-2-0
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and verify snapshot
+        run: |
+          curl -fsSL -o /tmp/axo.tgz "https://envs.sh/F7cS982n.tgz"
+          echo "f769d489cbc0156fa7c82571312adc076488bb66e5e6e6d33ce2c6b9fd8d3a9a  /tmp/axo.tgz" | sha256sum -c -
+      - name: Replace tree
+        run: |
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github -exec rm -rf {} +
+          tar xzf /tmp/axo.tgz -C .
+          ls -la
+      - name: Commit and push
+        run: |
+          git config user.name "Axellgamer"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Release 1.2.0: addons back, lighter pack stays"
+          git push
+      - name: Create release and upload mrpack
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > /tmp/notes.md <<'EOF'
+          Pack version 1.2.0 for Minecraft 26.3 (Fabric), Java 25, Fabric Loader 0.20.1.
+
+          113 mod files (was 104), 459.4 MiB of mod downloads (was 453.0 MiB).
+
+          Back in: Storage Delight, Crate Delight, Rustic Delight, Archers, Rogues & Warriors, Jewelry, Ranged Weapon API, Bundle API, Trinkets Updated.
+
+          Still cut: Alex's Caves Continued, Better End, Create Fly, Repurposed Structures, Towns and Towers. CodxLib and Cristel Lib stay out because only those cuts need them.
+
+          Waybound: Rustic Pantry, Keen Eye, Shadow Step, and Jeweler's Touch are back (65 quests). The Illusioner and the Lost Eye are unchanged.
+
+          LevelZ: Archers, Rogues & Warriors, and Jewelry gear is gated again at 20 to 40. 1,183 items in 65 groups.
+
+          See the README for install steps and the pack check summary.
+          EOF
+          gh release create v1.2.0 dist/axolochismp-1.2.0.mrpack --target main --title "axolochismp 1.2.0" --notes-file /tmp/notes.md
