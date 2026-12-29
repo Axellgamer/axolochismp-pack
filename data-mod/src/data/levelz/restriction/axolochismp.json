@@ -43,7 +43,6 @@
    "endrem:evil_eye",
    "endrem:exotic_eye",
    "endrem:guardian_eye",
-   "endrem:lost_eye",
    "endrem:magical_eye",
    "endrem:nether_eye",
    "endrem:old_eye",
@@ -61,17 +60,6 @@
   "items": [
    "medievalweapons:long_bow",
    "medievalweapons:recurve_bow"
-  ]
- },
- "archery_20_spell_gear": {
-  "replace": false,
-  "skills": {
-   "archery": 20
-  },
-  "items": [
-   "archers:large_quiver",
-   "archers:medium_quiver",
-   "archers:small_quiver"
   ]
  },
  "defense_20_epic_knights": {
@@ -208,14 +196,6 @@
    "defense": 20
   },
   "items": [
-   "archers:archer_armor_chest",
-   "archers:archer_armor_feet",
-   "archers:archer_armor_head",
-   "archers:archer_armor_legs",
-   "archers:ranger_armor_chest",
-   "archers:ranger_armor_feet",
-   "archers:ranger_armor_head",
-   "archers:ranger_armor_legs",
    "paladins:crusader_armor_chest",
    "paladins:crusader_armor_feet",
    "paladins:crusader_armor_head",
@@ -232,22 +212,6 @@
    "paladins:prior_robe_feet",
    "paladins:prior_robe_head",
    "paladins:prior_robe_legs",
-   "rogues:assassin_armor_chest",
-   "rogues:assassin_armor_feet",
-   "rogues:assassin_armor_head",
-   "rogues:assassin_armor_legs",
-   "rogues:berserker_armor_chest",
-   "rogues:berserker_armor_feet",
-   "rogues:berserker_armor_head",
-   "rogues:berserker_armor_legs",
-   "rogues:rogue_armor_chest",
-   "rogues:rogue_armor_feet",
-   "rogues:rogue_armor_head",
-   "rogues:rogue_armor_legs",
-   "rogues:warrior_armor_chest",
-   "rogues:warrior_armor_feet",
-   "rogues:warrior_armor_head",
-   "rogues:warrior_armor_legs",
    "wizards:arcane_robe_chest",
    "wizards:arcane_robe_feet",
    "wizards:arcane_robe_head",
@@ -264,6 +228,15 @@
    "wizards:wizard_robe_feet",
    "wizards:wizard_robe_head",
    "wizards:wizard_robe_legs"
+  ]
+ },
+ "magic_20_eye_ledger_boss": {
+  "replace": false,
+  "skills": {
+   "magic": 20
+  },
+  "items": [
+   "endrem:lost_eye"
   ]
  },
  "magic_20_medievalweapons": {
@@ -541,24 +514,6 @@
    "medievalweapons:wooden_small_axe"
   ]
  },
- "archery_25_spell_gear": {
-  "replace": false,
-  "skills": {
-   "archery": 25
-  },
-  "items": [
-   "archers:auto_fire_hook",
-   "archers:composite_longbow",
-   "archers:crystal_longbow",
-   "archers:crystal_shortbow",
-   "archers:heavy_crossbow",
-   "archers:mechanic_shortbow",
-   "archers:rapid_crossbow",
-   "archers:royal_longbow",
-   "archers:spell_book_archer",
-   "archers:spell_scroll_archer"
-  ]
- },
  "defense_25_epic_knights": {
   "replace": false,
   "skills": {
@@ -695,32 +650,6 @@
    "paladins:iron_kite_shield"
   ]
  },
- "magic_25_jewelry": {
-  "replace": false,
-  "skills": {
-   "magic": 25
-  },
-  "items": [
-   "jewelry:citrine_necklace",
-   "jewelry:citrine_ring",
-   "jewelry:copper_ring",
-   "jewelry:diamond_necklace",
-   "jewelry:diamond_ring",
-   "jewelry:emerald_necklace",
-   "jewelry:gold_ring",
-   "jewelry:iron_ring",
-   "jewelry:jade_necklace",
-   "jewelry:jade_ring",
-   "jewelry:ruby_necklace",
-   "jewelry:ruby_ring",
-   "jewelry:sapphire_necklace",
-   "jewelry:sapphire_ring",
-   "jewelry:tanzanite_necklace",
-   "jewelry:tanzanite_ring",
-   "jewelry:topaz_necklace",
-   "jewelry:topaz_ring"
-  ]
- },
  "magic_25_runes": {
   "replace": false,
   "skills": {
@@ -752,10 +681,6 @@
    "paladins:spell_book_priest",
    "paladins:spell_scroll_paladin",
    "paladins:spell_scroll_priest",
-   "rogues:spell_book_rogue",
-   "rogues:spell_book_warrior",
-   "rogues:spell_scroll_rogue",
-   "rogues:spell_scroll_warrior",
    "wizards:spell_book_arcane",
    "wizards:spell_book_fire",
    "wizards:spell_book_frost",
@@ -866,10 +791,6 @@
    "melee": 25
   },
   "items": [
-   "archers:diamond_spear",
-   "archers:flint_spear",
-   "archers:golden_spear",
-   "archers:iron_spear",
    "paladins:diamond_claymore",
    "paladins:diamond_great_hammer",
    "paladins:diamond_mace",
@@ -881,38 +802,7 @@
    "paladins:iron_mace",
    "paladins:stone_claymore",
    "paladins:stone_great_hammer",
-   "paladins:wooden_great_hammer",
-   "rogues:diamond_dagger",
-   "rogues:diamond_double_axe",
-   "rogues:diamond_glaive",
-   "rogues:diamond_sickle",
-   "rogues:flint_dagger",
-   "rogues:golden_dagger",
-   "rogues:golden_double_axe",
-   "rogues:golden_glaive",
-   "rogues:golden_sickle",
-   "rogues:iron_dagger",
-   "rogues:iron_double_axe",
-   "rogues:iron_glaive",
-   "rogues:iron_sickle",
-   "rogues:stone_double_axe"
-  ]
- },
- "archery_30_spell_gear": {
-  "replace": false,
-  "skills": {
-   "archery": 30
-  },
-  "items": [
-   "archers:aether_heavy_crossbow",
-   "archers:aether_longbow",
-   "archers:aether_rapid_crossbow",
-   "archers:netherite_heavy_crossbow",
-   "archers:netherite_longbow",
-   "archers:netherite_rapid_crossbow",
-   "archers:netherite_shortbow",
-   "archers:ruby_heavy_crossbow",
-   "archers:ruby_rapid_crossbow"
+   "paladins:wooden_great_hammer"
   ]
  },
  "defense_30_epic_knights": {
@@ -1035,10 +925,6 @@
    "melee": 30
   },
   "items": [
-   "archers:aeternium_spear",
-   "archers:aether_spear",
-   "archers:netherite_spear",
-   "archers:ruby_spear",
    "paladins:aeternium_claymore",
    "paladins:aeternium_great_hammer",
    "paladins:aeternium_mace",
@@ -1050,23 +936,7 @@
    "paladins:netherite_mace",
    "paladins:ruby_claymore",
    "paladins:ruby_great_hammer",
-   "paladins:ruby_mace",
-   "rogues:aeternium_dagger",
-   "rogues:aeternium_double_axe",
-   "rogues:aeternium_glaive",
-   "rogues:aeternium_sickle",
-   "rogues:aether_dagger",
-   "rogues:aether_double_axe",
-   "rogues:aether_glaive",
-   "rogues:aether_sickle",
-   "rogues:netherite_dagger",
-   "rogues:netherite_double_axe",
-   "rogues:netherite_glaive",
-   "rogues:netherite_sickle",
-   "rogues:ruby_dagger",
-   "rogues:ruby_double_axe",
-   "rogues:ruby_glaive",
-   "rogues:ruby_sickle"
+   "paladins:ruby_mace"
   ]
  },
  "defense_35_epic_knights": {
@@ -1103,46 +973,6 @@
    "adventurez:gilded_netherite_chestplate",
    "adventurez:gilded_netherite_helmet",
    "adventurez:gilded_netherite_leggings"
-  ]
- },
- "magic_35_jewelry": {
-  "replace": false,
-  "skills": {
-   "magic": 35
-  },
-  "items": [
-   "jewelry:netherite_citrine_necklace",
-   "jewelry:netherite_citrine_ring",
-   "jewelry:netherite_jade_necklace",
-   "jewelry:netherite_jade_ring",
-   "jewelry:netherite_ruby_necklace",
-   "jewelry:netherite_ruby_ring",
-   "jewelry:netherite_sapphire_necklace",
-   "jewelry:netherite_sapphire_ring",
-   "jewelry:netherite_tanzanite_necklace",
-   "jewelry:netherite_tanzanite_ring",
-   "jewelry:netherite_topaz_necklace",
-   "jewelry:netherite_topaz_ring",
-   "jewelry:unique_arcane_necklace",
-   "jewelry:unique_arcane_ring",
-   "jewelry:unique_archer_necklace",
-   "jewelry:unique_archer_ring",
-   "jewelry:unique_attack_necklace",
-   "jewelry:unique_attack_ring",
-   "jewelry:unique_crit_necklace",
-   "jewelry:unique_crit_ring",
-   "jewelry:unique_dex_necklace",
-   "jewelry:unique_dex_ring",
-   "jewelry:unique_fire_necklace",
-   "jewelry:unique_fire_ring",
-   "jewelry:unique_frost_necklace",
-   "jewelry:unique_frost_ring",
-   "jewelry:unique_healing_necklace",
-   "jewelry:unique_healing_ring",
-   "jewelry:unique_spell_necklace",
-   "jewelry:unique_spell_ring",
-   "jewelry:unique_tank_necklace",
-   "jewelry:unique_tank_ring"
   ]
  },
  "melee_35_gilded_netherite": {
@@ -1184,10 +1014,6 @@
    "defense": 40
   },
   "items": [
-   "archers:netherite_ranger_armor_chest",
-   "archers:netherite_ranger_armor_feet",
-   "archers:netherite_ranger_armor_head",
-   "archers:netherite_ranger_armor_legs",
    "paladins:netherite_crusader_armor_chest",
    "paladins:netherite_crusader_armor_feet",
    "paladins:netherite_crusader_armor_head",
@@ -1196,14 +1022,6 @@
    "paladins:netherite_prior_robe_feet",
    "paladins:netherite_prior_robe_head",
    "paladins:netherite_prior_robe_legs",
-   "rogues:netherite_assassin_armor_chest",
-   "rogues:netherite_assassin_armor_feet",
-   "rogues:netherite_assassin_armor_head",
-   "rogues:netherite_assassin_armor_legs",
-   "rogues:netherite_berserker_armor_chest",
-   "rogues:netherite_berserker_armor_feet",
-   "rogues:netherite_berserker_armor_head",
-   "rogues:netherite_berserker_armor_legs",
    "wizards:netherite_arcane_robe_chest",
    "wizards:netherite_arcane_robe_feet",
    "wizards:netherite_arcane_robe_head",
@@ -1478,18 +1296,6 @@
    "advancednetherite:netherite_diamond_leggings"
   ]
  },
- "defense_55_better_end_aeternium": {
-  "replace": false,
-  "skills": {
-   "defense": 55
-  },
-  "items": [
-   "betterend:aeternium_boots",
-   "betterend:aeternium_chestplate",
-   "betterend:aeternium_helmet",
-   "betterend:aeternium_leggings"
-  ]
- },
  "defense_55_mythic_upgrades": {
   "replace": false,
   "skills": {
@@ -1520,16 +1326,6 @@
    "advancednetherite:netherite_diamond_sword"
   ]
  },
- "melee_55_better_end_aeternium": {
-  "replace": false,
-  "skills": {
-   "melee": 55
-  },
-  "items": [
-   "betterend:aeternium_axe",
-   "betterend:aeternium_sword"
-  ]
- },
  "melee_55_mythic_upgrades": {
   "replace": false,
   "skills": {
@@ -1553,17 +1349,6 @@
    "advancednetherite:netherite_diamond_hoe",
    "advancednetherite:netherite_diamond_pickaxe",
    "advancednetherite:netherite_diamond_shovel"
-  ]
- },
- "mining_55_better_end_aeternium": {
-  "replace": false,
-  "skills": {
-   "mining": 55
-  },
-  "items": [
-   "betterend:aeternium_hoe",
-   "betterend:aeternium_pickaxe",
-   "betterend:aeternium_shovel"
   ]
  },
  "mining_55_mythic_upgrades": {

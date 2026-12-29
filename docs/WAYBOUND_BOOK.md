@@ -8,13 +8,24 @@ Format notes:
 - The book uses only objective types `waybound:have`, `waybound:kill`, and `waybound:checkmark`, and rewards `waybound:item` and `waybound:xp`.
 - Every item and entity id was checked against the downloaded jars (`tools/item_index.json`).
 
+## The Lost Eye and The Illusioner (added in 1.1.0)
+
+- The Lost Eye is no longer found in chests. `data/endrem/loot_table/minecraft/chests/abandoned_mineshaft.json` in the data mod replaces the table that End Remastered injects into `minecraft:chests/abandoned_mineshaft` with an empty table.
+- The Illusioner drops its loot from code, not from a loot table. So the data mod uses an advancement (`data/axolochismp_data/advancement/lost_eye_illusioner.json`) that fires when a player kills `illusioner:illusioner`. It runs `axolochismp_data:lost_eye_drop` (`give @s endrem:lost_eye 1`).
+- Result: when the player who lands the last hit defeats The Illusioner, the Lost Eye goes straight into that player's inventory. It is not a world item, and another player cannot pick it up.
+- The data mod loads after End Remastered (`fabric:resource_load_order` -> `after: ["endrem"]`) so the empty loot table wins.
+
+## Removed in 1.1.0
+
+Quests for the cut mods were removed: Create: Fly, Towns and Towers, Repurposed Structures, Alex's Caves Continued, Better End, Archers, Rogues & Warriors, and Jewelry. The pantry quest now uses More Delight items. A new quest, *The Illusioner*, is in chapter 7.
+
 ## How to use it
 
 - New worlds get the book automatically from `config/waybound/quests/pack.json`.
 - Existing worlds keep their own book. To load it there: enable editing in-game, open *Pack Creator > Import* and import `config/waybound/quests/pack.json`, or set it as the starter book.
 - To change quests, edit in-game in *Pack Creator* and publish to *This world and new worlds*, or edit the JSON and run `python3 tools/build_book.py` / `tools/pack_check.py`.
 
-Chapters: **9**. Quests: **68**.
+Chapters: **9**. Quests: **62**.
 
 ## First Steps & Homestead
 
@@ -41,20 +52,19 @@ Chapters: **9**. Quests: **68**.
 | **Cutting Board Mastery** (`ch2_cutting_board_mastery`) | have `farmersdelight:cutting_board` x1; have `farmersdelight:iron_knife` x1 | `minecraft:cooked_beef` x4, 75 XP | `ch2_the_cooking_pot` |
 | **Chef's Apprentice** (`ch2_chefs_apprentice`) | checkmark (press Mark Done) | `minecraft:emerald` x6, 100 XP | `ch2_cutting_board_mastery` |
 | **Tropical Tastes** (`ch2_tropical_tastes`) | have `ubesdelight:halo_halo` x1; have `ubesdelight:milk_tea_ube` x1 | `ubesdelight:pandesal` x4, `ubesdelight:cookie_ube` x4, 100 XP | `ch2_the_cooking_pot` |
-| **Rustic Pantry** (`ch2_rustic_pantry`) | have `cratedelight:apple_crate` x1; have `storagedelight:acacia_drawer` x1; checkmark (press Mark Done) | `minecraft:golden_apple` x2, 150 XP | `ch2_cutting_board_mastery` |
+| **Delightful Pantry** (`ch2_delightful_pantry`) | have `moredelight:loaded_hamburger` x1; have `moredelight:toast` x1; checkmark (press Mark Done) | `minecraft:golden_apple` x2, 150 XP | `ch2_cutting_board_mastery` |
 | **Feast on the Table** (`ch2_feast_on_the_table`) | have `placeable_food:big_hamburger` x1; have `placeable_food:bread` x1 | `minecraft:lantern` x8, 150 XP | `ch2_cutting_board_mastery` |
 | **Supply the Guild** (`ch2_supply_the_guild`) | checkmark (press Mark Done) | `minecraft:emerald` x12, 200 XP | `ch2_feast_on_the_table` |
 
 ## Sky, Saddle & Motion
 
-`axolochismp:sky_saddle_motion` - Master ground, air, and Create: Fly travel across Biomes O' Plenty and the deep caves.
+`axolochismp:sky_saddle_motion` - Master ground, air, and Create travel across Biomes O' Plenty and the deep caves.
 
 | Quest | Objectives | Rewards | Prerequisite |
 | --- | --- | --- | --- |
 | **Saddle Up** (`ch3_saddle_up`) | checkmark (press Mark Done) | `minecraft:golden_carrot` x8, 100 XP | `ch2_the_cooking_pot` |
 | **Wings of Timber** (`ch3_wings_of_timber`) | have `immersive_aircraft:airship` x1 | `minecraft:coal` x32, `minecraft:iron_ingot` x8, 150 XP | `ch3_saddle_up` |
-| **Skyward Engineering** (`ch3_skyward_engineering`) | have `create:propeller` x1; have `create:andesite_casing` x4; have `create:mechanical_bearing` x1 | `minecraft:iron_ingot` x16, 200 XP | `ch3_wings_of_timber` |
-| **Ace Pilot** (`ch3_ace_pilot`) | have `minecraft:elytra` x1; checkmark (press Mark Done) | `minecraft:firework_rocket` x32, 250 XP | `ch3_skyward_engineering` |
+| **Ace Pilot** (`ch3_ace_pilot`) | have `minecraft:elytra` x1; checkmark (press Mark Done) | `minecraft:firework_rocket` x32, 250 XP | `ch3_wings_of_timber` |
 
 ## Steel & Combat
 
@@ -69,28 +79,23 @@ Chapters: **9**. Quests: **68**.
 
 ## Runes, Relics & Spellcraft
 
-`axolochismp:runes_relics_spellcraft` - Unlock Spell Engine classes, Runes, and magical jewelry.
+`axolochismp:runes_relics_spellcraft` - Unlock Spell Engine classes (Wizards, Paladins & Priests), Runes, and spell gear.
 
 | Quest | Objectives | Rewards | Prerequisite |
 | --- | --- | --- | --- |
 | **Awakening the Craft** (`ch5_awakening_the_craft`) | have `runes:crafting_altar` x1; have `runes:arcane_stone` x1 | `minecraft:lapis_lazuli` x16, 150 XP | `ch4_feel_the_impact` |
 | **Path of the Wizard** (`ch5_path_of_the_wizard`) | have `wizards:staff_fire` x1; have `wizards:spell_book_arcane` x1 | `minecraft:lapis_lazuli` x8, 200 XP | `ch5_awakening_the_craft` |
 | **Oath of the Light** (`ch5_oath_of_the_light`) | have `paladins:holy_staff` x1; have `paladins:spell_book_paladin` x1 | `minecraft:gold_ingot` x8, 200 XP | `ch5_awakening_the_craft` |
-| **Keen Eye** (`ch5_keen_eye`) | have `archers:composite_longbow` x1; have `archers:heavy_crossbow` x1 | `minecraft:arrow` x64, `minecraft:feather` x16, 200 XP | `ch5_awakening_the_craft` |
-| **Shadow Step** (`ch5_shadow_step`) | have `rogues:iron_dagger` x1; have `rogues:assassin_armor_chest` x1 | `minecraft:golden_apple` x2, 200 XP | `ch5_awakening_the_craft` |
-| **Jeweler's Touch** (`ch5_jewelers_touch`) | have `jewelry:citrine_ring` x1; have `jewelry:citrine_necklace` x1 | `jewelry:citrine` x2, `jewelry:jade` x2, 200 XP | `ch5_awakening_the_craft` |
 
 ## Delving & World Discovery
 
-`axolochismp:delving_world_discovery` - Explore overworld biomes, structures, and the deep caves of Alex's Caves Continued.
+`axolochismp:delving_world_discovery` - Explore overworld biomes, structures, and the deep caves.
 
 | Quest | Objectives | Rewards | Prerequisite |
 | --- | --- | --- | --- |
 | **Cartographer's Tour** (`ch6_cartographers_tour`) | checkmark (press Mark Done) | `minecraft:spyglass` x1, 150 XP | `ch1_wayfarers_instinct` |
 | **Ruins of the Past** (`ch6_ruins_of_the_past`) | checkmark (press Mark Done) | `minecraft:cooked_beef` x8, `minecraft:torch` x16, 150 XP | `ch6_cartographers_tour` |
 | **Tavern Crawler** (`ch6_tavern_crawler`) | checkmark (press Mark Done) | `minecraft:emerald` x8, 150 XP | `ch6_ruins_of_the_past` |
-| **Towers & Towns** (`ch6_towers_and_towns`) | checkmark (press Mark Done) | `minecraft:emerald` x8, 150 XP | `ch6_tavern_crawler` |
-| **Into the Abyss** (`ch6_into_the_abyss`) | checkmark (press Mark Done) | `minecraft:golden_apple` x2, 200 XP | `ch6_towers_and_towns` |
 | **Wild Encounters** (`ch6_wild_encounters`) | checkmark (press Mark Done) | `minecraft:golden_apple` x2, `minecraft:lead` x2, 150 XP | `ch6_cartographers_tour` |
 
 ## Monster Hunts & Apex Bosses
@@ -100,6 +105,7 @@ Chapters: **9**. Quests: **68**.
 | Quest | Objectives | Rewards | Prerequisite |
 | --- | --- | --- | --- |
 | **Mutant Outbreak** (`ch7_mutant_outbreak`) | checkmark (press Mark Done) | `mutantmonsters:chemical_x` x1, 300 XP | `ch4_knight_of_the_realm` |
+| **The Illusioner** (`ch7_the_illusioner`) | kill `illusioner:illusioner` x1 | 600 XP | `ch7_mutant_outbreak` |
 | **Whispers in the Crypt** (`ch7_whispers_in_the_crypt`) | kill `graveyard:reaper` x1 | `minecraft:iron_ingot` x16, `minecraft:gold_ingot` x8, 300 XP | `ch7_mutant_outbreak` |
 | **Dragon Slayer** (`ch7_dragon_slayer`) | checkmark (press Mark Done); kill `iceandfire_fabric:pixie` x1 | `minecraft:diamond` x4, 500 XP | `ch7_whispers_in_the_crypt` |
 | **The Night Lich** (`ch7_the_night_lich`) | kill `bosses_of_mass_destruction:lich` x1 | `bosses_of_mass_destruction:soul_star` x1, 500 XP | `ch7_mutant_outbreak` |
@@ -146,7 +152,7 @@ Chapters: **9**. Quests: **68**.
 | Corrupted Eye | `endrem:corrupted_eye` | Lore: the eye of a greedy king. Found in pillager outpost chests. |
 | Magical Eye | `endrem:magical_eye` | Lore: without this eye, the Evoker has no power. Found in woodland mansion chests or dropped by an Evoker. |
 | Black Eye | `endrem:black_eye` | Lore: pirates say it gave sight to the Black Pearl. Found in buried treasure chests. |
-| Lost Eye | `endrem:lost_eye` | Lore: forged by the first blacksmiths of time. Found in abandoned mineshaft chests. |
+| Lost Eye | `endrem:lost_eye` | Lore: forged by the first blacksmiths of time. Lost in the hidden basement under a woodland mansion. Defeat The Illusioner to claim it. |
 | Cursed Eye | `endrem:cursed_eye` | Lore: the Piglins swore to protect it with their lives. Found in bastion treasure room chests. |
 | Guardian Eye | `endrem:guardian_eye` | Lore: it has seen many warriors drown in the deep sea. Dropped by an Elder Guardian. |
 | Wither Eye | `endrem:wither_eye` | Lore: it has witnessed destruction. Dropped by the Wither. |
@@ -158,13 +164,12 @@ Chapters: **9**. Quests: **68**.
 
 ## Beyond the Rift
 
-`axolochismp:beyond_the_rift` - Conquer Better Nether, Better End, VoidZ, and the endgame gear tiers.
+`axolochismp:beyond_the_rift` - Conquer Better Nether, VoidZ, and the endgame gear tiers.
 
 | Quest | Objectives | Rewards | Prerequisite |
 | --- | --- | --- | --- |
 | **Depths of Better Nether** (`ch9_depths_of_better_nether`) | checkmark (press Mark Done) | `minecraft:netherite_scrap` x2, `minecraft:blaze_rod` x4, 300 XP | `ch7_nether_gauntlet` |
-| **Horizons of Better End** (`ch9_horizons_of_better_end`) | checkmark (press Mark Done) | `minecraft:ender_pearl` x8, `minecraft:shulker_shell` x4, 400 XP | `ch8_eye_ledger_complete`, `ch9_depths_of_better_nether` |
-| **Rift Walker** (`ch9_rift_walker`) | have `voidz:void_stone` x1; kill `adventurez:void_shadow` x1 | 1000 XP | `ch9_horizons_of_better_end` |
-| **Mythic Ascension** (`ch9_mythic_ascension`) | checkmark (press Mark Done) | `minecraft:diamond` x8, 500 XP | `ch9_horizons_of_better_end` |
+| **Rift Walker** (`ch9_rift_walker`) | have `voidz:void_stone` x1; kill `adventurez:void_shadow` x1 | 1000 XP | `ch8_eye_ledger_complete`, `ch9_depths_of_better_nether` |
+| **Mythic Ascension** (`ch9_mythic_ascension`) | checkmark (press Mark Done) | `minecraft:diamond` x8, 500 XP | `ch9_depths_of_better_nether` |
 | **Beyond Netherite** (`ch9_beyond_netherite`) | checkmark (press Mark Done) | `minecraft:firework_rocket` x16, 1000 XP | `ch9_mythic_ascension` |
 

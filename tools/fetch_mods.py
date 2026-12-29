@@ -41,6 +41,11 @@ CF = [
      "url": "https://edge.forgecdn.net/files/10324/557/IceAndFire-Fabric-26.3-1.0.13-beta.jar",
      "sha1": "c7c3eee9253fecfb81d49769369e537434784fa5", "murmur2": "8adf7fccd5e1c08b2fa9e538be55773b",
      "version": "1.0.13-beta"},
+    {"src": "curseforge", "project": 1805888, "file_id": 10602238, "slug": "the-illusioner",
+     "title": "The Illusioner", "name": "the-illusioner-1.6.1-26.3.jar",
+     "url": "https://edge.forgecdn.net/files/10602/238/the-illusioner-1.6.1-26.3.jar",
+     "sha1": "58a1084cea0d94977b2ace67cbca3c65cd4ec9ba", "murmur2": "f14343c65ef4d9757432e9295f80c75f",
+     "version": "1.6.1"},
 ]
 
 # resolve Mod Menu

@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/levelz.json5"
-hash = "054269d75395d26fba3f4fa51f91a540874d0b2b528709eef99c1ae06c4eb86a"
+hash = "26c1cadcab4fb9a0273f29859e1d53a869cff125bd2c0b7e1507a4b073b4f5dd"
 
 [[files]]
 file = "config/waybound/quests/pack.json"
-hash = "dc9f30acea4a5bcfeb3719bc1264a7ac4e861a6c3dfc451bf4ab28ca237b5ef8"
+hash = "7b18c52d4db8b21dcde99e0d1030c34861c69a3a6603e6b056b36b4e8927d1bf"
 
 [[files]]
 file = "mods/3d_placeable_food-3.0.2-fabric-26.2-26.3.jar.pw.toml"
@@ -154,11 +154,6 @@ hash = "39cca406fff0a157ae5bacedb4e22e9524131f439180e289b9a645af420650af"
 metafile = true
 
 [[files]]
-file = "mods/alexscaves-1.1.3-fabric+26.3.jar.pw.toml"
-hash = "e9bcc7275fb0769519ad105491fe77e48936038532c81eec37a63d091da15806"
-metafile = true
-
-[[files]]
 file = "mods/antarchy-2.6.3+26.3-fabric.jar.pw.toml"
 hash = "2e005f5fc7396bb2a83a0557571272a4a8a55e745b13487c6066aa2e56658203"
 metafile = true
@@ -179,11 +174,6 @@ hash = "d473690ca6b28729b12540b4bf434d728df5d07c878570c00e2d2edca93d4bdd"
 metafile = true
 
 [[files]]
-file = "mods/archers-fabric-3.1.4+26.3.jar.pw.toml"
-hash = "bed42bd2354a758789ecd0743be083e4cff6bc2d95e5f7e614a01a8d23975c80"
-metafile = true
-
-[[files]]
 file = "mods/architectury-fabric-22.1.9.jar.pw.toml"
 hash = "1e528b074c73a21e6894530717626e1f6c141337a47ac685a878b190f40d4e9f"
 metafile = true
@@ -194,8 +184,8 @@ hash = "652a26efe57525fb6d00d6032328aeae7b0773f5f65ea6b7de9b14ad5b49a7db"
 metafile = true
 
 [[files]]
-file = "mods/axolochismp-data-1.0.0.jar.pw.toml"
-hash = "97552648e1f930bcc436fc875cd6ef2dc930807c5b5d3978381fa4bf7bc47a50"
+file = "mods/axolochismp-data-1.1.0.jar.pw.toml"
+hash = "ccdeb12007add67c1151c772e7edcc41ada46b67750ad35c2f3a2cb41dbde872"
 metafile = true
 
 [[files]]
@@ -206,11 +196,6 @@ metafile = true
 [[files]]
 file = "mods/bclib-26.303.0-fabric.jar.pw.toml"
 hash = "8b59d3c635e8337a4c9913e3d833011f1f3fac61b4948a945d42d16b14a57135"
-metafile = true
-
-[[files]]
-file = "mods/better-end-26.303.0-fabric.jar.pw.toml"
-hash = "4a5f3f8ab7fc57ab235e01b155b309ddc6a65bd6d16090ce590cbb8a78723ae0"
 metafile = true
 
 [[files]]
@@ -231,11 +216,6 @@ metafile = true
 [[files]]
 file = "mods/bosses_of_mass_destruction-26.3-fabric-1.3.0.jar.pw.toml"
 hash = "bd6b34f6e4dab00b46d23d9ab5fe2452ce8795e44a1a7b8f395821e18b090397"
-metafile = true
-
-[[files]]
-file = "mods/bundle-api-fabric-5.0.0+26.3.jar.pw.toml"
-hash = "53204efbb29aeb099282a6ca1cfbc9f9c9b5483d65c8ba3010a1be030288a1fa"
 metafile = true
 
 [[files]]
@@ -269,11 +249,6 @@ hash = "89d95853038638bf1ad51141ea868d634cba895c46b5d1d531f484828708cae0"
 metafile = true
 
 [[files]]
-file = "mods/codxlib-1.6.1-fabric+26.3.jar.pw.toml"
-hash = "5613c6ef3cc112dd8b227ee6134967543ed71feb0c5d70a91b661c7139eaf526"
-metafile = true
-
-[[files]]
 file = "mods/continuity-3.0.1+26.3.jar.pw.toml"
 hash = "52bc047ee48ec9e37835963a04e76a1c046122b1539842aec7f26edc7193378c"
 metafile = true
@@ -281,21 +256,6 @@ metafile = true
 [[files]]
 file = "mods/craftingtweaks-fabric-26.3-26.3.0.2.jar.pw.toml"
 hash = "42655aa271d294e878d4b157ffc337c8c3c6f80f5c3f38d9c90f5a987fc55968"
-metafile = true
-
-[[files]]
-file = "mods/cratedelight-26.12.22-26.3-fabric.jar.pw.toml"
-hash = "b369fb802904a49db77a9f255c654c33ddca32afaae926ad231e05c727883ccd"
-metafile = true
-
-[[files]]
-file = "mods/create-fly-26.3-6.0.9-3.jar.pw.toml"
-hash = "15ce90620e745a87f28d5fd44fe28dead6a487e3339fd7a47e6f5bcbb21d46a2"
-metafile = true
-
-[[files]]
-file = "mods/cristellib-fabric-26.3-3.1.13.jar.pw.toml"
-hash = "9f6ca4cb52ccd21ed18450de58874e7ba4542ae654ac37aac9fe005c4699fe2f"
 metafile = true
 
 [[files]]
@@ -389,11 +349,6 @@ hash = "d5e1308a277ea25a06dd0d855cb4338aab7c148d25ea4b4f7d8bf9fb85268e37"
 metafile = true
 
 [[files]]
-file = "mods/jewelry-fabric-2.5.2+26.3.jar.pw.toml"
-hash = "3b39f3bdc3b78bb7a172160666bf6a980be930564fdb9984933a8c52ca047731"
-metafile = true
-
-[[files]]
 file = "mods/jobsaddon-fabric-1.4.0+26.3.jar.pw.toml"
 hash = "e89714ae80285532b5517d946cc2258114e90247ca73ba753c1374e3621a07e1"
 metafile = true
@@ -474,33 +429,13 @@ hash = "456f1d8bd2d96b218f0ca5205d13ebbb5877ab1c20f75e9b0c6f4f43bc804122"
 metafile = true
 
 [[files]]
-file = "mods/ranged_weapon_api-fabric-4.0.0+26.3.jar.pw.toml"
-hash = "26cdc8dea7aad00909cc91774cdc4e896c8f901e24c7ddf99057b743ef4f795f"
-metafile = true
-
-[[files]]
-file = "mods/repurposed_structures-7.8.6+26.3-fabric.jar.pw.toml"
-hash = "c296aae9a23fa2ea6fff90e29d4d0d13154fcbb2cd3d0a194f11743c81328778"
-metafile = true
-
-[[files]]
 file = "mods/rightclickharvest-fabric-4.7.2-26.3.x.jar.pw.toml"
 hash = "5fb79917f4533ad5cfeb43f6747963e54ba114a585a59dfa37ef34f3704b57dd"
 metafile = true
 
 [[files]]
-file = "mods/rogues-fabric-3.1.4.1+26.3.jar.pw.toml"
-hash = "ca874ef873f9f99bd6e0df8a6f51956dba95f23185ed0fc2f21658c9054323de"
-metafile = true
-
-[[files]]
 file = "mods/runes-fabric-1.3.2+26.3.jar.pw.toml"
 hash = "735a5714d2de9e738c8616ac08aca2a451d675fbf207e5900e220ad0d694744d"
-metafile = true
-
-[[files]]
-file = "mods/rusticdelight-fabric-26.3-1.7.0.jar.pw.toml"
-hash = "f65ebd78746dbc7e3aff9a43eb5cafdb1590ab16899c39d9143e175a64213330"
 metafile = true
 
 [[files]]
@@ -529,28 +464,18 @@ hash = "eedf4064ee0e65e2abab7bf3697522f6209fc1d78253cbff0e519d0204f59b50"
 metafile = true
 
 [[files]]
-file = "mods/storagedelight-26.10.05-26.3-fabric.jar.pw.toml"
-hash = "01a7e6112d2a5bffd87e0385ebfcea809c65689c386b065d3fb4c15594d208cc"
-metafile = true
-
-[[files]]
 file = "mods/structure_pool_api-fabric-1.3.0+26.3.jar.pw.toml"
 hash = "05ac792eb027f370f30f3fdce25f806489c8e4f7aab04c7fd6c9dc31d44cfb7d"
 metafile = true
 
 [[files]]
-file = "mods/t_and_t-fabric-neoforge-1.13.13.jar.pw.toml"
-hash = "7a8d10766c11b4586b08be9a1b037e52dbdae625623b24ee0d5b0b5231bac033"
+file = "mods/the-illusioner-1.6.1-26.3.jar.pw.toml"
+hash = "e5bb106ad2b58d865780c66d731c5abf422c310f3cd4de2b83625ef40dff3dc6"
 metafile = true
 
 [[files]]
 file = "mods/travelersbackpack-fabric-26.3-11.4.8.jar.pw.toml"
 hash = "fbdb705642ce815c4cfda77908230d229c8644ee7064d27035b4edea5d3c12b9"
-metafile = true
-
-[[files]]
-file = "mods/trinkets-4.2.1+26.3.jar.pw.toml"
-hash = "861e781f576ef547e20f991f39c8c046a0bd023c7e43e22624f9976997048f0b"
 metafile = true
 
 [[files]]

@@ -1,19 +1,83 @@
 # AxolochiSMP
 
-Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**.
+Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**. Version **1.1.0** is the lighter build.
 
-- **119 mod files** downloaded by the pack: 114 from Modrinth and 5 from CurseForge.
-- **1 data mod** made for this pack: `axolochismp-data-1.0.0.jar` (LevelZ gating only).
+- **104 mod files** downloaded by the pack: 98 from Modrinth and 6 from CurseForge.
+- **1 data mod** made for this pack: `axolochismp-data-1.1.0.jar` (LevelZ gating + The Illusioner Lost Eye drop).
 - **Configs**: `config/levelz.json5`, `config/waybound/quests/pack.json`.
-- **Quest book**: 9 chapters, 68 quests, 16 End Remastered eye entries.
+- **Quest book**: 9 chapters, 62 quests, 16 End Remastered eye entries.
 
 | Item | Value |
 | --- | --- |
 | Minecraft | 26.3 |
 | Fabric Loader | 0.20.1 (the newest stable for 26.3; Waybound 3.3 needs 0.20.1 or newer) |
 | Java | 25 |
-| Pack version | 1.0.0 |
+| Pack version | 1.1.0 |
 | Pack format | packwiz (`pack.toml`) and Modrinth `.mrpack` |
+
+## What changed in 1.1.0
+
+The pack is lighter by cutting content mods. **No performance mod was added.**
+
+| | 1.0.0 | 1.1.0 | Change |
+| --- | --- | --- | --- |
+| Mod files | 119 | 104 | -15 |
+| Total download size | 655.5 MiB | 453.0 MiB | -202.5 MiB (-30.9%) |
+| CurseForge files | 5 | 6 | +1 (The Illusioner) |
+| Waybound quests | 68 | 62 | -6 |
+| LevelZ gated items | 1,192 | 1,033 | -159 |
+
+The pack removed 16 files (11 content mods + 5 libraries) and added 1 file (The Illusioner, 8.8 MiB).
+
+### Removed mods
+
+| Mod | File | Size | Why |
+| --- | --- | --- | --- |
+| Alex's Caves Continued | `alexscaves-1.1.3-fabric+26.3.jar` | 72.4 MiB | Content cut for RAM |
+| BetterEnd | `better-end-26.303.0-fabric.jar` | 90.9 MiB | Content cut for RAM (Better Nether stays) |
+| Create Fly | `create-fly-26.3-6.0.9-3.jar` | 20.6 MiB | Content cut for RAM |
+| Repurposed Structures | `repurposed_structures-7.8.6+26.3-fabric.jar` | 8.5 MiB | Content cut for RAM (Dungeons and Taverns, ATi Structures, MVS stay) |
+| Towns and Towers | `t_and_t-fabric-neoforge-1.13.13.jar` | 3.0 MiB | Content cut for RAM |
+| Storage Delight | `storagedelight-26.10.05-26.3-fabric.jar` | 1.0 MiB | Content cut for RAM |
+| Crate Delight | `cratedelight-26.12.22-26.3-fabric.jar` | 0.2 MiB | Content cut for RAM |
+| Rustic Delight | `rusticdelight-fabric-26.3-1.7.0.jar` | 1.0 MiB | Content cut for RAM |
+| Archers (RPG Series) | `archers-fabric-3.1.4+26.3.jar` | 0.9 MiB | Content cut for RAM (Wizards and Paladins & Priests stay) |
+| Rogues & Warriors (RPG Series) | `rogues-fabric-3.1.4.1+26.3.jar` | 1.7 MiB | Content cut for RAM |
+| Jewelry (RPG Series) | `jewelry-fabric-2.5.2+26.3.jar` | 0.6 MiB | Content cut for RAM |
+| Bundle API | `bundle-api-fabric-5.0.0+26.3.jar` | 0.1 MiB | Library: Runes bundles its own copy; nothing else needs the top-level jar |
+| CodxLib | `codxlib-1.6.1-fabric+26.3.jar` | 0.2 MiB | Library: only Alex's Caves Continued needed it |
+| Cristel Lib | `cristellib-fabric-26.3-3.1.13.jar` | 0.6 MiB | Library: only Towns and Towers needed it |
+| Ranged Weapon API | `ranged_weapon_api-fabric-4.0.0+26.3.jar` | 0.2 MiB | Library: only Archers needed it |
+| Trinkets Updated | `trinkets-4.2.1+26.3.jar` | 0.6 MiB | Library: only Jewelry needed it |
+
+Kept on purpose: Fabric API, Fabric Language Kotlin (VeinMiner needs it), Spell Engine and Spell Power (Wizards and Paladins & Priests need them), MidnightLib (Integrated API needs it), Delight Lib (More Delight needs it), and all other libraries that a kept mod still needs.
+
+Kept content you asked for: Bosses of Mass Destruction Reforged, Ice and Fire, Mutant Monsters, The Graveyard, AdventureZ, VoidZ, Friends&Foes, Naturalist, Better Nether, Biomes O' Plenty, all QoL mods, Chef's Delight, More Delight, Ube's Delight, 3D Placeable Food, Inventory Particles, and the rest of the 1.0.0 list.
+
+## The Illusioner and the Lost Eye (new in 1.1.0)
+
+**The Illusioner** by Fqkeh is added from CurseForge (file ID 10602238, `the-illusioner-1.6.1-26.3.jar`).
+Every woodland mansion has a new hidden basement with sculk. Right-click the note block under the sculk to start the boss fight.
+The boss has 15 attacks, 2 phases, and 2 new enchantments (Hallucinate and Wingbeat).
+
+The **Lost Eye** is now a boss drop only. How it works, exactly:
+
+- **Chest loot removed.** End Remastered adds the Lost Eye to `minecraft:chests/abandoned_mineshaft` through a loot modifier (`data/endrem/loot_modifiers/lost_eye.json`), which injects its own table `endrem:minecraft/chests/abandoned_mineshaft`. The data mod ships `data/endrem/loot_table/minecraft/chests/abandoned_mineshaft.json` as an empty table (`"pools": []`). It loads after End Remastered (`fabric:resource_load_order` -> `after: ["endrem"]`), so the empty table wins. No mineshaft chest gives the Lost Eye.
+- **Boss drop added.** The Illusioner mod has no loot table file: its drops come from code (`BossLoot` / `EncounterLoot`, which drop only enchantment pages). So the data mod adds an advancement `data/axolochismp_data/advancement/lost_eye_illusioner.json` with the trigger `minecraft:player_killed_entity` for the entity `illusioner:illusioner`. It runs the function `axolochismp_data:lost_eye_drop` (`give @s endrem:lost_eye 1`).
+- **What the player sees.** The player who lands the last hit gets the Lost Eye straight into their inventory when The Illusioner dies, with a short gold message. It is not a world item, so another player cannot pick it up from the floor.
+- **Limits.** If the boss dies without a player kill (for example from a command or a non-player source), no eye drops. Players who already took the Lost Eye from a mineshaft chest in an old world keep it.
+- **Entity id check.** `illusioner:illusioner` was read from The Illusioner jar (`ModEntities`, entity lang key `entity.illusioner.illusioner`). The loot table path was read from the End Remastered jar.
+
+The LevelZ requirement for the Lost Eye is now **Magic 20** (mid tier), up from Magic 10, because it is a chapter 7 boss drop. The Illusioner itself is a boss, not gear, so it has no LevelZ entry (LevelZ 26.3 only gates items).
+
+## RAM
+
+No performance mods are in this pack. The worldgen, biome, sound, and boss mods still do the heavy work.
+
+- The target for the client is **2 to 4 GB**.
+- **2 GB is not realistic** for this pack without performance mods. 26.3 with Biomes O' Plenty, Better Nether, Ice and Fire, and the boss mods will stutter or crash on 2 GB.
+- **4 GB is the safe minimum.** Use 4 GB for a low view distance (8 to 10 chunks) and 6 GB if you keep the default view distance or play near several bosses.
+- Give the server RAM based on player count, and test with a small world first. Check chunk load times and TPS before you invite players to the live SMP.
 
 ## Install
 
@@ -21,13 +85,13 @@ Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**.
 
 ### Option A: Modrinth App or Prism (`.mrpack`)
 
-1. Download `axolochismp-1.0.0.mrpack` from the [Releases page](../../releases).
+1. Download `axolochismp-1.1.0.mrpack` from the [Releases page](../../releases).
 2. In the Modrinth App: **Create profile > Import from file** and pick the `.mrpack`.
    In Prism Launcher: **Add Instance > Import** and pick the `.mrpack`.
-3. Set the instance Java to **Java 25** and give it **6 to 8 GB** of RAM.
+3. Set the instance Java to **Java 25** and give it **4 GB** of RAM (6 GB is better).
 4. Start the game.
 
-The five CurseForge mods download from the CurseForge CDN (`edge.forgecdn.net`).
+The six CurseForge mods download from the CurseForge CDN (`edge.forgecdn.net`).
 Modrinth's `.mrpack` rule only lists Modrinth, GitHub, and GitLab as upload hosts, so this file cannot be uploaded to Modrinth.
 If your launcher refuses CurseForge links, use Option B.
 
@@ -45,16 +109,10 @@ Put it in an empty 26.3 Fabric instance folder and run it with Java 25. It insta
 Copy everything the pack lists into a **Fabric 26.3** instance with **Loader 0.20.1** and **Java 25**:
 
 - every jar from `mods/*.pw.toml` (URL and hash in each file),
-- `data-mod/axolochismp-data-1.0.0.jar` into `mods/`,
+- `data-mod/axolochismp-data-1.1.0.jar` into `mods/`,
 - `config/` into the instance folder (client and server).
 
-## RAM and world size
-
-No performance mods are in this pack. The worldgen and boss mods are heavy.
-
-- Give the client **6 to 8 GB of RAM**.
-- Give the server RAM based on player count, and test with a small world first.
-- Check chunk load times and TPS before you invite players to the live SMP.
+The old `data-mod/axolochismp-data-1.0.0.jar` stays in the repo only so the 1.0.0 release still installs.
 
 ## Compatibility launch test: Cinematic Delight + Cinematic Interactions + Farmer's Delight
 
@@ -65,6 +123,7 @@ Do this on the first boot of a clean test instance, before the live SMP:
 3. Place a 3D Placeable Food item.
 4. Check `logs/latest.log` for animation or interaction errors from `cinematic`, `cinematic_delight`, and `farmersdelight`.
 5. Try one melee hit with Better Combat, Punchy!, and Runes active.
+6. Go to a woodland mansion, right-click the note block under the sculk in the basement, and test the boss fight. Check that the Lost Eye arrives in your inventory when The Illusioner dies, and that a mineshaft chest no longer gives it.
 
 ## Keybind cleanup (Controls > Key Binds)
 
@@ -79,10 +138,9 @@ Several mods use `J`, `K`, `C`, `V`, `B`, `R`, `G`, and `Z` by default. Resolve 
 | VeinMiner | vein mine key | Set to a key you do not use for combat. |
 | BetterF3 | F3 tool keys | Check the mod's own hotkeys. |
 | Zoomify | zoom key | Default is `C`. Move if Punchy! or Runes use it. |
-| Immersive Aircraft | aircraft controls | Check they do not clash with Create: Fly or Do a Barrel Roll. |
-| Create: Fly | contraption controls | Check they do not clash with Immersive Aircraft. |
+| Immersive Aircraft | aircraft controls | Check they do not clash with Do a Barrel Roll. |
 
-Paragliders is not in the pack (no 26.3 Fabric build), so it has no keys to clean up.
+Paragliders and Create: Fly are not in the pack, so they have no keys to clean up.
 
 ## LevelZ gating
 
@@ -91,27 +149,50 @@ The pack maps your bands onto the skill that matches the item:
 
 | Band | Skill level | Gear |
 | --- | --- | --- |
-| Early | 1 to 20 | Compasses, Traveler's Backpack, Warp Stone, Rune Crafting Altar, Arcane Stone, all 16 End Remastered eyes (Magic 10) |
-| Mid | 20 to 40 | MedievalWeapons, Epic Knights, Wizards, Paladins & Priests, Archers, Rogues & Warriors, Jewelry, Rune stones, AdventureZ gilded netherite |
-| High | 40 to 60 | Advanced Netherite (40 to 55), Mythic Upgrades (45 to 55), Better End aeternium gear (55) |
+| Early | 1 to 20 | Compasses, Traveler's Backpack, Warp Stone, Rune Crafting Altar, Arcane Stone, 15 End Remastered eyes (Magic 10), Lost Eye (Magic 20, The Illusioner drop) |
+| Mid | 20 to 40 | MedievalWeapons, Epic Knights, Wizards, Paladins & Priests, Rune stones, AdventureZ gilded netherite |
+| High | 40 to 60 | Advanced Netherite (40 to 55), Mythic Upgrades (45 to 55) |
 | Endgame | 60+ | Ice and Fire dragonbone (60), dragonscale armor (60), dragonsteel (65) |
 
-- Skills used: `melee` (swords, axes, maces), `archery` (bows, crossbows), `defense` (armor, shields), `mining` (pickaxes, shovels, hoes), `magic` (staves, wands, spell books, jewelry, runes, eyes), `constitution` and `agility` (travel items).
+- Skills used: `melee` (swords, axes, maces), `archery` (bows, crossbows), `defense` (armor, shields), `mining` (pickaxes, shovels, hoes), `magic` (staves, wands, spell books, runes, eyes), `constitution` and `agility` (travel items).
 - The default LevelZ skill cap is 20. The data mod overrides all 12 skills to a cap of **100**, so the 60+ tier is reachable.
 - Vanilla restrictions from LevelZ stay on. Every pack entry uses `"replace": false`.
-- 1,192 items in 67 groups. Full table: [docs/LEVELZ_GATING.md](docs/LEVELZ_GATING.md).
+- 1,033 items in 60 groups. Full table: [docs/LEVELZ_GATING.md](docs/LEVELZ_GATING.md).
 - Item ids were taken from the downloaded jars, not from memory.
+- Gating for Better End, Archers, Rogues & Warriors, and Jewelry was removed with those mods.
 
 ## Waybound Guild Journal
 
-`config/waybound/quests/pack.json` is the ship-with-the-pack book for Waybound 3.3 (book schema 1).
+`config/waybound/quests/pack.json` is the ship-with-the-pack book for Waybound 3.3 (book schema 1, revision 2).
 
 - One chapter per blueprint chapter: First Steps, Hearth & Harvest, Sky & Motion, Steel & Combat, Runes & Spellcraft, Delving & Discovery, Monster Hunts, The Sixteen Eyes Ledger, Beyond the Rift.
-- One ledger entry for each of the 16 End Remastered eyes, with its lore hint, source, or recipe.
+- One ledger entry for each of the 16 End Remastered eyes, with its lore hint, source, or recipe. The Lost Eye entry now points at the woodland mansion and The Illusioner.
+- New quest: **The Illusioner** in chapter 7 (kill `illusioner:illusioner`, reward 600 XP).
 - Quest format comes from the example book and validator in the Waybound 3.3 jar and the Waybound wiki. Full list: [docs/WAYBOUND_BOOK.md](docs/WAYBOUND_BOOK.md).
-- New worlds load this book automatically. Existing worlds keep their old book: import the file in **Pack Creator > Import** if you want it there.
+- New worlds load this book automatically. Existing worlds keep their old book: import the file in **Pack Creator > Import** if you want the new one there.
 - Two blueprint quests are not in the book: Silent Gear (4.4, 4.5) and Paragliders (3.2). Those mods have no 26.3 Fabric build.
 - Blueprint text that named Terralith or Tectonic was changed to Biomes O' Plenty.
+
+### Quests changed in 1.1.0
+
+Quests removed because their mods were cut:
+
+| Quest id | Title | Mod cut |
+| --- | --- | --- |
+| `ch3_skyward_engineering` | Skyward Engineering | Create: Fly |
+| `ch5_keen_eye` | Keen Eye | Archers |
+| `ch5_shadow_step` | Shadow Step | Rogues & Warriors |
+| `ch5_jewelers_touch` | Jeweler's Touch | Jewelry |
+| `ch6_towers_and_towns` | Towers & Towns | Towns and Towers, Repurposed Structures |
+| `ch6_into_the_abyss` | Into the Abyss | Alex's Caves Continued |
+| `ch9_horizons_of_better_end` | Horizons of Better End | Better End |
+
+Also changed:
+
+- `ch2_rustic_pantry` ("Rustic Pantry") used Storage Delight, Crate Delight, and Rustic Delight items. It is now `ch2_delightful_pantry` ("Delightful Pantry") and uses More Delight items. The pack check fails on unknown item ids, so this quest could not stay as it was.
+- `ch3_ace_pilot`, `ch9_rift_walker`, and `ch9_mythic_ascension` got new prerequisites because their old prerequisite quests were removed.
+- Chapter intros no longer name Create: Fly, Alex's Caves Continued, Better End, or jewelry.
+- Quest count: 68 in 1.0.0, 62 in 1.1.0 (7 removed, 1 added).
 
 ## CurseForge picks (exact files)
 
@@ -122,8 +203,9 @@ The pack maps your bands onto the skill that matches the item:
 | Waybound [Quests & Story] | `waybound-3.3-mc26.3-neoforge-fabric.jar` (3.3, 26.3) | 10647603 | 1844249 |
 | Bosses of Mass Destruction Reforged | `bosses_of_mass_destruction-26.3-fabric-1.3.0.jar` | 10266931 | 1809432 |
 | Ice and Fire Fabric (britoandaur) | `IceAndFire-Fabric-26.3-1.0.13-beta.jar` | 10324557 | 1757205 |
+| The Illusioner (Fqkeh) | `the-illusioner-1.6.1-26.3.jar` (1.6.1+26.3) | 10602238 | 1805888 |
 
-All five were fetched through the CurseForge proxy worker. Each `mods/*.pw.toml` has the download URL, SHA-1 hash, file ID, and project ID.
+All six were fetched through the CurseForge proxy worker. Each `mods/*.pw.toml` has the download URL, SHA-1 hash, file ID, and project ID.
 
 ## Not in the pack
 
@@ -134,14 +216,14 @@ No 26.3 Fabric build exists for these approved mods, so they are left out (no su
 | Silent Gear | 26.3 and 26.4 files on Modrinth are NeoForge only. No Fabric build. |
 | Paragliders | The 26.3 file on Modrinth is NeoForge only. No Fabric build. |
 
-Excluded on purpose, as requested: performance mods (Sodium, Lithium, FerriteCore, ImmediatelyFast, Iris, and others), Immersive Melodies, Explosive Enhancement, Simple Voice Chat, minimaps and world maps, Jade, The Lost Cities, Terralith, Tectonic, Beserk Craft, Iron's Spells 'n Spellbooks.
+Excluded on purpose, as requested: performance mods (Sodium, Lithium, FerriteCore, ImmediatelyFast, Iris, Krypton, C2ME, Dynamic FPS, and others), Immersive Melodies, Explosive Enhancement, Simple Voice Chat, minimaps and world maps, Jade, The Lost Cities, Terralith, Tectonic, Beserk Craft, Iron's Spells 'n Spellbooks.
 Biomes O' Plenty is the only biome mod.
 
 Notes:
 
 - `MoogsVoyagerStructures-universal-1.21-5.2.1.jar` keeps "1.21" in its filename. It is the official newest Modrinth release listed for 26.3 Fabric, so it stays.
 - Modrinth lists "Fluid & Foolish" as a required project for Punchy! Moves. It is a datapack, not a mod, and Punchy! Moves does not depend on it in `fabric.mod.json`. It is not in the pack.
-- Libraries in the mod list that nothing requires on 26.3 (Curios, SmartBrainLib, Fzzy Config, and others) are not added. The pack check confirms every `depends` entry of every jar is satisfied by a jar in the pack or by a jar bundled inside it.
+- Libraries in the mod list that nothing requires on 26.3 are not added. The pack check confirms every `depends` entry of every jar is satisfied by a jar in the pack or by a jar bundled inside it.
 
 ## Pack check
 
@@ -151,23 +233,26 @@ python3 tools/pack_check.py --cache /tmp/mods --online
 
 Last run on 2026-12-29: **no failures**.
 
-- 119/119 mod files present, SHA-1, SHA-512, and size match, every jar is a Fabric mod.
-- All 119 download URLs answered.
+- 104/104 mod files present, SHA-1, SHA-512, and size match, every jar is a Fabric mod.
+- All 104 download URLs answered.
 - No missing required dependency.
 - No duplicate top-level mod id.
-- No 1.21 or NeoForge file. One warning: the universal MVS filename above.
+- No 1.21 or NeoForge file. Two warnings: the universal MVS filename above, and the nested `midnightlib` copy bundled by Ube's Delight next to the top-level MidnightLib jar.
 - `.mrpack`, `index.toml`, and `pack.toml` hashes match.
-- Waybound book: 9 chapters, 68 quests, 16/16 eyes, all ids resolve.
-- LevelZ: 1,192 items, known skills only, real item ids, no item in two groups, skill cap raised to 100.
+- Waybound book: 9 chapters, 62 quests, 16/16 eyes, Illusioner boss quest, removed-mod quests absent, all ids resolve.
+- LevelZ: 1,033 items, 60 groups, known skills only, real item ids, no item in two groups, Lost Eye at Magic 20, skill cap raised to 100.
+- Lost Eye: End Remastered still injects `endrem:lost_eye` into `minecraft:chests/abandoned_mineshaft` at the exact table the data mod overrides with an empty table; the data jar has the empty loot table, the `illusioner:illusioner` kill advancement, the drop function, and loads after `endrem`.
 
 Without `--cache` and `--online` the check reads only files in this repo.
 
 ## Rebuild
 
 ```
-python3 tools/build_data.py   # LevelZ data + data-mod/axolochismp-data-1.0.0.jar
+python3 tools/build_index.py  # tools/item_index.json from /tmp/analysis.json
+python3 tools/build_data.py   # LevelZ data + Lost Eye data + data-mod/axolochismp-data-1.1.0.jar
 python3 tools/build_book.py   # config/waybound/quests/pack.json
 python3 tools/build_pack.py   # pack.toml, mods/*.pw.toml, index.toml, dist/*.mrpack
+python3 tools/build_docs.py   # docs/LEVELZ_GATING.md, docs/WAYBOUND_BOOK.md
 python3 tools/pack_check.py --cache /tmp/mods --online
 ```
 
@@ -178,11 +263,11 @@ python3 tools/pack_check.py --cache /tmp/mods --online
 ```
 pack.toml                     packwiz pack (MC 26.3, Fabric 0.20.1, Java 25)
 index.toml                    packwiz file index
-mods/*.pw.toml                119 mod files + the data mod
+mods/*.pw.toml                104 mod files + the data mod
 config/levelz.json5           LevelZ config
 config/waybound/quests/pack.json   Waybound Guild Journal
-data-mod/                     source and jar of axolochismp-data (LevelZ data pack)
-dist/axolochismp-1.0.0.mrpack Modrinth pack file (release asset)
+data-mod/                     source and jars of axolochismp-data (1.1.0, plus 1.0.0 for the old release)
+dist/axolochismp-1.1.0.mrpack Modrinth pack file (release asset)
 docs/                         LevelZ gating table and full quest list
 tools/                        build and pack check scripts, mod lock, item index
 ```

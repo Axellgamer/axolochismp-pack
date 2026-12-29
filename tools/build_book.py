@@ -91,7 +91,7 @@ chapters = [
         "id": qid("sky_saddle_motion"),
         "title": "Sky, Saddle & Motion",
         "ownership": "party",
-        "introduction": "Master ground, air, and Create: Fly travel across Biomes O' Plenty and the deep caves.",
+        "introduction": "Master ground, air, and Create travel across Biomes O' Plenty and the deep caves.",
         "completion": "No horizon is too far now.",
     },
     {
@@ -105,14 +105,14 @@ chapters = [
         "id": qid("runes_relics_spellcraft"),
         "title": "Runes, Relics & Spellcraft",
         "ownership": "party",
-        "introduction": "Unlock Spell Engine classes, Runes, and magical jewelry.",
+        "introduction": "Unlock Spell Engine classes (Wizards, Paladins & Priests), Runes, and spell gear.",
         "completion": "Every school of magic answers to you.",
     },
     {
         "id": qid("delving_world_discovery"),
         "title": "Delving & World Discovery",
         "ownership": "party",
-        "introduction": "Explore overworld biomes, structures, and the deep caves of Alex's Caves Continued.",
+        "introduction": "Explore overworld biomes, structures, and the deep caves.",
         "completion": "The map in your journal is full of stories.",
     },
     {
@@ -133,7 +133,7 @@ chapters = [
         "id": qid("beyond_the_rift"),
         "title": "Beyond the Rift",
         "ownership": "party",
-        "introduction": "Conquer Better Nether, Better End, VoidZ, and the endgame gear tiers.",
+        "introduction": "Conquer Better Nether, VoidZ, and the endgame gear tiers.",
         "completion": "You have gone beyond the rift and returned.",
     },
 ]
@@ -205,11 +205,11 @@ add("ch2_tropical_tastes", "Tropical Tastes", "ubesdelight:halo_halo", "hearth_h
     [("item", ("ubesdelight:pandesal", 4)), ("item", ("ubesdelight:cookie_ube", 4)), ("xp", (100,))],
     "Harvest Ube and cook dishes from Ube's Delight.",
     "Halo-halo and Ube milk tea are two of the dishes you can make.", ["ch2_the_cooking_pot"])
-add("ch2_rustic_pantry", "Rustic Pantry", "cratedelight:apple_crate", "hearth_harvest",
-    [("have", ("cratedelight:apple_crate", 1)), ("have", ("storagedelight:acacia_drawer", 1)), ("check", ())],
+add("ch2_delightful_pantry", "Delightful Pantry", "moredelight:loaded_hamburger", "hearth_harvest",
+    [("have", ("moredelight:loaded_hamburger", 1)), ("have", ("moredelight:toast", 1)), ("check", ())],
     [("item", ("minecraft:golden_apple", 2)), ("xp", (150,))],
-    "Craft storage crates and cook 3 different meals from Rustic Delight or More Delight.",
-    "The crate and the drawer are the first objectives. Then cook 3 distinct meals and press Mark Done.", ["ch2_cutting_board_mastery"])
+    "Cook 3 different meals from More Delight, Chef's Delight, or Ube's Delight.",
+    "Make a Loaded Hamburger and some Toast from More Delight. Then cook 3 different meals and press Mark Done.", ["ch2_cutting_board_mastery"])
 add("ch2_feast_on_the_table", "Feast on the Table", "placeable_food:big_hamburger", "hearth_harvest",
     [("have", ("placeable_food:big_hamburger", 1)), ("have", ("placeable_food:bread", 1))],
     [("item", ("minecraft:lantern", 8)), ("xp", (150,))],
@@ -232,16 +232,11 @@ add("ch3_wings_of_timber", "Wings of Timber", "immersive_aircraft:airship", "sky
     [("item", ("minecraft:coal", 32)), ("item", ("minecraft:iron_ingot", 8)), ("xp", (150,))],
     "Build your first airship or biplane.",
     "Craft the Airship or the Biplane from Immersive Aircraft and take off.", ["ch3_saddle_up"])
-add("ch3_skyward_engineering", "Skyward Engineering", "create:propeller", "sky_saddle_motion",
-    [("have", ("create:propeller", 1)), ("have", ("create:andesite_casing", 4)), ("have", ("create:mechanical_bearing", 1))],
-    [("item", ("minecraft:iron_ingot", 16)), ("xp", (200,))],
-    "Build and launch a working Create: Fly contraption.",
-    "Propellers, andesite casings, and a mechanical bearing are the core of your first flying machine.", ["ch3_wings_of_timber"])
 add("ch3_ace_pilot", "Ace Pilot", "minecraft:elytra", "sky_saddle_motion",
     [("have", ("minecraft:elytra", 1)), ("check", ())],
     [("item", ("minecraft:firework_rocket", 32)), ("xp", (250,))],
     "Equip an Elytra and complete an aerial flight challenge with Do a Barrel Roll enabled.",
-    "Take off with a firework, then roll, pitch, and land. Press Mark Done after your flight.", ["ch3_skyward_engineering"])
+    "Take off with a firework, then roll, pitch, and land. Press Mark Done after your flight.", ["ch3_wings_of_timber"])
 
 # ---------------------------------------------------------------- Chapter 4
 add("ch4_feel_the_impact", "Feel the Impact", "minecraft:iron_sword", "steel_silent_forging",
@@ -281,21 +276,6 @@ add("ch5_oath_of_the_light", "Oath of the Light", "paladins:holy_staff", "runes_
     [("item", ("minecraft:gold_ingot", 8)), ("xp", (200,))],
     "Craft a Paladin or Priest weapon or spell book.",
     "Paladins & Priests gear needs level 25 to 40 in the matching skill.", ["ch5_awakening_the_craft"])
-add("ch5_keen_eye", "Keen Eye", "archers:heavy_crossbow", "runes_relics_spellcraft",
-    [("have", ("archers:composite_longbow", 1)), ("have", ("archers:heavy_crossbow", 1))],
-    [("item", ("minecraft:arrow", 64)), ("item", ("minecraft:feather", 16)), ("xp", (200,))],
-    "Craft an Archer bow or crossbow and clear a skeleton camp.",
-    "Archers gear needs Archery 25 (netherite, ruby, aether, aeternium: 30 to 40).", ["ch5_awakening_the_craft"])
-add("ch5_shadow_step", "Shadow Step", "rogues:iron_dagger", "runes_relics_spellcraft",
-    [("have", ("rogues:iron_dagger", 1)), ("have", ("rogues:assassin_armor_chest", 1))],
-    [("item", ("minecraft:golden_apple", 2)), ("xp", (200,))],
-    "Craft daggers or warrior gear and win a close-quarters duel.",
-    "Rogues & Warriors gear needs Melee 25 (higher tiers: 30 to 40).", ["ch5_awakening_the_craft"])
-add("ch5_jewelers_touch", "Jeweler's Touch", "jewelry:citrine_ring", "runes_relics_spellcraft",
-    [("have", ("jewelry:citrine_ring", 1)), ("have", ("jewelry:citrine_necklace", 1))],
-    [("item", ("jewelry:citrine", 2)), ("item", ("jewelry:jade", 2)), ("xp", (200,))],
-    "Craft and equip a magical ring or necklace in Curios.",
-    "Jewelry needs Magic 25 (unique and netherite jewelry: 35).", ["ch5_awakening_the_craft"])
 
 # ---------------------------------------------------------------- Chapter 6
 add("ch6_cartographers_tour", "Cartographer's Tour", "naturescompass:naturescompass", "delving_world_discovery",
@@ -313,16 +293,6 @@ add("ch6_tavern_crawler", "Tavern Crawler", "minecraft:emerald", "delving_world_
     [("item", ("minecraft:emerald", 8)), ("xp", (150,))],
     "Clear a Dungeons and Taverns dungeon or visit a tavern.",
     "Dungeons and Taverns adds new dungeons and taverns to the overworld.", ["ch6_ruins_of_the_past"])
-add("ch6_towers_and_towns", "Towers & Towns", "waystones:andesite_waystone", "delving_world_discovery",
-    [("check", ())],
-    [("item", ("minecraft:emerald", 8)), ("xp", (150,))],
-    "Visit a Towns and Towers or Repurposed Structures village or tower, then activate its Waystone.",
-    "Look for the new village and tower variants, then claim the Waystone there.", ["ch6_tavern_crawler"])
-add("ch6_into_the_abyss", "Into the Abyss", "alexscaves:abyssal_altar", "delving_world_discovery",
-    [("check", ())],
-    [("item", ("minecraft:golden_apple", 2)), ("xp", (200,))],
-    "Discover a cave biome from Alex's Caves Continued.",
-    "Look for the mod's rare cave biomes underground. They are deep and hard to find without a compass.", ["ch6_towers_and_towns"])
 add("ch6_wild_encounters", "Wild Encounters", "minecraft:lead", "delving_world_discovery",
     [("check", ())],
     [("item", ("minecraft:golden_apple", 2)), ("item", ("minecraft:lead", 2)), ("xp", (150,))],
@@ -335,6 +305,11 @@ add("ch7_mutant_outbreak", "Mutant Outbreak", "mutantmonsters:chemical_x", "mons
     [("item", ("mutantmonsters:chemical_x", 1)), ("xp", (300,))],
     "Defeat a Mutant Zombie, Mutant Skeleton, or Mutant Creeper.",
     "Mutant Monsters spawn from Chemical X. Craft some, then defeat any Mutant.", ["ch4_knight_of_the_realm"])
+add("ch7_the_illusioner", "The Illusioner", "endrem:lost_eye", "monster_hunts_apex_bosses",
+    [("kill", ("illusioner:illusioner", 1))],
+    [("xp", (600,))],
+    "Find the hidden basement under a woodland mansion, start the boss fight, and defeat The Illusioner. He drops the Lost Eye.",
+    "Go to a woodland mansion. Find the room with sculk and right-click the note block under it to start the fight. The Illusioner has 2 phases and 15 attacks. The Lost Eye is yours when he dies.", ["ch7_mutant_outbreak"])
 add("ch7_whispers_in_the_crypt", "Whispers in the Crypt", "graveyard:bone_dagger", "monster_hunts_apex_bosses",
     [("kill", ("graveyard:reaper", 1))],
     [("item", ("minecraft:iron_ingot", 16)), ("item", ("minecraft:gold_ingot", 8)), ("xp", (300,))],
@@ -401,7 +376,7 @@ EYES = [
     ("corrupted_eye", "Corrupted Eye", "pillager", "Lore: the eye of a greedy king. Found in pillager outpost chests."),
     ("magical_eye", "Magical Eye", "mansion", "Lore: without this eye, the Evoker has no power. Found in woodland mansion chests or dropped by an Evoker."),
     ("black_eye", "Black Eye", "treasure", "Lore: pirates say it gave sight to the Black Pearl. Found in buried treasure chests."),
-    ("lost_eye", "Lost Eye", "mineshaft", "Lore: forged by the first blacksmiths of time. Found in abandoned mineshaft chests."),
+    ("lost_eye", "Lost Eye", "mansion", "Lore: forged by the first blacksmiths of time. Lost in the hidden basement under a woodland mansion. Defeat The Illusioner to claim it."),
     ("cursed_eye", "Cursed Eye", "bastion", "Lore: the Piglins swore to protect it with their lives. Found in bastion treasure room chests."),
     ("guardian_eye", "Guardian Eye", "ocean", "Lore: it has seen many warriors drown in the deep sea. Dropped by an Elder Guardian."),
     ("wither_eye", "Wither Eye", "wither", "Lore: it has witnessed destruction. Dropped by the Wither."),
@@ -424,21 +399,16 @@ add("ch9_depths_of_better_nether", "Depths of Better Nether", "minecraft:netheri
     [("item", ("minecraft:netherite_scrap", 2)), ("item", ("minecraft:blaze_rod", 4)), ("xp", (300,))],
     "Explore 3 Better Nether biomes and place a Waystone there.",
     "BetterNether adds many Nether biomes, blocks, and structures. Place and activate a Waystone in the Nether.", ["ch7_nether_gauntlet"])
-add("ch9_horizons_of_better_end", "Horizons of Better End", "minecraft:ender_pearl", "beyond_the_rift",
-    [("check", ())],
-    [("item", ("minecraft:ender_pearl", 8)), ("item", ("minecraft:shulker_shell", 4)), ("xp", (400,))],
-    "Explore 3 Better End biomes and collect their End materials.",
-    "BetterEnd adds new End biomes, plants, and gear. Collect materials from three different biomes.", ["ch8_eye_ledger_complete", "ch9_depths_of_better_nether"])
 add("ch9_rift_walker", "Rift Walker", "voidz:void_stone", "beyond_the_rift",
     [("have", ("voidz:void_stone", 1)), ("kill", ("adventurez:void_shadow", 1))],
     [("xp", (1000,))],
     "Enter the VoidZ dimension through a Void Portal and defeat the Void Shadow.",
-    "Craft Void Stone, build and light a Void Portal, then defeat the Void Shadow inside.", ["ch9_horizons_of_better_end"])
+    "Craft Void Stone, build and light a Void Portal, then defeat the Void Shadow inside.", ["ch8_eye_ledger_complete", "ch9_depths_of_better_nether"])
 add("ch9_mythic_ascension", "Mythic Ascension", "mythicupgrades:ruby_sword", "beyond_the_rift",
     [("check", ())],
     [("item", ("minecraft:diamond", 8)), ("xp", (500,))],
     "Forge a piece of Mythic Upgrades gear.",
-    "Mythic Upgrades gear needs level 45 to 60 in Melee, Defense, or Mining. Press Mark Done once you forge any piece.", ["ch9_horizons_of_better_end"])
+    "Mythic Upgrades gear needs level 45 to 60 in Melee, Defense, or Mining. Press Mark Done once you forge any piece.", ["ch9_depths_of_better_nether"])
 add("ch9_beyond_netherite", "Beyond Netherite", "advancednetherite:netherite_diamond_chestplate", "beyond_the_rift",
     [("check", ())],
     [("item", ("minecraft:firework_rocket", 16)), ("xp", (1000,))],
@@ -449,7 +419,7 @@ add("ch9_beyond_netherite", "Beyond Netherite", "advancednetherite:netherite_dia
 book = {
     "schema": 1,
     "id": BOOK_ID,
-    "revision": 1,
+    "revision": 2,
     "title": "AxolochiSMP Guild Journal",
     "chapters": chapters,
     "types": [],

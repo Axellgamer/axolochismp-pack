@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "id": "axolochismp_data",
- "version": "1.0.0",
- "name": "AxolochiSMP Data (LevelZ gating)",
- "description": "Data-only companion for the AxolochiSMP pack. Adds LevelZ item requirements and raises the LevelZ skill cap to 100.",
+ "version": "1.1.0",
+ "name": "AxolochiSMP Data (LevelZ gating + Lost Eye drop)",
+ "description": "Data-only companion for the AxolochiSMP pack. Adds LevelZ item requirements, raises the LevelZ skill cap to 100, removes the Lost Eye from mineshaft chests, and makes The Illusioner drop it.",
  "authors": [
   "Axellgamer"
  ],
@@ -12,6 +12,14 @@
  "depends": {
   "fabricloader": ">=0.19.5",
   "minecraft": "26.3",
-  "java": ">=25"
+  "java": ">=25",
+  "fabric-api": "*"
+ },
+ "custom": {
+  "fabric:resource_load_order": {
+   "after": [
+    "endrem"
+   ]
+  }
  }
 }

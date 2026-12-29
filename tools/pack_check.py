@@ -39,7 +39,7 @@ BANNED = ["sodium", "lithium", "ferritecore", "ferrite-core", "immediatelyfast",
           "rubidium", "caffeinemc", "immersive-melodies", "immersive_melodies", "explosive-enhancement",
           "explosiveenhancement", "simple-voice-chat", "simplevoicechat", "voicechat", "xaero", "minimap", "worldmap",
           "jade", "lost-cities", "lostcities", "terralith", "tectonic", "berserk", "berserker-craft", "irons-spells",
-          "irons_spellbooks", "irons-spellbooks"]
+          "irons_spellbooks", "irons-spellbooks", "krypton", "c2me", "dynamic_fps", "dynamic-fps", "dynamicfps"]
 VANILLA_ITEMS = {
     "written_book", "bread", "crafting_table", "red_bed", "oak_planks", "torch", "leather", "paper", "emerald",
     "iron_ingot", "lead", "name_tag", "wheat_seeds", "iron_sword", "cooked_beef", "bone_meal", "anvil",
@@ -135,7 +135,7 @@ for m in mods:
 missing = collections.defaultdict(list)
 for m in mods:
     for dep in m.get("depends", {}):
-        if dep in provided or dep in IGNORE_DEPS or dep.startswith("fabric-") or dep.startswith("fabric_"):
+        if dep in provided or dep in IGNORE_DEPS:
             continue
         missing[dep].append(m["title"])
 if missing:
@@ -248,6 +248,7 @@ if book:
     if len(qids) != len(set(qids)):
         fail("book has duplicate quest ids")
     cids = {c["id"] for c in chs}
+    book_fails_before = len(fails)
     eye_quests = []
     for q in book.get("quests", []):
         if q.get("chapter") not in cids:
@@ -296,8 +297,21 @@ if book:
                                                "undead_eye", "witch_eye", "evil_eye", "cryptic_eye"])
     if len(eye_quests) != 16 or eyes_seen != expected:
         fail(f"eye ledger: expected 16 entries for the 16 End Remastered eyes, found {len(eye_quests)}")
-    else:
-        ok(f"Waybound book: 9 chapters, {len(qids)} quests, 16/16 eye ledger entries, all item ids and prerequisites resolve")
+    lost = next((q for q in eye_quests if q["id"] == "axolochismp:eye_lost_eye"), None)
+    if not lost or "Illusioner" not in lost.get("hint", "") or "woodland mansion" not in lost.get("hint", ""):
+        fail("Lost Eye ledger entry must hint at the woodland mansion and The Illusioner")
+    boss = next((q for q in book.get("quests", []) if q["id"] == "axolochismp:ch7_the_illusioner"), None)
+    if not boss:
+        fail("book is missing the ch7_the_illusioner quest")
+    elif not any(o.get("type") == "waybound:kill" and o.get("data", {}).get("entity") == "illusioner:illusioner" for o in boss["objectives"]):
+        fail("ch7_the_illusioner must have a kill objective for illusioner:illusioner")
+    gone = {"ch3_skyward_engineering", "ch5_keen_eye", "ch5_shadow_step", "ch5_jewelers_touch", "ch6_towers_and_towns",
+            "ch6_into_the_abyss", "ch9_horizons_of_better_end"}
+    still = [q for q in qids if q.split(":", 1)[1] in gone]
+    if still:
+        fail(f"book still has quests for removed mods: {still}")
+    if len(fails) == book_fails_before:
+        ok(f"Waybound book: 9 chapters, {len(qids)} quests, 16/16 eye ledger entries, Illusioner boss quest, all item ids and prerequisites resolve")
 
 # ------------------------------------------------------------------ 9/10: LevelZ data + data mod jar
 src = os.path.join(ROOT, "data-mod", "src")
@@ -333,8 +347,38 @@ if any(v.get("level") != 100 or not v.get("replace") for v in skills.values()):
     fail("skill override must set replace=true and level=100")
 if "endrem:cryptic_eye" not in seen_items or "iceandfire_fabric:dragonsteel_fire_sword" not in seen_items:
     fail("expected key items missing from gating")
+if rest.get("magic_20_eye_ledger_boss", {}).get("items") != ["endrem:lost_eye"]:
+    fail("Lost Eye must be gated at Magic 20 (group magic_20_eye_ledger_boss)")
 if not any("restriction" in x or "skill" in x or "item" in x for x in fails):
     ok(f"LevelZ gating: {len(seen_items)} items in {len(rest)} restriction groups; bands {dict(bands)}; skill cap 100")
+
+# Lost Eye loot + boss drop data (v1.1.0)
+LOOT_OVERRIDE = "data/endrem/loot_table/minecraft/chests/abandoned_mineshaft.json"
+ADV = "data/axolochismp_data/advancement/lost_eye_illusioner.json"
+FUNC = "data/axolochismp_data/function/lost_eye_drop.mcfunction"
+try:
+    lt = json.load(open(os.path.join(src, *LOOT_OVERRIDE.split("/"))))
+    if lt.get("pools") != []:
+        fail("End Remastered chest loot override must be an empty table (pools: [])")
+except Exception as e:
+    fail(f"loot override missing or invalid: {e}")
+try:
+    adv = json.load(open(os.path.join(src, *ADV.split("/"))))
+    crit = adv["criteria"]["killed_illusioner"]
+    cond = crit["conditions"]["entity"]
+    if crit.get("trigger") != "minecraft:player_killed_entity":
+        fail("Lost Eye advancement trigger is not player_killed_entity")
+    if cond.get("predicate", {}).get("minecraft:entity_type") != "illusioner:illusioner":
+        fail("Lost Eye advancement does not target illusioner:illusioner")
+    if adv.get("rewards", {}).get("function") != "axolochismp_data:lost_eye_drop":
+        fail("Lost Eye advancement does not run axolochismp_data:lost_eye_drop")
+except Exception as e:
+    fail(f"Lost Eye advancement missing or invalid: {e}")
+func_txt = open(os.path.join(src, *FUNC.split("/"))).read() if os.path.exists(os.path.join(src, *FUNC.split("/"))) else ""
+if "give @s endrem:lost_eye 1" not in func_txt:
+    fail("Lost Eye function does not give endrem:lost_eye to the killer")
+if not entity_exists("illusioner:illusioner"):
+    fail("illusioner:illusioner is not in the entity index")
 
 jar = os.path.join(ROOT, LOCK["data_mod"]["path"])
 if not os.path.exists(jar):
@@ -342,16 +386,27 @@ if not os.path.exists(jar):
 else:
     with zipfile.ZipFile(jar) as z:
         names = set(z.namelist())
-        for need in ("fabric.mod.json", "data/levelz/restriction/axolochismp.json", "data/levelz/skill/axolochismp_skills.json"):
+        for need in ("fabric.mod.json", "data/levelz/restriction/axolochismp.json", "data/levelz/skill/axolochismp_skills.json",
+                     LOOT_OVERRIDE, ADV, FUNC):
             if need not in names:
                 fail(f"data jar missing {need}")
         fm = json.loads(z.read("fabric.mod.json"))
         if fm.get("id") != "axolochismp_data" or fm.get("depends", {}).get("minecraft") != "26.3":
             fail("data jar fabric.mod.json invalid")
-        if z.read("data/levelz/restriction/axolochismp.json") != open(os.path.join(src, "data", "levelz", "restriction", "axolochismp.json"), "rb").read():
-            fail("data jar restriction differs from source")
+        if fm.get("version") != LOCK["data_mod"]["version"]:
+            fail("data jar version does not match the lock")
+        if "endrem" not in fm.get("custom", {}).get("fabric:resource_load_order", {}).get("after", []):
+            fail("data jar must load its resources after endrem (fabric:resource_load_order)")
+        for base, _, files in os.walk(src):
+            for f in files:
+                full = os.path.join(base, f)
+                rel = os.path.relpath(full, src).replace(os.sep, "/")
+                if rel not in names:
+                    fail(f"data jar missing {rel}")
+                elif z.read(rel) != open(full, "rb").read():
+                    fail(f"data jar file differs from source: {rel}")
     if not any("data jar" in x for x in fails):
-        ok(f"data mod jar: {LOCK['data_mod']['file']} contains fabric.mod.json + LevelZ restriction + skill override")
+        ok(f"data mod jar: {LOCK['data_mod']['file']} has LevelZ data, the Lost Eye loot override, the Illusioner kill advancement + function, and loads after endrem")
 dm = os.path.join(ROOT, "mods", LOCK["data_mod"]["file"] + ".pw.toml")
 if os.path.exists(dm):
     h = hashlib.sha512(open(jar, "rb").read()).hexdigest()
@@ -395,6 +450,24 @@ if args.cache:
             bad += 1
     if not bad:
         ok(f"cache: {len(mods)}/{len(mods)} files present, sha1+sha512+size match, every jar is a Fabric mod")
+    # End Remastered loot injection must target the table our data mod overrides
+    er = next((m for m in mods if "endrem" in (m.get("file") or m["name"]).lower()), None)
+    if er:
+        with zipfile.ZipFile(os.path.join(args.cache, er.get("file") or er["name"])) as ez:
+            try:
+                lm = json.loads(ez.read("data/endrem/loot_modifiers/lost_eye.json"))
+                injected = "data/" + lm["loot_to_inject_id"].replace(":", "/loot_table/") + ".json"
+                src_tbl = json.loads(ez.read(injected))
+                if injected != LOOT_OVERRIDE:
+                    fail(f"Lost Eye loot injection table {injected} does not match our override {LOOT_OVERRIDE}")
+                if "endrem:lost_eye" not in json.dumps(src_tbl):
+                    fail("End Remastered Lost Eye table does not contain endrem:lost_eye (source changed)")
+                if lm.get("loot_table_id") != "minecraft:chests/abandoned_mineshaft":
+                    fail(f"Lost Eye loot injection target changed: {lm.get('loot_table_id')}")
+                if not any("Lost Eye loot" in x for x in fails):
+                    ok(f"Lost Eye source check: End Remastered injects endrem:lost_eye into {lm['loot_table_id']} via {injected}; our data mod overrides that exact table with an empty table")
+            except KeyError as e:
+                fail(f"End Remastered loot modifier file changed: missing {e}")
 if args.online:
     bad = 0
     for m in mods:

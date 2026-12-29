@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "axolochismp:guild_journal",
-  "revision": 1,
+  "revision": 2,
   "title": "AxolochiSMP Guild Journal",
   "chapters": [
     {
@@ -22,7 +22,7 @@
       "id": "axolochismp:sky_saddle_motion",
       "title": "Sky, Saddle & Motion",
       "ownership": "party",
-      "introduction": "Master ground, air, and Create: Fly travel across Biomes O' Plenty and the deep caves.",
+      "introduction": "Master ground, air, and Create travel across Biomes O' Plenty and the deep caves.",
       "completion": "No horizon is too far now."
     },
     {
@@ -36,14 +36,14 @@
       "id": "axolochismp:runes_relics_spellcraft",
       "title": "Runes, Relics & Spellcraft",
       "ownership": "party",
-      "introduction": "Unlock Spell Engine classes, Runes, and magical jewelry.",
+      "introduction": "Unlock Spell Engine classes (Wizards, Paladins & Priests), Runes, and spell gear.",
       "completion": "Every school of magic answers to you."
     },
     {
       "id": "axolochismp:delving_world_discovery",
       "title": "Delving & World Discovery",
       "ownership": "party",
-      "introduction": "Explore overworld biomes, structures, and the deep caves of Alex's Caves Continued.",
+      "introduction": "Explore overworld biomes, structures, and the deep caves.",
       "completion": "The map in your journal is full of stories."
     },
     {
@@ -64,7 +64,7 @@
       "id": "axolochismp:beyond_the_rift",
       "title": "Beyond the Rift",
       "ownership": "party",
-      "introduction": "Conquer Better Nether, Better End, VoidZ, and the endgame gear tiers.",
+      "introduction": "Conquer Better Nether, VoidZ, and the endgame gear tiers.",
       "completion": "You have gone beyond the rift and returned."
     }
   ],
@@ -704,11 +704,11 @@
       ]
     },
     {
-      "id": "axolochismp:ch2_rustic_pantry",
-      "title": "Rustic Pantry",
-      "description": "Craft storage crates and cook 3 different meals from Rustic Delight or More Delight.",
-      "hint": "The crate and the drawer are the first objectives. Then cook 3 distinct meals and press Mark Done.",
-      "icon": "cratedelight:apple_crate",
+      "id": "axolochismp:ch2_delightful_pantry",
+      "title": "Delightful Pantry",
+      "description": "Cook 3 different meals from More Delight, Chef's Delight, or Ube's Delight.",
+      "hint": "Make a Loaded Hamburger and some Toast from More Delight. Then cook 3 different meals and press Mark Done.",
+      "icon": "moredelight:loaded_hamburger",
       "chapter": "axolochismp:hearth_harvest",
       "ownership": "party",
       "prerequisites": {
@@ -719,25 +719,25 @@
       },
       "objectives": [
         {
-          "id": "axolochismp:ch2_rustic_pantry_1",
+          "id": "axolochismp:ch2_delightful_pantry_1",
           "type": "waybound:have",
           "version": 1,
           "data": {
-            "item": "cratedelight:apple_crate",
+            "item": "moredelight:loaded_hamburger",
             "count": 1
           }
         },
         {
-          "id": "axolochismp:ch2_rustic_pantry_2",
+          "id": "axolochismp:ch2_delightful_pantry_2",
           "type": "waybound:have",
           "version": 1,
           "data": {
-            "item": "storagedelight:acacia_drawer",
+            "item": "moredelight:toast",
             "count": 1
           }
         },
         {
-          "id": "axolochismp:ch2_rustic_pantry_3",
+          "id": "axolochismp:ch2_delightful_pantry_3",
           "type": "waybound:checkmark",
           "version": 1,
           "data": {}
@@ -745,7 +745,7 @@
       ],
       "rewards": [
         {
-          "id": "axolochismp:ch2_rustic_pantry_reward_1",
+          "id": "axolochismp:ch2_delightful_pantry_reward_1",
           "type": "waybound:item",
           "version": 1,
           "data": {
@@ -754,7 +754,7 @@
           }
         },
         {
-          "id": "axolochismp:ch2_rustic_pantry_reward_2",
+          "id": "axolochismp:ch2_delightful_pantry_reward_2",
           "type": "waybound:xp",
           "version": 1,
           "data": {
@@ -956,69 +956,6 @@
       ]
     },
     {
-      "id": "axolochismp:ch3_skyward_engineering",
-      "title": "Skyward Engineering",
-      "description": "Build and launch a working Create: Fly contraption.",
-      "hint": "Propellers, andesite casings, and a mechanical bearing are the core of your first flying machine.",
-      "icon": "create:propeller",
-      "chapter": "axolochismp:sky_saddle_motion",
-      "ownership": "party",
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch3_wings_of_timber"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch3_skyward_engineering_1",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "create:propeller",
-            "count": 1
-          }
-        },
-        {
-          "id": "axolochismp:ch3_skyward_engineering_2",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "create:andesite_casing",
-            "count": 4
-          }
-        },
-        {
-          "id": "axolochismp:ch3_skyward_engineering_3",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "create:mechanical_bearing",
-            "count": 1
-          }
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch3_skyward_engineering_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "minecraft:iron_ingot",
-            "count": 16
-          }
-        },
-        {
-          "id": "axolochismp:ch3_skyward_engineering_reward_2",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 200
-          }
-        }
-      ]
-    },
-    {
       "id": "axolochismp:ch3_ace_pilot",
       "title": "Ace Pilot",
       "description": "Equip an Elytra and complete an aerial flight challenge with Do a Barrel Roll enabled.",
@@ -1029,7 +966,7 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch3_skyward_engineering"
+          "axolochismp:ch3_wings_of_timber"
         ]
       },
       "objectives": [
@@ -1433,186 +1370,6 @@
       ]
     },
     {
-      "id": "axolochismp:ch5_keen_eye",
-      "title": "Keen Eye",
-      "description": "Craft an Archer bow or crossbow and clear a skeleton camp.",
-      "hint": "Archers gear needs Archery 25 (netherite, ruby, aether, aeternium: 30 to 40).",
-      "icon": "archers:heavy_crossbow",
-      "chapter": "axolochismp:runes_relics_spellcraft",
-      "ownership": "party",
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch5_awakening_the_craft"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch5_keen_eye_1",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "archers:composite_longbow",
-            "count": 1
-          }
-        },
-        {
-          "id": "axolochismp:ch5_keen_eye_2",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "archers:heavy_crossbow",
-            "count": 1
-          }
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch5_keen_eye_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "minecraft:arrow",
-            "count": 64
-          }
-        },
-        {
-          "id": "axolochismp:ch5_keen_eye_reward_2",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "minecraft:feather",
-            "count": 16
-          }
-        },
-        {
-          "id": "axolochismp:ch5_keen_eye_reward_3",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 200
-          }
-        }
-      ]
-    },
-    {
-      "id": "axolochismp:ch5_shadow_step",
-      "title": "Shadow Step",
-      "description": "Craft daggers or warrior gear and win a close-quarters duel.",
-      "hint": "Rogues & Warriors gear needs Melee 25 (higher tiers: 30 to 40).",
-      "icon": "rogues:iron_dagger",
-      "chapter": "axolochismp:runes_relics_spellcraft",
-      "ownership": "party",
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch5_awakening_the_craft"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch5_shadow_step_1",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "rogues:iron_dagger",
-            "count": 1
-          }
-        },
-        {
-          "id": "axolochismp:ch5_shadow_step_2",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "rogues:assassin_armor_chest",
-            "count": 1
-          }
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch5_shadow_step_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "minecraft:golden_apple",
-            "count": 2
-          }
-        },
-        {
-          "id": "axolochismp:ch5_shadow_step_reward_2",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 200
-          }
-        }
-      ]
-    },
-    {
-      "id": "axolochismp:ch5_jewelers_touch",
-      "title": "Jeweler's Touch",
-      "description": "Craft and equip a magical ring or necklace in Curios.",
-      "hint": "Jewelry needs Magic 25 (unique and netherite jewelry: 35).",
-      "icon": "jewelry:citrine_ring",
-      "chapter": "axolochismp:runes_relics_spellcraft",
-      "ownership": "party",
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch5_awakening_the_craft"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch5_jewelers_touch_1",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "jewelry:citrine_ring",
-            "count": 1
-          }
-        },
-        {
-          "id": "axolochismp:ch5_jewelers_touch_2",
-          "type": "waybound:have",
-          "version": 1,
-          "data": {
-            "item": "jewelry:citrine_necklace",
-            "count": 1
-          }
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch5_jewelers_touch_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "jewelry:citrine",
-            "count": 2
-          }
-        },
-        {
-          "id": "axolochismp:ch5_jewelers_touch_reward_2",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "jewelry:jade",
-            "count": 2
-          }
-        },
-        {
-          "id": "axolochismp:ch5_jewelers_touch_reward_3",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 200
-          }
-        }
-      ]
-    },
-    {
       "id": "axolochismp:ch6_cartographers_tour",
       "title": "Cartographer's Tour",
       "description": "Discover 5 distinct Biomes O' Plenty biomes using Nature's Compass.",
@@ -1748,90 +1505,6 @@
       ]
     },
     {
-      "id": "axolochismp:ch6_towers_and_towns",
-      "title": "Towers & Towns",
-      "description": "Visit a Towns and Towers or Repurposed Structures village or tower, then activate its Waystone.",
-      "hint": "Look for the new village and tower variants, then claim the Waystone there.",
-      "icon": "waystones:andesite_waystone",
-      "chapter": "axolochismp:delving_world_discovery",
-      "ownership": "party",
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch6_tavern_crawler"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch6_towers_and_towns_1",
-          "type": "waybound:checkmark",
-          "version": 1,
-          "data": {}
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch6_towers_and_towns_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "minecraft:emerald",
-            "count": 8
-          }
-        },
-        {
-          "id": "axolochismp:ch6_towers_and_towns_reward_2",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 150
-          }
-        }
-      ]
-    },
-    {
-      "id": "axolochismp:ch6_into_the_abyss",
-      "title": "Into the Abyss",
-      "description": "Discover a cave biome from Alex's Caves Continued.",
-      "hint": "Look for the mod's rare cave biomes underground. They are deep and hard to find without a compass.",
-      "icon": "alexscaves:abyssal_altar",
-      "chapter": "axolochismp:delving_world_discovery",
-      "ownership": "party",
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch6_towers_and_towns"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch6_into_the_abyss_1",
-          "type": "waybound:checkmark",
-          "version": 1,
-          "data": {}
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch6_into_the_abyss_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "minecraft:golden_apple",
-            "count": 2
-          }
-        },
-        {
-          "id": "axolochismp:ch6_into_the_abyss_reward_2",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 200
-          }
-        }
-      ]
-    },
-    {
       "id": "axolochismp:ch6_wild_encounters",
       "title": "Wild Encounters",
       "description": "Observe or befriend a mob from Naturalist or Friends&Foes.",
@@ -1920,6 +1593,42 @@
           "version": 1,
           "data": {
             "points": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_the_illusioner",
+      "title": "The Illusioner",
+      "description": "Find the hidden basement under a woodland mansion, start the boss fight, and defeat The Illusioner. He drops the Lost Eye.",
+      "hint": "Go to a woodland mansion. Find the room with sculk and right-click the note block under it to start the fight. The Illusioner has 2 phases and 15 attacks. The Lost Eye is yours when he dies.",
+      "icon": "endrem:lost_eye",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_mutant_outbreak"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_the_illusioner_1",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "illusioner:illusioner",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_the_illusioner_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 600
           }
         }
       ]
@@ -2647,8 +2356,8 @@
     {
       "id": "axolochismp:eye_lost_eye",
       "title": "Lost Eye",
-      "description": "Lost Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: forged by the first blacksmiths of time. Found in abandoned mineshaft chests.",
-      "hint": "Lore: forged by the first blacksmiths of time. Found in abandoned mineshaft chests.",
+      "description": "Lost Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: forged by the first blacksmiths of time. Lost in the hidden basement under a woodland mansion. Defeat The Illusioner to claim it.",
+      "hint": "Lore: forged by the first blacksmiths of time. Lost in the hidden basement under a woodland mansion. Defeat The Illusioner to claim it.",
       "icon": "endrem:lost_eye",
       "chapter": "axolochismp:sixteen_eyes_ledger",
       "ownership": "party",
@@ -2966,58 +2675,6 @@
       ]
     },
     {
-      "id": "axolochismp:ch9_horizons_of_better_end",
-      "title": "Horizons of Better End",
-      "description": "Explore 3 Better End biomes and collect their End materials.",
-      "hint": "BetterEnd adds new End biomes, plants, and gear. Collect materials from three different biomes.",
-      "icon": "minecraft:ender_pearl",
-      "chapter": "axolochismp:beyond_the_rift",
-      "ownership": "party",
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch8_eye_ledger_complete",
-          "axolochismp:ch9_depths_of_better_nether"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch9_horizons_of_better_end_1",
-          "type": "waybound:checkmark",
-          "version": 1,
-          "data": {}
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch9_horizons_of_better_end_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "minecraft:ender_pearl",
-            "count": 8
-          }
-        },
-        {
-          "id": "axolochismp:ch9_horizons_of_better_end_reward_2",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "minecraft:shulker_shell",
-            "count": 4
-          }
-        },
-        {
-          "id": "axolochismp:ch9_horizons_of_better_end_reward_3",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 400
-          }
-        }
-      ]
-    },
-    {
       "id": "axolochismp:ch9_rift_walker",
       "title": "Rift Walker",
       "description": "Enter the VoidZ dimension through a Void Portal and defeat the Void Shadow.",
@@ -3028,7 +2685,8 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch9_horizons_of_better_end"
+          "axolochismp:ch8_eye_ledger_complete",
+          "axolochismp:ch9_depths_of_better_nether"
         ]
       },
       "objectives": [
@@ -3073,7 +2731,7 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch9_horizons_of_better_end"
+          "axolochismp:ch9_depths_of_better_nether"
         ]
       },
       "objectives": [

@@ -9,19 +9,39 @@ Inputs:
 import json, os, hashlib, zipfile, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PACK_VERSION = "1.0.0"
+PACK_VERSION = "1.1.0"
 MC = "26.3"
 FABRIC = "0.20.1"
 JAVA = "25"
 PACK_NAME = "AxolochiSMP"
 AUTHOR = "Axellgamer"
 REPO = "Axellgamer/axolochismp-pack"
-DATA_MOD_VERSION = "1.0.0"
+DATA_MOD_VERSION = "1.1.0"
 DATA_MOD_FILE = f"axolochismp-data-{DATA_MOD_VERSION}.jar"
 
 EXCLUDED = [
     {"name": "Silent Gear", "source": "Modrinth (silent-gear)", "reason": "No 26.3 Fabric build. The 26.3 and 26.4 files are NeoForge only."},
     {"name": "Paragliders", "source": "Modrinth (paragliders)", "reason": "No 26.3 Fabric build. The 26.3 file is NeoForge only."},
+]
+
+# Cut in 1.1.0 to make the pack lighter (no performance mods added).
+REMOVED_IN_1_1 = [
+    {"name": "Alex's Caves Continued", "file": "alexscaves-1.1.3-fabric+26.3.jar", "reason": "Content cut for RAM (72.4 MB of cave biomes and mobs)."},
+    {"name": "BetterEnd", "file": "better-end-26.303.0-fabric.jar", "reason": "Content cut for RAM (90.9 MB of End biomes). Better Nether stays."},
+    {"name": "Create Fly", "file": "create-fly-26.3-6.0.9-3.jar", "reason": "Content cut for RAM. Create is not needed by the rest of the pack."},
+    {"name": "Repurposed Structures - Fabric", "file": "repurposed_structures-7.8.6+26.3-fabric.jar", "reason": "Content cut for RAM. Dungeons and Taverns, ATi Structures, and MVS stay."},
+    {"name": "Towns and Towers", "file": "t_and_t-fabric-neoforge-1.13.13.jar", "reason": "Content cut for RAM (many extra village and tower pieces)."},
+    {"name": "Storage Delight", "file": "storagedelight-26.10.05-26.3-fabric.jar", "reason": "Content cut for RAM. Farmer's Delight, Chef's Delight, More Delight, and Ube's Delight stay."},
+    {"name": "Crate Delight", "file": "cratedelight-26.12.22-26.3-fabric.jar", "reason": "Content cut for RAM."},
+    {"name": "Rustic Delight", "file": "rusticdelight-fabric-26.3-1.7.0.jar", "reason": "Content cut for RAM."},
+    {"name": "Archers (RPG Series)", "file": "archers-fabric-3.1.4+26.3.jar", "reason": "Content cut for RAM. Wizards and Paladins & Priests stay."},
+    {"name": "Rogues & Warriors (RPG Series)", "file": "rogues-fabric-3.1.4.1+26.3.jar", "reason": "Content cut for RAM. Wizards and Paladins & Priests stay."},
+    {"name": "Jewelry (RPG Series)", "file": "jewelry-fabric-2.5.2+26.3.jar", "reason": "Content cut for RAM. Wizards and Paladins & Priests stay."},
+    {"name": "Bundle API", "file": "bundle-api-fabric-5.0.0+26.3.jar", "reason": "Library: Runes bundles its own copy; no other mod needs the top-level jar."},
+    {"name": "CodxLib", "file": "codxlib-1.6.1-fabric+26.3.jar", "reason": "Library: only Alex's Caves Continued needed it."},
+    {"name": "Cristel Lib", "file": "cristellib-fabric-26.3-3.1.13.jar", "reason": "Library: only Towns and Towers needed it."},
+    {"name": "Ranged Weapon API", "file": "ranged_weapon_api-fabric-4.0.0+26.3.jar", "reason": "Library: only Archers needed it."},
+    {"name": "Trinkets Updated", "file": "trinkets-4.2.1+26.3.jar", "reason": "Library: only Jewelry needed it."},
 ]
 
 mods = json.load(open("/tmp/all_mods.json"))["mods"]
@@ -76,6 +96,7 @@ lock = {
     "data_mod": {"file": DATA_MOD_FILE, "version": DATA_MOD_VERSION,
                  "path": f"data-mod/{DATA_MOD_FILE}", "side": "both"},
     "excluded": EXCLUDED,
+    "removed_in_1_1": REMOVED_IN_1_1,
     "mods": records,
 }
 os.makedirs(os.path.join(ROOT, "tools"), exist_ok=True)
@@ -161,7 +182,7 @@ open(os.path.join(mods_dir, DATA_MOD_FILE + ".pw.toml"), "w").write("\n".join([
 os.makedirs(os.path.join(ROOT, "config"), exist_ok=True)
 open(os.path.join(ROOT, "config", "levelz.json5"), "w").write("""{
   // LevelZ config for AxolochiSMP (Fabric 26.3).
-  // Skill max levels are raised to 100 by the data pack in axolochismp-data-1.0.0.jar,
+  // Skill max levels are raised to 100 by the data pack in axolochismp-data-1.1.0.jar,
   // so the 60+ endgame requirements are reachable.
 
   // Keep the built-in vanilla restrictions and add the pack restrictions.
@@ -242,7 +263,7 @@ mr_index = {
     "game": "minecraft",
     "versionId": PACK_VERSION,
     "name": PACK_NAME,
-    "summary": "AxolochiSMP modpack for Minecraft 26.3 (Fabric). 120 mods, LevelZ gating, and the Waybound Guild Journal.",
+    "summary": f"AxolochiSMP modpack for Minecraft 26.3 (Fabric). {len(records) + 1} mods, LevelZ gating, The Illusioner, and the Waybound Guild Journal.",
     "files": manifest_entries,
     "dependencies": {"minecraft": MC, "fabric-loader": FABRIC},
 }
