@@ -1,0 +1,13 @@
+name = "Sizeable Foliage"
+filename = "sizeable_foliage-fabric-26.3-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "ba34e99be01bb6fafdf3ae628275d023de94aa2e8866498b0044a291eacf737b07e9ae8e9a4a07d442af3a2aaa449f283d29cdb348ffa2797666f05a27854ada"
+url = "https://cdn.modrinth.com/data/lgD8igI0/versions/xSKxlARu/sizeable_foliage-fabric-26.3-1.4.0.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "lgD8igI0"
+version = "xSKxlARu"

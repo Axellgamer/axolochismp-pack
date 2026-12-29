@@ -1,0 +1,13 @@
+name = "Antarchy"
+filename = "antarchy-2.6.3+26.3-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "7ee2d89fcd9e683d14d8de761da8333a52f921802e534056888d9dd927fa4251404c9afa911f79b589390b8b524bf14f633b6ccc394249795bb4221268259cd5"
+url = "https://cdn.modrinth.com/data/bnrJEOg5/versions/ihpjZcyJ/antarchy-2.6.3%2B26.3-fabric.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "bnrJEOg5"
+version = "ihpjZcyJ"

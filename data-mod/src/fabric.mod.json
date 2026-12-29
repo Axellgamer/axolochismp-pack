@@ -1,0 +1,17 @@
+{
+ "schemaVersion": 1,
+ "id": "axolochismp_data",
+ "version": "1.0.0",
+ "name": "AxolochiSMP Data (LevelZ gating)",
+ "description": "Data-only companion for the AxolochiSMP pack. Adds LevelZ item requirements and raises the LevelZ skill cap to 100.",
+ "authors": [
+  "Axellgamer"
+ ],
+ "license": "MIT",
+ "environment": "*",
+ "depends": {
+  "fabricloader": ">=0.19.5",
+  "minecraft": "26.3",
+  "java": ">=25"
+ }
+}

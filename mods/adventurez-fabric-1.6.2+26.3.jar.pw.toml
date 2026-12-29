@@ -1,0 +1,13 @@
+name = "AdventureZ"
+filename = "adventurez-fabric-1.6.2+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f7bd6ce1aba839d703d72114de8c2596c0b010587f07fe356639a8ab44a3659bb740ada0b998a5045dcfa7a419feb6b347a5de08d725acc922f997033fef77c0"
+url = "https://cdn.modrinth.com/data/defK2XM3/versions/a6sB8BKg/adventurez-fabric-1.6.2%2B26.3.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "defK2XM3"
+version = "a6sB8BKg"

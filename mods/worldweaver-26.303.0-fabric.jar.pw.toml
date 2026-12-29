@@ -1,0 +1,13 @@
+name = "World Weaver"
+filename = "worldweaver-26.303.0-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "24f9d8487e2c4c1b84adb9a217fc32fc6744628802a7449076ce672fe70b5873bb60d0f8bdda2d13516c76171f9470f0fbf494fb95b0b1bd00a56c57f351fedb"
+url = "https://cdn.modrinth.com/data/RiN8rDVs/versions/nuoLrwz1/worldweaver-26.303.0-fabric.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "RiN8rDVs"
+version = "nuoLrwz1"

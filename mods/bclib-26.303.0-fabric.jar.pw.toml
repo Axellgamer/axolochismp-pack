@@ -1,0 +1,13 @@
+name = "BCLib"
+filename = "bclib-26.303.0-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "c2be95c933b2d3e505baed79853beeaffc5b15474b0647dc99995982a135bb3aed0c085a24c55b5ed969f14536e86026a5ce61752c767045b29ab2a7804d4c08"
+url = "https://cdn.modrinth.com/data/BgNRHReB/versions/mHYU0PyA/bclib-26.303.0-fabric.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "BgNRHReB"
+version = "mHYU0PyA"

@@ -1,0 +1,3150 @@
+{
+  "schema": 1,
+  "id": "axolochismp:guild_journal",
+  "revision": 1,
+  "title": "AxolochiSMP Guild Journal",
+  "chapters": [
+    {
+      "id": "axolochismp:first_steps",
+      "title": "First Steps & Homestead",
+      "ownership": "party",
+      "introduction": "Survive, settle down, and learn to navigate without a minimap. Then take your first Guild contract.",
+      "completion": "Your homestead stands and the Guild knows your name."
+    },
+    {
+      "id": "axolochismp:hearth_harvest",
+      "title": "Hearth, Harvest & Taverns",
+      "ownership": "party",
+      "introduction": "Build a kitchen that feeds the SMP. Farmer's Delight and its add-ons are the heart of every tavern.",
+      "completion": "Your tavern table is full and the Guild is fed."
+    },
+    {
+      "id": "axolochismp:sky_saddle_motion",
+      "title": "Sky, Saddle & Motion",
+      "ownership": "party",
+      "introduction": "Master ground, air, and Create: Fly travel across Biomes O' Plenty and the deep caves.",
+      "completion": "No horizon is too far now."
+    },
+    {
+      "id": "axolochismp:steel_silent_forging",
+      "title": "Steel & Combat",
+      "ownership": "party",
+      "introduction": "Master melee weapons, shields, and anvil work with Better Combat, MedievalWeapons, and Epic Knights.",
+      "completion": "You hold the line in steel."
+    },
+    {
+      "id": "axolochismp:runes_relics_spellcraft",
+      "title": "Runes, Relics & Spellcraft",
+      "ownership": "party",
+      "introduction": "Unlock Spell Engine classes, Runes, and magical jewelry.",
+      "completion": "Every school of magic answers to you."
+    },
+    {
+      "id": "axolochismp:delving_world_discovery",
+      "title": "Delving & World Discovery",
+      "ownership": "party",
+      "introduction": "Explore overworld biomes, structures, and the deep caves of Alex's Caves Continued.",
+      "completion": "The map in your journal is full of stories."
+    },
+    {
+      "id": "axolochismp:monster_hunts_apex_bosses",
+      "title": "Monster Hunts & Apex Bosses",
+      "ownership": "party",
+      "introduction": "Check off threats from Boss Checklist and bring down every major boss.",
+      "completion": "The apex threats are gone. The SMP is safe."
+    },
+    {
+      "id": "axolochismp:sixteen_eyes_ledger",
+      "title": "The Sixteen Eyes Ledger",
+      "ownership": "party",
+      "introduction": "Track all 16 End Remastered eyes. Each entry gives a lore hint for its biome, structure, boss, or recipe.",
+      "completion": "The ledger is complete. The End portal awaits."
+    },
+    {
+      "id": "axolochismp:beyond_the_rift",
+      "title": "Beyond the Rift",
+      "ownership": "party",
+      "introduction": "Conquer Better Nether, Better End, VoidZ, and the endgame gear tiers.",
+      "completion": "You have gone beyond the rift and returned."
+    }
+  ],
+  "types": [],
+  "quests": [
+    {
+      "id": "axolochismp:ch1_open_the_ledger",
+      "title": "Open the Ledger",
+      "description": "Open the Waybound Journal (default key: J) and pin your first quest.",
+      "hint": "Press J, open this chapter, and pin a quest. Then press Mark Done here.",
+      "icon": "minecraft:written_book",
+      "chapter": "axolochismp:first_steps",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:ch1_open_the_ledger_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch1_open_the_ledger_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:bread",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch1_open_the_ledger_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch1_roots_and_shelter",
+      "title": "Roots & Shelter",
+      "description": "Build a starter base and set your spawn point.",
+      "hint": "Place a crafting table and a bed. Sleep once to set your spawn.",
+      "icon": "minecraft:crafting_table",
+      "chapter": "axolochismp:first_steps",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_open_the_ledger"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch1_roots_and_shelter_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "minecraft:crafting_table",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch1_roots_and_shelter_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "minecraft:red_bed",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch1_roots_and_shelter_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:oak_planks",
+            "count": 32
+          }
+        },
+        {
+          "id": "axolochismp:ch1_roots_and_shelter_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:torch",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch1_roots_and_shelter_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch1_waystone_network",
+      "title": "The Waystone Network",
+      "description": "Craft or activate your first Waystone.",
+      "hint": "Craft any Waystone, place it, and activate it. Waystones become your fast-travel network.",
+      "icon": "waystones:andesite_waystone",
+      "chapter": "axolochismp:first_steps",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_roots_and_shelter"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch1_waystone_network_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch1_waystone_network_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "waystones:warp_stone",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch1_waystone_network_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch1_wayfarers_instinct",
+      "title": "Wayfarer's Instinct",
+      "description": "Craft a Nature's Compass and an Explorer's Compass.",
+      "hint": "These two compasses replace the removed minimap and Jade. Keep both in your backpack.",
+      "icon": "explorerscompass:explorerscompass",
+      "chapter": "axolochismp:first_steps",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_roots_and_shelter"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch1_wayfarers_instinct_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "naturescompass:naturescompass",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch1_wayfarers_instinct_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "explorerscompass:explorerscompass",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch1_wayfarers_instinct_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:leather",
+            "count": 4
+          }
+        },
+        {
+          "id": "axolochismp:ch1_wayfarers_instinct_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:paper",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch1_wayfarers_instinct_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch1_first_guild_contract",
+      "title": "First Guild Contract",
+      "description": "Visit a village Quest Board and complete 1 Community Job.",
+      "hint": "Find a Waybound Quest Board in a village. Take a request or a Community job and deliver it.",
+      "icon": "minecraft:emerald",
+      "chapter": "axolochismp:first_steps",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_waystone_network"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch1_first_guild_contract_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch1_first_guild_contract_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:emerald",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch1_first_guild_contract_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch1_backpack_bound",
+      "title": "Backpack Bound",
+      "description": "Craft and equip a Traveler's Backpack.",
+      "hint": "Craft the Standard backpack and place it to wear it. It keeps your supplies safe on long trips.",
+      "icon": "travelersbackpack:standard",
+      "chapter": "axolochismp:first_steps",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_roots_and_shelter"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch1_backpack_bound_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "travelersbackpack:standard",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch1_backpack_bound_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:leather",
+            "count": 6
+          }
+        },
+        {
+          "id": "axolochismp:ch1_backpack_bound_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:iron_ingot",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch1_backpack_bound_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch1_lift_and_carry",
+      "title": "Lift & Carry",
+      "description": "Use Carry On to move a chest or an animal into your base.",
+      "hint": "Empty your hands except for one item, then right-click a chest or a mob while sneaking.",
+      "icon": "minecraft:chest",
+      "chapter": "axolochismp:first_steps",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_roots_and_shelter"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch1_lift_and_carry_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch1_lift_and_carry_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:lead",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch1_lift_and_carry_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:name_tag",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch1_lift_and_carry_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch1_lumber_and_vein",
+      "title": "Lumber & Vein",
+      "description": "Harvest ore or logs using VeinMiner and RightClickHarvest.",
+      "hint": "Hold the VeinMiner key while mining a vein or a tree. Right-click a crop to harvest and replant it.",
+      "icon": "minecraft:iron_pickaxe",
+      "chapter": "axolochismp:first_steps",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_roots_and_shelter"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch1_lumber_and_vein_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch1_lumber_and_vein_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:iron_ingot",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch1_lumber_and_vein_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:wheat_seeds",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch1_lumber_and_vein_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch2_the_cooking_pot",
+      "title": "The Cooking Pot",
+      "description": "Craft a Stove, a Cooking Pot, and a Skillet (Farmer's Delight).",
+      "hint": "Cook a meal in the pot and fry one in the skillet to test the kitchen.",
+      "icon": "farmersdelight:cooking_pot",
+      "chapter": "axolochismp:hearth_harvest",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_lumber_and_vein"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch2_the_cooking_pot_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "farmersdelight:cooking_pot",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch2_the_cooking_pot_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "farmersdelight:skillet",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch2_the_cooking_pot_3",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "farmersdelight:stove",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch2_the_cooking_pot_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:bone_meal",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch2_the_cooking_pot_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:wheat_seeds",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch2_the_cooking_pot_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch2_cutting_board_mastery",
+      "title": "Cutting Board Mastery",
+      "description": "Craft a Cutting Board and an Iron Knife.",
+      "hint": "Use the knife and board to cut ingredients into new ones.",
+      "icon": "farmersdelight:cutting_board",
+      "chapter": "axolochismp:hearth_harvest",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch2_the_cooking_pot"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch2_cutting_board_mastery_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "farmersdelight:cutting_board",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch2_cutting_board_mastery_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "farmersdelight:iron_knife",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch2_cutting_board_mastery_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:cooked_beef",
+            "count": 4
+          }
+        },
+        {
+          "id": "axolochismp:ch2_cutting_board_mastery_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch2_chefs_apprentice",
+      "title": "Chef's Apprentice",
+      "description": "Trade with a Chef or Cook villager, or trade for Chef's Delight food.",
+      "hint": "Chef's Delight adds Chef and Cook villagers. Trade any meal from them.",
+      "icon": "minecraft:emerald",
+      "chapter": "axolochismp:hearth_harvest",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch2_cutting_board_mastery"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch2_chefs_apprentice_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch2_chefs_apprentice_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:emerald",
+            "count": 6
+          }
+        },
+        {
+          "id": "axolochismp:ch2_chefs_apprentice_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch2_tropical_tastes",
+      "title": "Tropical Tastes",
+      "description": "Harvest Ube and cook dishes from Ube's Delight.",
+      "hint": "Halo-halo and Ube milk tea are two of the dishes you can make.",
+      "icon": "ubesdelight:halo_halo",
+      "chapter": "axolochismp:hearth_harvest",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch2_the_cooking_pot"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch2_tropical_tastes_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "ubesdelight:halo_halo",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch2_tropical_tastes_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "ubesdelight:milk_tea_ube",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch2_tropical_tastes_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "ubesdelight:pandesal",
+            "count": 4
+          }
+        },
+        {
+          "id": "axolochismp:ch2_tropical_tastes_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "ubesdelight:cookie_ube",
+            "count": 4
+          }
+        },
+        {
+          "id": "axolochismp:ch2_tropical_tastes_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch2_rustic_pantry",
+      "title": "Rustic Pantry",
+      "description": "Craft storage crates and cook 3 different meals from Rustic Delight or More Delight.",
+      "hint": "The crate and the drawer are the first objectives. Then cook 3 distinct meals and press Mark Done.",
+      "icon": "cratedelight:apple_crate",
+      "chapter": "axolochismp:hearth_harvest",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch2_cutting_board_mastery"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch2_rustic_pantry_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "cratedelight:apple_crate",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch2_rustic_pantry_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "storagedelight:acacia_drawer",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch2_rustic_pantry_3",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch2_rustic_pantry_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:golden_apple",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch2_rustic_pantry_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch2_feast_on_the_table",
+      "title": "Feast on the Table",
+      "description": "Place a feast or 3D food item down inside a tavern or your base.",
+      "hint": "3D Placeable Food turns meals into placeable decoration. Put one on a table.",
+      "icon": "placeable_food:big_hamburger",
+      "chapter": "axolochismp:hearth_harvest",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch2_cutting_board_mastery"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch2_feast_on_the_table_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "placeable_food:big_hamburger",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch2_feast_on_the_table_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "placeable_food:bread",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch2_feast_on_the_table_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:lantern",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch2_feast_on_the_table_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch2_supply_the_guild",
+      "title": "Supply the Guild",
+      "description": "Deliver cooked meals to a Quest Board community job.",
+      "hint": "Post or take a Community job for cooked food at any Quest Board. Repeat this job as often as you like.",
+      "icon": "minecraft:emerald",
+      "chapter": "axolochismp:hearth_harvest",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch2_feast_on_the_table"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch2_supply_the_guild_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch2_supply_the_guild_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:emerald",
+            "count": 12
+          }
+        },
+        {
+          "id": "axolochismp:ch2_supply_the_guild_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch3_saddle_up",
+      "title": "Saddle Up",
+      "description": "Tame a horse and inspect its stats (Icy's Better Horses).",
+      "hint": "Tame a horse, then check its breed, speed, and jump with the mod's info key or item.",
+      "icon": "minecraft:saddle",
+      "chapter": "axolochismp:sky_saddle_motion",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch2_the_cooking_pot"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch3_saddle_up_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch3_saddle_up_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:golden_carrot",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch3_saddle_up_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch3_wings_of_timber",
+      "title": "Wings of Timber",
+      "description": "Build your first airship or biplane.",
+      "hint": "Craft the Airship or the Biplane from Immersive Aircraft and take off.",
+      "icon": "immersive_aircraft:airship",
+      "chapter": "axolochismp:sky_saddle_motion",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch3_saddle_up"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch3_wings_of_timber_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "immersive_aircraft:airship",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch3_wings_of_timber_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:coal",
+            "count": 32
+          }
+        },
+        {
+          "id": "axolochismp:ch3_wings_of_timber_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:iron_ingot",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch3_wings_of_timber_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch3_skyward_engineering",
+      "title": "Skyward Engineering",
+      "description": "Build and launch a working Create: Fly contraption.",
+      "hint": "Propellers, andesite casings, and a mechanical bearing are the core of your first flying machine.",
+      "icon": "create:propeller",
+      "chapter": "axolochismp:sky_saddle_motion",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch3_wings_of_timber"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch3_skyward_engineering_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "create:propeller",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch3_skyward_engineering_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "create:andesite_casing",
+            "count": 4
+          }
+        },
+        {
+          "id": "axolochismp:ch3_skyward_engineering_3",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "create:mechanical_bearing",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch3_skyward_engineering_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:iron_ingot",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch3_skyward_engineering_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch3_ace_pilot",
+      "title": "Ace Pilot",
+      "description": "Equip an Elytra and complete an aerial flight challenge with Do a Barrel Roll enabled.",
+      "hint": "Take off with a firework, then roll, pitch, and land. Press Mark Done after your flight.",
+      "icon": "minecraft:elytra",
+      "chapter": "axolochismp:sky_saddle_motion",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch3_skyward_engineering"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch3_ace_pilot_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "minecraft:elytra",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch3_ace_pilot_2",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch3_ace_pilot_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:firework_rocket",
+            "count": 32
+          }
+        },
+        {
+          "id": "axolochismp:ch3_ace_pilot_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 250
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch4_feel_the_impact",
+      "title": "Feel the Impact",
+      "description": "Test Punchy! combat combos and Punchy! Moves on hostile mobs.",
+      "hint": "Hit mobs with Punchy! attacks, then try a Punchy! Moves ability (check Controls for its keys).",
+      "icon": "minecraft:iron_sword",
+      "chapter": "axolochismp:steel_silent_forging",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_lumber_and_vein"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch4_feel_the_impact_1",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "minecraft:zombie",
+            "count": 3
+          }
+        },
+        {
+          "id": "axolochismp:ch4_feel_the_impact_2",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch4_feel_the_impact_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:cooked_beef",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch4_feel_the_impact_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch4_better_than_vanilla",
+      "title": "Better Than Vanilla",
+      "description": "Craft a weapon from MedievalWeapons and a heavy battle axe.",
+      "hint": "MedievalWeapons needs level 20 in Melee. Axes Are Weapons lets axes work with Better Combat.",
+      "icon": "medievalweapons:iron_long_sword",
+      "chapter": "axolochismp:steel_silent_forging",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch4_feel_the_impact"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch4_better_than_vanilla_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "medievalweapons:iron_long_sword",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch4_better_than_vanilla_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "medievalweapons:iron_big_axe",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch4_better_than_vanilla_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:iron_ingot",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch4_better_than_vanilla_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch4_knight_of_the_realm",
+      "title": "Knight of the Realm",
+      "description": "Forge a piece of Epic Knights armor or a shield.",
+      "hint": "Epic Knights armor and shields need level 20 to 40 in Defense. Check the LevelZ skill screen (K).",
+      "icon": "magistuarmory:knight_chestplate",
+      "chapter": "axolochismp:steel_silent_forging",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch4_better_than_vanilla"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch4_knight_of_the_realm_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "magistuarmory:knight_chestplate",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch4_knight_of_the_realm_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "magistuarmory:steel_heatershield",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch4_knight_of_the_realm_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:iron_ingot",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch4_knight_of_the_realm_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch4_easy_maintenance",
+      "title": "Easy Maintenance",
+      "description": "Repair or combine enchanted gear on an anvil.",
+      "hint": "Easy Anvils removes the too-expensive limit and keeps enchantments. Repair one item, then press Mark Done.",
+      "icon": "minecraft:anvil",
+      "chapter": "axolochismp:steel_silent_forging",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch4_knight_of_the_realm"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch4_easy_maintenance_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch4_easy_maintenance_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:experience_bottle",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch4_easy_maintenance_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_awakening_the_craft",
+      "title": "Awakening the Craft",
+      "description": "Craft a Rune Crafting Altar and etch your first Rune.",
+      "hint": "Runes needs Magic 10 for the altar and arcane stone, and Magic 25 for elemental rune stones.",
+      "icon": "runes:crafting_altar",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch4_feel_the_impact"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_awakening_the_craft_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "runes:crafting_altar",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_awakening_the_craft_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "runes:arcane_stone",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_awakening_the_craft_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:lapis_lazuli",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch5_awakening_the_craft_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_path_of_the_wizard",
+      "title": "Path of the Wizard",
+      "description": "Craft a Wizard staff and spell book, then cast 10 spells.",
+      "hint": "Spell gear needs Magic 25 (Magic 30 to 40 for ruby, aether, and netherite gear).",
+      "icon": "wizards:staff_fire",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch5_awakening_the_craft"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_path_of_the_wizard_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "wizards:staff_fire",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_path_of_the_wizard_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "wizards:spell_book_arcane",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_path_of_the_wizard_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:lapis_lazuli",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch5_path_of_the_wizard_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_oath_of_the_light",
+      "title": "Oath of the Light",
+      "description": "Craft a Paladin or Priest weapon or spell book.",
+      "hint": "Paladins & Priests gear needs level 25 to 40 in the matching skill.",
+      "icon": "paladins:holy_staff",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch5_awakening_the_craft"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_oath_of_the_light_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "paladins:holy_staff",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_oath_of_the_light_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "paladins:spell_book_paladin",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_oath_of_the_light_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:gold_ingot",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch5_oath_of_the_light_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_keen_eye",
+      "title": "Keen Eye",
+      "description": "Craft an Archer bow or crossbow and clear a skeleton camp.",
+      "hint": "Archers gear needs Archery 25 (netherite, ruby, aether, aeternium: 30 to 40).",
+      "icon": "archers:heavy_crossbow",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch5_awakening_the_craft"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_keen_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "archers:composite_longbow",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_keen_eye_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "archers:heavy_crossbow",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_keen_eye_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:arrow",
+            "count": 64
+          }
+        },
+        {
+          "id": "axolochismp:ch5_keen_eye_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:feather",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch5_keen_eye_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_shadow_step",
+      "title": "Shadow Step",
+      "description": "Craft daggers or warrior gear and win a close-quarters duel.",
+      "hint": "Rogues & Warriors gear needs Melee 25 (higher tiers: 30 to 40).",
+      "icon": "rogues:iron_dagger",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch5_awakening_the_craft"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_shadow_step_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "rogues:iron_dagger",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_shadow_step_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "rogues:assassin_armor_chest",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_shadow_step_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:golden_apple",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch5_shadow_step_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_jewelers_touch",
+      "title": "Jeweler's Touch",
+      "description": "Craft and equip a magical ring or necklace in Curios.",
+      "hint": "Jewelry needs Magic 25 (unique and netherite jewelry: 35).",
+      "icon": "jewelry:citrine_ring",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch5_awakening_the_craft"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_jewelers_touch_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "jewelry:citrine_ring",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_jewelers_touch_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "jewelry:citrine_necklace",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_jewelers_touch_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "jewelry:citrine",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch5_jewelers_touch_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "jewelry:jade",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch5_jewelers_touch_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch6_cartographers_tour",
+      "title": "Cartographer's Tour",
+      "description": "Discover 5 distinct Biomes O' Plenty biomes using Nature's Compass.",
+      "hint": "Biomes O' Plenty is the only biome mod in this pack. Use Nature's Compass to find each biome.",
+      "icon": "naturescompass:naturescompass",
+      "chapter": "axolochismp:delving_world_discovery",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch1_wayfarers_instinct"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch6_cartographers_tour_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch6_cartographers_tour_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:spyglass",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch6_cartographers_tour_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch6_ruins_of_the_past",
+      "title": "Ruins of the Past",
+      "description": "Locate and loot an ATi structure or a Moog's Voyager ruin.",
+      "hint": "Use Explorer's Compass and search for an ATi Structures or MVS structure.",
+      "icon": "explorerscompass:explorerscompass",
+      "chapter": "axolochismp:delving_world_discovery",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch6_cartographers_tour"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch6_ruins_of_the_past_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch6_ruins_of_the_past_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:cooked_beef",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch6_ruins_of_the_past_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:torch",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch6_ruins_of_the_past_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch6_tavern_crawler",
+      "title": "Tavern Crawler",
+      "description": "Clear a Dungeons and Taverns dungeon or visit a tavern.",
+      "hint": "Dungeons and Taverns adds new dungeons and taverns to the overworld.",
+      "icon": "minecraft:emerald",
+      "chapter": "axolochismp:delving_world_discovery",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch6_ruins_of_the_past"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch6_tavern_crawler_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch6_tavern_crawler_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:emerald",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch6_tavern_crawler_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch6_towers_and_towns",
+      "title": "Towers & Towns",
+      "description": "Visit a Towns and Towers or Repurposed Structures village or tower, then activate its Waystone.",
+      "hint": "Look for the new village and tower variants, then claim the Waystone there.",
+      "icon": "waystones:andesite_waystone",
+      "chapter": "axolochismp:delving_world_discovery",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch6_tavern_crawler"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch6_towers_and_towns_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch6_towers_and_towns_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:emerald",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch6_towers_and_towns_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch6_into_the_abyss",
+      "title": "Into the Abyss",
+      "description": "Discover a cave biome from Alex's Caves Continued.",
+      "hint": "Look for the mod's rare cave biomes underground. They are deep and hard to find without a compass.",
+      "icon": "alexscaves:abyssal_altar",
+      "chapter": "axolochismp:delving_world_discovery",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch6_towers_and_towns"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch6_into_the_abyss_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch6_into_the_abyss_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:golden_apple",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch6_into_the_abyss_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch6_wild_encounters",
+      "title": "Wild Encounters",
+      "description": "Observe or befriend a mob from Naturalist or Friends&Foes.",
+      "hint": "Naturalist adds animals; Friends&Foes adds new mobs. A Capture Net from Naturalist helps.",
+      "icon": "minecraft:lead",
+      "chapter": "axolochismp:delving_world_discovery",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch6_cartographers_tour"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch6_wild_encounters_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch6_wild_encounters_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:golden_apple",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch6_wild_encounters_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:lead",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch6_wild_encounters_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_mutant_outbreak",
+      "title": "Mutant Outbreak",
+      "description": "Defeat a Mutant Zombie, Mutant Skeleton, or Mutant Creeper.",
+      "hint": "Mutant Monsters spawn from Chemical X. Craft some, then defeat any Mutant.",
+      "icon": "mutantmonsters:chemical_x",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch4_knight_of_the_realm"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_mutant_outbreak_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_mutant_outbreak_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "mutantmonsters:chemical_x",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch7_mutant_outbreak_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_whispers_in_the_crypt",
+      "title": "Whispers in the Crypt",
+      "description": "Clear a Graveyard structure and defeat its undead guardian.",
+      "hint": "The Graveyard adds crypts, catacombs, and altars. Defeat the Reaper that guards them.",
+      "icon": "graveyard:bone_dagger",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_mutant_outbreak"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_whispers_in_the_crypt_1",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "graveyard:reaper",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_whispers_in_the_crypt_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:iron_ingot",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch7_whispers_in_the_crypt_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:gold_ingot",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch7_whispers_in_the_crypt_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_dragon_slayer",
+      "title": "Dragon Slayer",
+      "description": "Find a Dragon roost, slay a Fire, Ice, or Lightning Dragon, and finish the pixie story encounter.",
+      "hint": "Ice and Fire adds dragons in roosts across the world. The second objective is the pixie encounter; press Mark Done after you slay a dragon.",
+      "icon": "iceandfire_fabric:dragonbone",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_whispers_in_the_crypt"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_dragon_slayer_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        },
+        {
+          "id": "axolochismp:ch7_dragon_slayer_2",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "iceandfire_fabric:pixie",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_dragon_slayer_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:diamond",
+            "count": 4
+          }
+        },
+        {
+          "id": "axolochismp:ch7_dragon_slayer_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_the_night_lich",
+      "title": "The Night Lich",
+      "description": "Track down the Lich Tower and defeat the Night Lich.",
+      "hint": "Bosses of Mass Destruction Reforged boss. Look for the Lich Tower in the overworld.",
+      "icon": "minecraft:wither_skeleton_skull",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_mutant_outbreak"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_the_night_lich_1",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "bosses_of_mass_destruction:lich",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_the_night_lich_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "bosses_of_mass_destruction:soul_star",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch7_the_night_lich_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_nether_gauntlet",
+      "title": "The Nether Gauntlet",
+      "description": "Enter the Nether arena and defeat the Nether Gauntlet.",
+      "hint": "Find the Gauntlet arena in the Nether. Bring fire resistance.",
+      "icon": "minecraft:netherite_scrap",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_the_night_lich"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_nether_gauntlet_1",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "bosses_of_mass_destruction:gauntlet",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_nether_gauntlet_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:netherite_scrap",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch7_nether_gauntlet_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_void_blossom",
+      "title": "The Void Blossom",
+      "description": "Descend to the Void Blossom's cave and defeat it.",
+      "hint": "The Void Blossom waits in a deep cave. Bring a light source and a way back up.",
+      "icon": "bosses_of_mass_destruction:void_blossom",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_nether_gauntlet"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_void_blossom_1",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "bosses_of_mass_destruction:void_blossom",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_void_blossom_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:experience_bottle",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch7_void_blossom_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_obsidilith",
+      "title": "The Obsidilith",
+      "description": "Defeat the Obsidilith in the End.",
+      "hint": "The Obsidilith is an End boss. Its arena is built from obsidian.",
+      "icon": "bosses_of_mass_destruction:obsidian_heart",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_void_blossom"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_obsidilith_1",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "bosses_of_mass_destruction:obsidilith",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_obsidilith_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "bosses_of_mass_destruction:obsidian_heart",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch7_obsidilith_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 600
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch7_trials_of_adventurez",
+      "title": "Trials of AdventureZ",
+      "description": "Hunt down a Blackstone Golem or another AdventureZ mini-boss.",
+      "hint": "Blackstone Golems roam the Nether. Gilded netherite gear needs level 35 in its skill.",
+      "icon": "adventurez:gilded_netherite_fragment",
+      "chapter": "axolochismp:monster_hunts_apex_bosses",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_mutant_outbreak"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch7_trials_of_adventurez_1",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "adventurez:blackstone_golem",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch7_trials_of_adventurez_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "adventurez:gilded_netherite_fragment",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch7_trials_of_adventurez_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch8_first_glimmers",
+      "title": "Gather 4/16 Eyes: The First Glimmers",
+      "description": "Track and hold any 4 of the 16 End Remastered eyes. Then press Mark Done.",
+      "hint": "Use the ledger entries in this chapter. Any 4 different eyes count.",
+      "icon": "endrem:old_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:ch8_first_glimmers_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch8_first_glimmers_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "waystones:warp_stone",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch8_first_glimmers_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:enchanted_golden_apple",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch8_first_glimmers_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch8_halfway_to_the_void",
+      "title": "Gather 8/16 Eyes: Halfway to the Void",
+      "description": "Track and hold any 8 of the 16 End Remastered eyes. Then press Mark Done.",
+      "hint": "Half of the ledger done. Keep a spare eye for the stronghold search.",
+      "icon": "endrem:guardian_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch8_first_glimmers"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch8_halfway_to_the_void_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch8_halfway_to_the_void_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:diamond",
+            "count": 6
+          }
+        },
+        {
+          "id": "axolochismp:ch8_halfway_to_the_void_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch8_portal_calls",
+      "title": "Gather 12/16 Eyes: The Portal Calls",
+      "description": "Track and hold any 12 of the 16 End Remastered eyes. Then press Mark Done.",
+      "hint": "12 different eyes open an End portal. The other 4 are optional.",
+      "icon": "endrem:wither_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch8_halfway_to_the_void"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch8_portal_calls_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch8_portal_calls_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:netherite_upgrade_smithing_template",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch8_portal_calls_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:experience_bottle",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch8_portal_calls_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 400
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch8_eye_ledger_complete",
+      "title": "Gather 16/16 Eyes: The Eye Ledger Complete",
+      "description": "Track and hold all 16 End Remastered eyes. Then press Mark Done.",
+      "hint": "The ledger is complete. Unlock the End Portal expedition and claim the Guild Master title.",
+      "icon": "endrem:ancient_portal_frame",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch8_portal_calls"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch8_eye_ledger_complete_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch8_eye_ledger_complete_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:diamond",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch8_eye_ledger_complete_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 1000
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_old_eye",
+      "title": "Old Eye",
+      "description": "Old Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: it once belonged to one of the great Sandworms. Found in desert pyramid chests.",
+      "hint": "Lore: it once belonged to one of the great Sandworms. Found in desert pyramid chests.",
+      "icon": "endrem:old_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_old_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:old_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_old_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_rogue_eye",
+      "title": "Rogue Eye",
+      "description": "Rogue Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: it is said to have taught our ancestors redstone. Found in jungle temple chests.",
+      "hint": "Lore: it is said to have taught our ancestors redstone. Found in jungle temple chests.",
+      "icon": "endrem:rogue_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_rogue_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:rogue_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_rogue_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_nether_eye",
+      "title": "Nether Eye",
+      "description": "Nether Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: lost by a demon in the battle between the Aether and the Nether. Found in Nether fortress chests.",
+      "hint": "Lore: lost by a demon in the battle between the Aether and the Nether. Found in Nether fortress chests.",
+      "icon": "endrem:nether_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_nether_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:nether_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_nether_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_cold_eye",
+      "title": "Cold Eye",
+      "description": "Cold Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: left behind by the Iceologers before they vanished. Found in igloo basement chests.",
+      "hint": "Lore: left behind by the Iceologers before they vanished. Found in igloo basement chests.",
+      "icon": "endrem:cold_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_cold_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:cold_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_cold_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_corrupted_eye",
+      "title": "Corrupted Eye",
+      "description": "Corrupted Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: the eye of a greedy king. Found in pillager outpost chests.",
+      "hint": "Lore: the eye of a greedy king. Found in pillager outpost chests.",
+      "icon": "endrem:corrupted_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_corrupted_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:corrupted_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_corrupted_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_magical_eye",
+      "title": "Magical Eye",
+      "description": "Magical Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: without this eye, the Evoker has no power. Found in woodland mansion chests or dropped by an Evoker.",
+      "hint": "Lore: without this eye, the Evoker has no power. Found in woodland mansion chests or dropped by an Evoker.",
+      "icon": "endrem:magical_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_magical_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:magical_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_magical_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_black_eye",
+      "title": "Black Eye",
+      "description": "Black Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: pirates say it gave sight to the Black Pearl. Found in buried treasure chests.",
+      "hint": "Lore: pirates say it gave sight to the Black Pearl. Found in buried treasure chests.",
+      "icon": "endrem:black_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_black_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:black_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_black_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_lost_eye",
+      "title": "Lost Eye",
+      "description": "Lost Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: forged by the first blacksmiths of time. Found in abandoned mineshaft chests.",
+      "hint": "Lore: forged by the first blacksmiths of time. Found in abandoned mineshaft chests.",
+      "icon": "endrem:lost_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_lost_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:lost_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_lost_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_cursed_eye",
+      "title": "Cursed Eye",
+      "description": "Cursed Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: the Piglins swore to protect it with their lives. Found in bastion treasure room chests.",
+      "hint": "Lore: the Piglins swore to protect it with their lives. Found in bastion treasure room chests.",
+      "icon": "endrem:cursed_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_cursed_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:cursed_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_cursed_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_guardian_eye",
+      "title": "Guardian Eye",
+      "description": "Guardian Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: it has seen many warriors drown in the deep sea. Dropped by an Elder Guardian.",
+      "hint": "Lore: it has seen many warriors drown in the deep sea. Dropped by an Elder Guardian.",
+      "icon": "endrem:guardian_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_guardian_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:guardian_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_guardian_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_wither_eye",
+      "title": "Wither Eye",
+      "description": "Wither Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: it has witnessed destruction. Dropped by the Wither.",
+      "hint": "Lore: it has witnessed destruction. Dropped by the Wither.",
+      "icon": "endrem:wither_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_wither_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:wither_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_wither_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_exotic_eye",
+      "title": "Exotic Eye",
+      "description": "Exotic Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: rumors say it leads to Atlantis. Craft it from 1 conduit, 1 each of bubble, fire, horn, and tube coral, 2 glow ink sacs, and 1 Eye of Ender.",
+      "hint": "Lore: rumors say it leads to Atlantis. Craft it from 1 conduit, 1 each of bubble, fire, horn, and tube coral, 2 glow ink sacs, and 1 Eye of Ender.",
+      "icon": "endrem:exotic_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_exotic_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:exotic_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_exotic_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_undead_eye",
+      "title": "Undead Eye",
+      "description": "Undead Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: a memory of past lives. Craft it from an Undead Soul (skeleton horse drop), a bone, rotten flesh, a ghast tear, and a phantom membrane.",
+      "hint": "Lore: a memory of past lives. Craft it from an Undead Soul (skeleton horse drop), a bone, rotten flesh, a ghast tear, and a phantom membrane.",
+      "icon": "endrem:undead_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_undead_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:undead_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_undead_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_witch_eye",
+      "title": "Witch Eye",
+      "description": "Witch Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: it has seen ancient brewing recipes. Craft it from 1 Eye of Ender and 1 Witch Pupil (witch drop).",
+      "hint": "Lore: it has seen ancient brewing recipes. Craft it from 1 Eye of Ender and 1 Witch Pupil (witch drop).",
+      "icon": "endrem:witch_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_witch_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:witch_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_witch_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_evil_eye",
+      "title": "Evil Eye",
+      "description": "Evil Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: a holy talisman against bad luck. Buy it from a master-level Cleric villager for emeralds and a rabbit's foot.",
+      "hint": "Lore: a holy talisman against bad luck. Buy it from a master-level Cleric villager for emeralds and a rabbit's foot.",
+      "icon": "endrem:evil_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_evil_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:evil_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_evil_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:eye_cryptic_eye",
+      "title": "Cryptic Eye",
+      "description": "Cryptic Eye from End Remastered. Hold it in your inventory to mark the ledger entry. Lore: patience is the road to wisdom. It has a small chance to appear when you enchant an item at an enchanting table.",
+      "hint": "Lore: patience is the road to wisdom. It has a small chance to appear when you enchant an item at an enchanting table.",
+      "icon": "endrem:cryptic_eye",
+      "chapter": "axolochismp:sixteen_eyes_ledger",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "axolochismp:eye_cryptic_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "endrem:cryptic_eye",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:eye_cryptic_eye_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch9_depths_of_better_nether",
+      "title": "Depths of Better Nether",
+      "description": "Explore 3 Better Nether biomes and place a Waystone there.",
+      "hint": "BetterNether adds many Nether biomes, blocks, and structures. Place and activate a Waystone in the Nether.",
+      "icon": "minecraft:netherite_scrap",
+      "chapter": "axolochismp:beyond_the_rift",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch7_nether_gauntlet"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch9_depths_of_better_nether_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch9_depths_of_better_nether_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:netherite_scrap",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch9_depths_of_better_nether_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:blaze_rod",
+            "count": 4
+          }
+        },
+        {
+          "id": "axolochismp:ch9_depths_of_better_nether_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch9_horizons_of_better_end",
+      "title": "Horizons of Better End",
+      "description": "Explore 3 Better End biomes and collect their End materials.",
+      "hint": "BetterEnd adds new End biomes, plants, and gear. Collect materials from three different biomes.",
+      "icon": "minecraft:ender_pearl",
+      "chapter": "axolochismp:beyond_the_rift",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch8_eye_ledger_complete",
+          "axolochismp:ch9_depths_of_better_nether"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch9_horizons_of_better_end_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch9_horizons_of_better_end_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:ender_pearl",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch9_horizons_of_better_end_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:shulker_shell",
+            "count": 4
+          }
+        },
+        {
+          "id": "axolochismp:ch9_horizons_of_better_end_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 400
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch9_rift_walker",
+      "title": "Rift Walker",
+      "description": "Enter the VoidZ dimension through a Void Portal and defeat the Void Shadow.",
+      "hint": "Craft Void Stone, build and light a Void Portal, then defeat the Void Shadow inside.",
+      "icon": "voidz:void_stone",
+      "chapter": "axolochismp:beyond_the_rift",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch9_horizons_of_better_end"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch9_rift_walker_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "voidz:void_stone",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch9_rift_walker_2",
+          "type": "waybound:kill",
+          "version": 1,
+          "data": {
+            "entity": "adventurez:void_shadow",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch9_rift_walker_reward_1",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 1000
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch9_mythic_ascension",
+      "title": "Mythic Ascension",
+      "description": "Forge a piece of Mythic Upgrades gear.",
+      "hint": "Mythic Upgrades gear needs level 45 to 60 in Melee, Defense, or Mining. Press Mark Done once you forge any piece.",
+      "icon": "mythicupgrades:ruby_sword",
+      "chapter": "axolochismp:beyond_the_rift",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch9_horizons_of_better_end"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch9_mythic_ascension_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch9_mythic_ascension_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:diamond",
+            "count": 8
+          }
+        },
+        {
+          "id": "axolochismp:ch9_mythic_ascension_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch9_beyond_netherite",
+      "title": "Beyond Netherite",
+      "description": "Upgrade your armor or main weapon to Advanced Netherite.",
+      "hint": "Advanced Netherite gear needs level 40 to 55 in Defense, Melee, or Mining. Press Mark Done once you upgrade any piece.",
+      "icon": "advancednetherite:netherite_diamond_chestplate",
+      "chapter": "axolochismp:beyond_the_rift",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch9_mythic_ascension"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch9_beyond_netherite_1",
+          "type": "waybound:checkmark",
+          "version": 1,
+          "data": {}
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch9_beyond_netherite_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:firework_rocket",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch9_beyond_netherite_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 1000
+          }
+        }
+      ]
+    }
+  ]
+}

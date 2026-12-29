@@ -1,0 +1,13 @@
+name = "Cinematic Delight"
+filename = "cinematic-delight-0.3.0-fabric26.3.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "6fa1aaa9f7c86383146b2595baab7094c3811e66"
+url = "https://edge.forgecdn.net/files/9971/166/cinematic-delight-0.3.0-fabric26.3.jar"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9971166
+project-id = 1776645

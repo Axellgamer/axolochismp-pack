@@ -1,0 +1,5156 @@
+{
+ "pack": "AxolochiSMP",
+ "version": "1.0.0",
+ "repo": "Axellgamer/axolochismp-pack",
+ "minecraft": "26.3",
+ "fabric_loader": "0.20.1",
+ "java": "25",
+ "data_mod": {
+  "file": "axolochismp-data-1.0.0.jar",
+  "version": "1.0.0",
+  "path": "data-mod/axolochismp-data-1.0.0.jar",
+  "side": "both"
+ },
+ "excluded": [
+  {
+   "name": "Silent Gear",
+   "source": "Modrinth (silent-gear)",
+   "reason": "No 26.3 Fabric build. The 26.3 and 26.4 files are NeoForge only."
+  },
+  {
+   "name": "Paragliders",
+   "source": "Modrinth (paragliders)",
+   "reason": "No 26.3 Fabric build. The 26.3 file is NeoForge only."
+  }
+ ],
+ "mods": [
+  {
+   "src": "modrinth",
+   "name": "3d_placeable_food-3.0.2-fabric-26.2-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/MFgnFY8Z/versions/RRYA6HjI/3d_placeable_food-3.0.2-fabric-26.2-26.3.jar",
+   "sha512": "397787c02af013d2803fbfa9fbce2daa1a92270d1c284f1470066be88a47831752f41487eacae8e2e86426524e76f2c8b727c85c0a065c7b8e828596b268edf8",
+   "sha1": "fb9d87504de79587371f2980e408fc27de340962",
+   "title": "3D Placeable Food",
+   "slug": "3d-placeable-food",
+   "version": "3.0.2",
+   "project_id": "MFgnFY8Z",
+   "version_id": "RRYA6HjI",
+   "date_published": "2026-10-24T09:39:06.455819Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.2",
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1131953,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "placeable_food"
+   ],
+   "top_ids": [
+    "placeable_food"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": [
+     "~26.2",
+     "~26.3"
+    ],
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "advancednetherite-fabric-2.4.4-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/CFX9ftUJ/versions/B1BwWD6L/advancednetherite-fabric-2.4.4-26.3.jar",
+   "sha512": "91e0d3d91621dae0dc7deae041ed3418a4db80580019b152d9522b6431eacb4b27cd23753e4d6bc975aa9d825a7ef99116c6363eb191746ccaa0c8e49d175524",
+   "sha1": "4b23c4cd3ebee5c2bed8ef10ac497eaa1e71d528",
+   "title": "Advanced Netherite",
+   "slug": "advanced-netherite",
+   "version": "fabric-2.4.4-mc26.3",
+   "project_id": "CFX9ftUJ",
+   "version_id": "B1BwWD6L",
+   "date_published": "2026-10-03T16:52:35.720106Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 568803,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "advancednetherite"
+   ],
+   "top_ids": [
+    "advancednetherite"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "AdvancementPlaques-26.3-fabric-1.7.3.jar",
+   "url": "https://cdn.modrinth.com/data/9NM0dXub/versions/CWKBEIsY/AdvancementPlaques-26.3-fabric-1.7.3.jar",
+   "sha512": "9f8b65c611335d0b1a63b671660bd9e35d4719d3ffda57b27133bc8c1ff351a4ca8d61dcf9f0ec5b1068834ea6b8403f1ef73b798cab7524b29f32694eacbb76",
+   "sha1": "cfe3e213ad29d4d91ba8b9ea05311a0f05e94f72",
+   "title": "Advancement Plaques",
+   "slug": "advancement-plaques",
+   "version": "1.7.3",
+   "project_id": "9NM0dXub",
+   "version_id": "CWKBEIsY",
+   "date_published": "2026-09-22T18:01:32.905834Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 196090,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "advancementplaques"
+   ],
+   "top_ids": [
+    "advancementplaques"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "iceberg": ">=1.4.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "adventurez-fabric-1.6.2+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/defK2XM3/versions/a6sB8BKg/adventurez-fabric-1.6.2%2B26.3.jar",
+   "sha512": "f7bd6ce1aba839d703d72114de8c2596c0b010587f07fe356639a8ab44a3659bb740ada0b998a5045dcfa7a419feb6b347a5de08d725acc922f997033fef77c0",
+   "sha1": "e84e46a4487496aa431c1c0bb030b43b30c680a6",
+   "title": "AdventureZ",
+   "slug": "adventurez",
+   "version": "1.6.2+26.3-fabric",
+   "project_id": "defK2XM3",
+   "version_id": "a6sB8BKg",
+   "date_published": "2026-12-12T11:49:40.607684Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist",
+    "voidz"
+   ],
+   "size": 5696769,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "adventurez"
+   ],
+   "top_ids": [
+    "adventurez"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "java": ">=25",
+    "minecraft": ">=26.3",
+    "fabric-api": ">=0.166.2+26.3",
+    "fabricloader": ">=0.20.1",
+    "cloth-config2": ">=26.3.159"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "alexscaves-1.1.3-fabric+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/cO2CvXug/versions/dq5bmMF9/alexscaves-1.1.3-fabric%2B26.3.jar",
+   "sha512": "4427428e0fe178ab33070ff5f7f30de9c7c19e9614c756213b1efac9673ff937048ffa11339a3ea9150bca6cac307d257101c3bc572de23fdffc2903493cf3c6",
+   "sha1": "ea31273429cc8b606784c738f717231afd95828d",
+   "title": "Alex's Caves Continued",
+   "slug": "alexs-caves-continued",
+   "version": "1.1.3+fabric-26.3",
+   "project_id": "cO2CvXug",
+   "version_id": "dq5bmMF9",
+   "date_published": "2026-10-19T14:38:17.932145Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 75883815,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "alexscaves"
+   ],
+   "top_ids": [
+    "alexscaves"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "codxlib": ">=1.3.6",
+    "fabric-api": ">=0.160.5+26.3",
+    "fabricloader": ">=0.19.3",
+    "java": ">=25",
+    "minecraft": "26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/LFUkYKC1/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+   "sha512": "bd042fec99c1178f5521166f4a0284a2d5d9780e43a20404b62933f3870bfa957ec30c038173df14ce615b095e73b5a78484a416d8b02c8aeadf2973f53426d0",
+   "sha1": "fff553cf5aef69026b1b25d1435da39e9097a2f3",
+   "title": "AmbientSounds",
+   "slug": "ambientsounds",
+   "version": "6.3.11",
+   "project_id": "fM515JnW",
+   "version_id": "LFUkYKC1",
+   "date_published": "2026-10-19T11:52:46.237026Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 84825097,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "ambientsounds"
+   ],
+   "top_ids": [
+    "ambientsounds"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "creativecore": ">=2.14.14"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "antarchy-2.6.3+26.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/bnrJEOg5/versions/ihpjZcyJ/antarchy-2.6.3%2B26.3-fabric.jar",
+   "sha512": "7ee2d89fcd9e683d14d8de761da8333a52f921802e534056888d9dd927fa4251404c9afa911f79b589390b8b524bf14f633b6ccc394249795bb4221268259cd5",
+   "sha1": "0cd023aa254d13e977283feb05afefb8814fe39f",
+   "title": "Antarchy",
+   "slug": "antarchy",
+   "version": "2.6.3+26.3-fabric",
+   "project_id": "bnrJEOg5",
+   "version_id": "ihpjZcyJ",
+   "date_published": "2026-12-23T17:22:14.763133Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 87844695,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "antarchy"
+   ],
+   "top_ids": [
+    "antarchy"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "antos": ">=1.6.5",
+    "anthology": ">=1.2.1",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "integrated_api": ">=1.9.2",
+    "geckolib": "*",
+    "sizeable_foliage": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "anthology-1.2.2+26.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/L7cI8p0P/versions/iUbH7CLo/anthology-1.2.2%2B26.3-fabric.jar",
+   "sha512": "130cb9c9b130fbb23d60dd613333b0206b1572c92c14f8471fffa7ca8794539d97708a5868dff4995e8ee4ead127354ad080653e25cd0738cd2368687de34450",
+   "title": "Anthology: Time & Space API",
+   "slug": "anthology",
+   "version": "1.2.2+26.3-fabric",
+   "project_id": "L7cI8p0P",
+   "version_id": "iUbH7CLo",
+   "date_published": "2026-12-28T03:05:10.202793Z",
+   "size": 732721,
+   "version_type": "release",
+   "lib": true,
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "sha1": "924a1229a5f5f592ecf29a3a502efe9b069606bc",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "anthology"
+   ],
+   "top_ids": [
+    "anthology"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "antos-fabric-26.3-1.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/MzU6Lh9B/versions/b0dJIWiJ/antos-fabric-26.3-1.7.1.jar",
+   "sha512": "0431d5e9b482ec6913069b1e3e622ee429914381266b4dc09ae59173d8edc2939da079b5a70f8504cdaca9a9163cff1da29735ac71b969870ac3837bc137bb97",
+   "title": "AntOS Computer | Quests + Guidebook",
+   "slug": "antos",
+   "version": "1.7.1",
+   "project_id": "MzU6Lh9B",
+   "version_id": "b0dJIWiJ",
+   "date_published": "2026-12-09T23:12:18.155184Z",
+   "size": 3131834,
+   "version_type": "release",
+   "lib": true,
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "sha1": "851d3fd77e488ed7d2054f8a6b7bf7e4fb8b622b",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "antos"
+   ],
+   "top_ids": [
+    "antos"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "geckolib": ">=5.5"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "appleskin-fabric-mc26.3-3.0.10.jar",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
+   "sha512": "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c",
+   "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497",
+   "title": "AppleSkin",
+   "slug": "appleskin",
+   "version": "3.0.10+mc26.3",
+   "project_id": "EsAfCjCV",
+   "version_id": "PHjDtQay",
+   "date_published": "2026-09-17T23:59:34.368560Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 180194,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "appleskin"
+   ],
+   "top_ids": [
+    "appleskin"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.15.10",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "archers-fabric-3.1.4+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/QgooUXAJ/versions/SXwTz6Sf/archers-fabric-3.1.4%2B26.3.jar",
+   "sha512": "afda3614fe6391d12c1b276b58e499dcaf913a4665080db7d1b589da2a6f71d2132d8e2a85a365956a64e0a62628d634d9a4f60c08b60855bd14476084a8c79d",
+   "sha1": "4881abae4b3bfa38188b530768c9145190323013",
+   "title": "Archers (RPG Series)",
+   "slug": "archers",
+   "version": "3.1.4+26.3-fabric",
+   "project_id": "QgooUXAJ",
+   "version_id": "SXwTz6Sf",
+   "date_published": "2026-10-04T20:25:38.697738Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 964820,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "archers"
+   ],
+   "top_ids": [
+    "archers"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "java": ">=25",
+    "armor_model_api": ">=1.1.2+26.3",
+    "spell_engine": ">=1.10.9+26.3",
+    "ranged_weapon_api": ">=4.0.0+26.3",
+    "structure_pool_api": "*",
+    "bundleapi": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "architectury-fabric-22.1.9.jar",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/YfNEFRMS/architectury-fabric-22.1.9.jar",
+   "sha512": "b998ddb828b1bb8d5f19bdecdf9c6bfa0c7020e2f3b8b69539421f2e5a2bd475fcf573383fbb9090cee67c1c717cda128a9619d0c974e3b819db4ed8597e4778",
+   "sha1": "6f52cc4c9efb41ce16c6e7ed54897a4ed31e8470",
+   "title": "Architectury API",
+   "slug": "architectury-api",
+   "version": "22.1.9+fabric",
+   "project_id": "lhGA9TYQ",
+   "version_id": "YfNEFRMS",
+   "date_published": "2026-12-24T18:24:19.853373Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "epic-knights-shields-armor-and-weapons"
+   ],
+   "size": 653704,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "architectury"
+   ],
+   "top_ids": [
+    "architectury"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.164.0"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "armor_model_api-fabric-1.1.2+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/onz2NN2n/versions/1smYVF1k/armor_model_api-fabric-1.1.2%2B26.3.jar",
+   "sha512": "ed2f56f08979b16928ec86cf9fc58d027b1bb5a8e62cba8fb0b8a459d4feae70f29a39087822ce1ea00b6a665b44d62d5388d9860ea2f679aa29e03fc48cf5a3",
+   "sha1": "ad42a4703f3b3dd2151c5a8269868308af37bf87",
+   "title": "Armor Model API",
+   "slug": "armor-model-api",
+   "version": "1.1.2+26.3-fabric",
+   "project_id": "onz2NN2n",
+   "version_id": "1smYVF1k",
+   "date_published": "2026-09-28T23:10:17.824892Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "wizards"
+   ],
+   "size": 101021,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "armor_model_api"
+   ],
+   "top_ids": [
+    "armor_model_api"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-rendering-v1": "*",
+    "fabric-resource-loader-v1": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "ATi Structures Vanilla V1.4.7 (26.3).jar",
+   "url": "https://cdn.modrinth.com/data/YWVAO3wq/versions/3NkwZrUy/ATi%20Structures%20Vanilla%20V1.4.7%20%2826.3%29.jar",
+   "sha512": "68c432521d60c26e5107ca4de6fd94d4b1c25ece7287d846dab0d4de7566db516f754aeef8c26c82a96c1d45b240518f2384d3dd7d492f8e3b6b7f3103c81407",
+   "sha1": "9a8daefdc66e259cc060a6e8ea668338916f4219",
+   "title": "ATi Structures - Vanilla Edition",
+   "slug": "ati-structures-vanilla-edition",
+   "version": "1.4.7",
+   "project_id": "YWVAO3wq",
+   "version_id": "3NkwZrUy",
+   "date_published": "2026-09-26T20:29:23.369837Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 7864716,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "mr_ati_structuresvanillaedition"
+   ],
+   "top_ids": [
+    "mr_ati_structuresvanillaedition"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabric-resource-loader-v0": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "AxesAreWeapons-1.11.0-fabric-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/1jvt7RTc/versions/F7wV92p3/AxesAreWeapons-1.11.0-fabric-26.3.jar",
+   "sha512": "98dbd1c7e7a31bb630b1dffaf98b31aa4256bfb077629c7b37377af632274ca5a4e2dee5695d1679871005b9ca79da38e2da25b101d150655f02e724a081f970",
+   "sha1": "d55f0ef5d0613414f5e8006c332bb7fab53a5899",
+   "title": "Axes Are Weapons",
+   "slug": "axes-are-weapons",
+   "version": "1.11.0-fabric-26.3",
+   "project_id": "1jvt7RTc",
+   "version_id": "F7wV92p3",
+   "date_published": "2026-09-15T20:28:30.176437Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 35737,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "axesareweapons"
+   ],
+   "top_ids": [
+    "axesareweapons"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "cloth-config": "*",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "balm-fabric-26.3-26.3.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/Y4W5Ikou/balm-fabric-26.3-26.3.0.4.jar",
+   "sha512": "00fa0120319852015172ca378b6d920bd0d80d7f40863acf468dfa8160ac9f1068cf7f4a8c3f56cfcebd70e83bb3e38110fd0168ae8f75f1f0010e4026686e16",
+   "sha1": "7599c1387c1f1076f9db1ec748d40afa2b943309",
+   "title": "Balm",
+   "slug": "balm",
+   "version": "26.3.0.4+fabric-26.3",
+   "project_id": "MBAkmtvl",
+   "version_id": "Y4W5Ikou",
+   "date_published": "2026-12-04T11:32:20.938799Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "waystones"
+   ],
+   "size": 1216682,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "balm",
+    "balm-fabric",
+    "kuma_api"
+   ],
+   "top_ids": [
+    "balm"
+   ],
+   "nested_ids": [
+    "kuma_api"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.160.5+26.3",
+    "minecraft": "~26.3-",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "bclib-26.303.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/BgNRHReB/versions/mHYU0PyA/bclib-26.303.0-fabric.jar",
+   "sha512": "c2be95c933b2d3e505baed79853beeaffc5b15474b0647dc99995982a135bb3aed0c085a24c55b5ed969f14536e86026a5ce61752c767045b29ab2a7804d4c08",
+   "sha1": "be151af26f4d84d6c297b02eb65b9d5c65076eae",
+   "title": "BCLib",
+   "slug": "bclib",
+   "version": "26.303.0",
+   "project_id": "BgNRHReB",
+   "version_id": "mHYU0PyA",
+   "date_published": "2026-12-23T11:17:35.271475Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "betternether"
+   ],
+   "size": 1002108,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "bclib"
+   ],
+   "top_ids": [
+    "bclib"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": ">=0.155.0",
+    "java": ">=25",
+    "minecraft": [
+     "26.3"
+    ],
+    "wunderlib": "26.303.x",
+    "wover": "26.303.x"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "bettercombat-fabric-3.2.2+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/8Vyq1h9a/bettercombat-fabric-3.2.2%2B26.3.jar",
+   "sha512": "bfa8af89795747de669e396e74bd8473ff991c2bddd52549a5a45d7c8efb56bf29a78e41232a996e865fa3b0746ec3502eb8bc27287e10fbfbb96bb4bf23a384",
+   "sha1": "74e2f4053d26349699ce1fd5722149ecb02c9ffb",
+   "title": "Better Combat",
+   "slug": "better-combat",
+   "version": "3.2.2+26.3-fabric",
+   "project_id": "5sy6g3kz",
+   "version_id": "8Vyq1h9a",
+   "date_published": "2026-09-17T20:17:58.250768Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 931245,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "bettercombat",
+    "tiny_config"
+   ],
+   "top_ids": [
+    "bettercombat"
+   ],
+   "nested_ids": [
+    "tiny_config"
+   ],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "cloth-config": "*",
+    "player_animation_library": ">=1.2.7"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "better-end-26.303.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/gc8OEnCC/versions/bJL5FcNQ/better-end-26.303.0-fabric.jar",
+   "sha512": "b93e28f9687cc85c347c4b7ace17f496376caa4569b209cbeb1226f8208d9f0deec99a76d029a4b28134169dabea1ee0bc3889ebacebfab669b4f68697332ce7",
+   "sha1": "3ef6f9ae783441fa95c7f39c3f5c1baca98698e5",
+   "title": "BetterEnd",
+   "slug": "betterend",
+   "version": "26.303.0",
+   "project_id": "gc8OEnCC",
+   "version_id": "bJL5FcNQ",
+   "date_published": "2026-12-23T11:18:28.005787Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 95299783,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "betterend"
+   ],
+   "top_ids": [
+    "betterend"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": ">=0.155.0",
+    "java": ">=25",
+    "minecraft": [
+     "26.3"
+    ],
+    "bclib": "26.303.x",
+    "wover": "26.303.x",
+    "wunderlib": "26.303.x"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "BetterF3-20.0.0-Fabric-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/XB7u4eSf/BetterF3-20.0.0-Fabric-26.3.jar",
+   "sha512": "1e78531358f690404efe98b26de1024284078596785420a92ff5dba052003064e87537936c006c3c58470ccdc2ed6ae69a65f26ca534366e90d97470f2973118",
+   "sha1": "418b70684cf0e5a48c861216c86ae97949bc39f7",
+   "title": "BetterF3",
+   "slug": "betterf3",
+   "version": "20.0.0",
+   "project_id": "8shC1gFX",
+   "version_id": "XB7u4eSf",
+   "date_published": "2026-10-04T20:11:17.131077Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 719577,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "betterf3"
+   ],
+   "top_ids": [
+    "betterf3"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.3",
+    "fabric-api": "*",
+    "cloth-config": ">=26.3.0"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "better-nether-26.303.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/MpzVLzy5/versions/N7oYJ270/better-nether-26.303.0-fabric.jar",
+   "sha512": "f5dc882bf0ceebd6ca208b47dc6be8f2b143b1b9c29bcf386baeff35f3876ca83d918856d233b681138305cfde9ea4e0313a2d547d27d27dc2c414ee825d10e8",
+   "sha1": "3d5a6bb7d5f925fdecf9235c374f59b1b854a15e",
+   "title": "BetterNether",
+   "slug": "betternether",
+   "version": "26.303.0",
+   "project_id": "MpzVLzy5",
+   "version_id": "N7oYJ270",
+   "date_published": "2026-12-23T11:17:53.789606Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 24881599,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "betternether"
+   ],
+   "top_ids": [
+    "betternether"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": ">=0.155.0",
+    "java": ">=25",
+    "minecraft": [
+     "26.3"
+    ],
+    "bclib": "26.303.x",
+    "wover": "26.303.x",
+    "wunderlib": "26.303.x"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "BiomesOPlenty-fabric-26.3-26.3.0.0.22.jar",
+   "url": "https://cdn.modrinth.com/data/HXF82T3G/versions/YdMRZFee/BiomesOPlenty-fabric-26.3-26.3.0.0.22.jar",
+   "sha512": "dce29352cba00433ecb57af862dfa1bc997e0e85fd89982d0b4cde313da1a0d1edf01ec31b4b3b0393520f48979275cc26710517295ff0791d3bbee49467f53c",
+   "sha1": "1708e4a9abb85885ce5cb88986762c43952a186d",
+   "title": "Biomes O' Plenty",
+   "slug": "biomes-o-plenty",
+   "version": "26.3.0.0.22",
+   "project_id": "HXF82T3G",
+   "version_id": "YdMRZFee",
+   "date_published": "2026-12-27T22:13:20.182827Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 23207891,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "biomesoplenty",
+    "com_electronwill_night-config_core",
+    "com_electronwill_night-config_toml",
+    "com_google_code_findbugs_jsr305",
+    "net_jodah_typetools"
+   ],
+   "top_ids": [
+    "biomesoplenty"
+   ],
+   "nested_ids": [
+    "com_electronwill_night-config_core",
+    "com_electronwill_night-config_toml",
+    "com_google_code_findbugs_jsr305",
+    "net_jodah_typetools"
+   ],
+   "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "java": ">=17",
+    "glitchcore": ">=26.3.0.0.1",
+    "terrablender": ">=26.3.0.0.6"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "boss_checklist-fabric-5.5.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/z1Dv56jq/versions/FpOWLlxl/boss_checklist-fabric-5.5.0%2B26.3.jar",
+   "sha512": "ce8e5c9a0b528e4fafddfc0ae6a156377e60c9ff578aa8f3c180e98ee330851a4bc17d3ba796a31205470f765a946defc72dcae0e789bb531a52b99e3a891c5c",
+   "sha1": "73578990468b81f2532e1dc4ad1ff6aa7d9e9fdd",
+   "title": "Boss Checklist",
+   "slug": "boss-checklist",
+   "version": "5.5.0",
+   "project_id": "z1Dv56jq",
+   "version_id": "FpOWLlxl",
+   "date_published": "2026-12-24T22:12:44.940866Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 956604,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "boss_checklist",
+    "yo_telemetry"
+   ],
+   "top_ids": [
+    "boss_checklist"
+   ],
+   "nested_ids": [
+    "yo_telemetry"
+   ],
+   "depends": {
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "curseforge",
+   "project": 1809432,
+   "file_id": 10266931,
+   "slug": "bosses-of-mass-destruction-reforged",
+   "title": "Bosses of Mass Destruction Reforged",
+   "name": "bosses_of_mass_destruction-26.3-fabric-1.3.0.jar",
+   "url": "https://edge.forgecdn.net/files/10266/931/bosses_of_mass_destruction-26.3-fabric-1.3.0.jar",
+   "sha1": "a6bc12ae723af6ea740430dfc6ff1e360f6bae93",
+   "murmur2": "54efe552e659d4e4ad37331958013b24",
+   "version": "1.3.0",
+   "sha512": "757261cb518f14511a900104c1475705a74034229c35859f61bcf198162f06b80349e0f39364b531e59628f5b3ac6f8e168d18d63a1c008f289fee46dd737039",
+   "size": 1922441,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "bosses_of_mass_destruction"
+   ],
+   "top_ids": [
+    "bosses_of_mass_destruction"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.0.1",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "geckolib": ">=0.0.1"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "bundle-api-fabric-5.0.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/n8QN6Z1a/versions/mQ3mo5tp/bundle-api-fabric-5.0.0%2B26.3.jar",
+   "sha512": "de58f657b581222a74c91e62bda6b180a902dab535a73590fc159acca6342770de7ccccd526f82cbad03ae1942ff5c46cee2ad287d20fdd8152d6c2f63121ae7",
+   "sha1": "7883e38c21bcfc97503848796f26e1998ec7b9fe",
+   "title": "Bundle API",
+   "slug": "bundle-api",
+   "version": "5.0.0+26.3-fabric",
+   "project_id": "n8QN6Z1a",
+   "version_id": "mQ3mo5tp",
+   "date_published": "2026-09-27T12:56:12.582303Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "runes"
+   ],
+   "size": 110433,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "bundleapi"
+   ],
+   "top_ids": [
+    "bundleapi"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "carryon-fabric-26.3-2.12.4.jar",
+   "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/Xfo7XZc4/carryon-fabric-26.3-2.12.4.jar",
+   "sha512": "a8ab9e513cf5e1af6a07ebdb588a4c6a69148139a24af10110c1854e598c2e8c48729810f18abd09b196fe190011c225caa8bb343247164691575944095e1c8f",
+   "sha1": "d3d7c1e278b93f64cbe1480f02fe79b2fd4c0a70",
+   "title": "Carry On",
+   "slug": "carry-on",
+   "version": "2.12.4",
+   "project_id": "joEfVgkn",
+   "version_id": "Xfo7XZc4",
+   "date_published": "2026-12-21T18:08:51.220255Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 382538,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "carryon"
+   ],
+   "top_ids": [
+    "carryon"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": ">=26.3 <27",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "chat_heads-1.3.8-fabric-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/8dBdnnEf/chat_heads-1.3.8-fabric-26.3.jar",
+   "sha512": "c784373c79038291f271d2b37d66edc9005113471511ca718eb26e98f96fbcdb7c827144faa8ba899dc8cb47754195ff21aa8fbdc896d686665a84fec51322d4",
+   "sha1": "7b53b886a55ba145ca8c14dcb6902c65d17fbfb8",
+   "title": "Chat Heads",
+   "slug": "chat-heads",
+   "version": "1.3.8",
+   "project_id": "Wb5oqrBJ",
+   "version_id": "8dBdnnEf",
+   "date_published": "2026-12-28T18:51:46.057031Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 98823,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "chat_heads"
+   ],
+   "top_ids": [
+    "chat_heads"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "chefsdelight-1.0.61-fa-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/pvcsfne4/versions/YE0dXA51/chefsdelight-1.0.61-fa-26.3.jar",
+   "sha512": "ef5d953f82b722db0334932caeda3967cc1c3b8c6cf94512a06f09c94e0e103bad26bbd21aa0575519cae4c8fb89eeb034d3bf12109a1ce308f6ac078bf31c88",
+   "sha1": "c669a17ff296a70ccc29ca3f0e80bee277593839",
+   "title": "Chef's Delight - Farmer's Delight Villagers",
+   "slug": "chefs-delight",
+   "version": "1.0.61-fa-26.3",
+   "project_id": "pvcsfne4",
+   "version_id": "YE0dXA51",
+   "date_published": "2026-11-09T04:33:45.408712Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 139777,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "chefsdelight"
+   ],
+   "top_ids": [
+    "chefsdelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "farmersdelight": ">=26.3-3.6.30+refabricated"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "cicada-lib-0.15.4+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/IwCkru1D/versions/80tiSZ8O/cicada-lib-0.15.4%2B26.3.jar",
+   "sha512": "bb815d1beaae77e4107ba75fff46a9783bad5e546d8014d965f05294255260253238b95c8a71c0213009e20e192cb4001a89360e711a229f59ea94c1eac06eb9",
+   "sha1": "cf3a06e01189259e14511b353cb7d0e8cb640486",
+   "title": "CICADA",
+   "slug": "cicada",
+   "version": "0.15.4+26.3",
+   "project_id": "IwCkru1D",
+   "version_id": "80tiSZ8O",
+   "date_published": "2026-12-21T16:18:52.075184Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "do-a-barrel-roll"
+   ],
+   "size": 360737,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "cicada",
+    "org_yaml_snakeyaml"
+   ],
+   "top_ids": [
+    "cicada"
+   ],
+   "nested_ids": [
+    "org_yaml_snakeyaml"
+   ],
+   "depends": {
+    "java": ">=17",
+    "minecraft": ">=26.3- <26.4",
+    "fabricloader": ">=0.15.0"
+   }
+  },
+  {
+   "src": "curseforge",
+   "project": 1776645,
+   "file_id": 9971166,
+   "slug": "cinematic-delight",
+   "title": "Cinematic Delight",
+   "name": "cinematic-delight-0.3.0-fabric26.3.jar",
+   "url": "https://edge.forgecdn.net/files/9971/166/cinematic-delight-0.3.0-fabric26.3.jar",
+   "sha1": "6fa1aaa9f7c86383146b2595baab7094c3811e66",
+   "murmur2": "1cd4b083e6157c6f1119c78506dae2a6",
+   "version": "0.3.0",
+   "sha512": "61ffb02a7b08bd4d5656184a7ddea60c4215484b6ea59784a9324f2bed7f59fa221275ad88a0dbf147c8b6a55bcac1d92b152dcefe363acfbee887315096416a",
+   "size": 191965,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "cinematic_delight"
+   ],
+   "top_ids": [
+    "cinematic_delight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.18",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "farmersdelight": "*"
+   }
+  },
+  {
+   "src": "curseforge",
+   "project": 1743441,
+   "file_id": 9345442,
+   "slug": "cinematic-interactions",
+   "title": "Cinematic Interactions",
+   "name": "Cinematic Interaction-Fabric-26.3-0.18.30.jar",
+   "url": "https://edge.forgecdn.net/files/9345/442/Cinematic%20Interaction-Fabric-26.3-0.18.30.jar",
+   "sha1": "25d1de53f86cec5b3a98020f3f2f8d52b190647b",
+   "murmur2": "f492af2ea25bc099f982a852c9c509bf",
+   "version": "0.18.30",
+   "sha512": "467e4a6f0fec726cbf759c6093feaafe3a06f94c7905a51761a82c94a543afb061b518f6e27e1242d78a499448dad81213ff0141c7986f73ce01f0b2b2b12bef",
+   "size": 1329871,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "cinematic"
+   ],
+   "top_ids": [
+    "cinematic"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.163.0+26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "cloth-config-fabric-26.3.172.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
+   "sha512": "cc6b872837c1c9080a506293cc14dfc9144fa6bc1d0c28ad4cd8ecc88449e71353f30276f7b76078cf06f29cb4b63027c0062955f2ecefc80302f694aad421fc",
+   "sha1": "83eca40de4d9fa74ea5c4963ac580493934480d3",
+   "title": "Cloth Config API",
+   "slug": "cloth-config",
+   "version": "26.3.172+fabric",
+   "project_id": "9s6osm5g",
+   "version_id": "vlfDgGDj",
+   "date_published": "2026-12-13T10:41:50.182735Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "adventurez",
+    "spell-engine",
+    "libz",
+    "cristel-lib"
+   ],
+   "size": 1135848,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "cloth-basic-math",
+    "cloth-config",
+    "cloth-config2"
+   ],
+   "top_ids": [
+    "cloth-config"
+   ],
+   "nested_ids": [
+    "cloth-basic-math"
+   ],
+   "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": ">=26.3-"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "codxlib-1.6.1-fabric+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/6oyMM4yX/versions/W7Cpzahs/codxlib-1.6.1-fabric%2B26.3.jar",
+   "sha512": "ecea04cc5957dbe9b870f54918ad5a3d1df7c6286c815ea5589559cd39c1b170fbbc5549499515932a19da065634cac963d7f05d57a353be8b8ce97913cb5242",
+   "sha1": "c1911ed38eed1f824809d2f38798342da5ee81ba",
+   "title": "CodxLib",
+   "slug": "codxlib",
+   "version": "1.6.1+fabric-26.3",
+   "project_id": "6oyMM4yX",
+   "version_id": "W7Cpzahs",
+   "date_published": "2026-09-16T07:00:26.934062Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "alexs-caves-continued"
+   ],
+   "size": 196848,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "codxlib"
+   ],
+   "top_ids": [
+    "codxlib"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabric-api": ">=0.160.5+26.3",
+    "fabricloader": ">=0.19.3",
+    "java": ">=25",
+    "minecraft": "26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "continuity-3.0.1+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
+   "sha512": "1ec1e3b2f73c26b19445d664822a8936e9076f4d8855a2ed5fac19786daa8da42da8fdc9526c4a53c227a82819a87ad8e73d5b4fc003f6519c50454c33014f04",
+   "sha1": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb",
+   "title": "Continuity",
+   "slug": "continuity",
+   "version": "3.0.1+26.3",
+   "project_id": "1IjD5062",
+   "version_id": "Jt2sCWTQ",
+   "date_published": "2026-09-16T03:20:55.014943Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1002033,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "continuity"
+   ],
+   "top_ids": [
+    "continuity"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "craftingtweaks-fabric-26.3-26.3.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/DMu0oBKf/versions/Ub10ZKbE/craftingtweaks-fabric-26.3-26.3.0.2.jar",
+   "sha512": "c8357538a77fe133e39799fecdfdfe083a45ee30caf794d3ef29033709748f4feb9169172850fc248c88df37865529b8690b4aeb56ce5e23b7cda7726a88b99d",
+   "sha1": "766a1cfed61d3e803a65e73525a8a0b19f6afbf7",
+   "title": "Crafting Tweaks",
+   "slug": "crafting-tweaks",
+   "version": "26.3.0.2+fabric-26.3",
+   "project_id": "DMu0oBKf",
+   "version_id": "Ub10ZKbE",
+   "date_published": "2026-11-03T15:34:31.187312Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 266402,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "craftingtweaks"
+   ],
+   "top_ids": [
+    "craftingtweaks"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "balm-fabric": ">=26.3.0.3",
+    "minecraft": "~26.3-",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "cratedelight-26.12.22-26.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9rlXSyLg/versions/P2dwptMV/cratedelight-26.12.22-26.3-fabric.jar",
+   "sha512": "861be1c169b94cc4f083f696bba7f6f558b5d639ba062c699c554ff651fedc796600f5fdfdeb4424d531b67dbe8f4b14879460ce61622f5fb25fae50526f07be",
+   "sha1": "56a2dba40f8bf2ddb24709d7aeefaabcb704f5fa",
+   "title": "Crate Delight",
+   "slug": "crate-delight",
+   "version": "26.12.22-26.3-fabric",
+   "project_id": "9rlXSyLg",
+   "version_id": "P2dwptMV",
+   "date_published": "2026-12-23T19:05:30.266351Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.4.1",
+    "26.4",
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 200219,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "cratedelight"
+   ],
+   "top_ids": [
+    "cratedelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.3 <=26.5",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "create-fly-26.3-6.0.9-3.jar",
+   "url": "https://cdn.modrinth.com/data/dKvj0eNn/versions/uVANN3XY/create-fly-26.3-6.0.9-3.jar",
+   "sha512": "ae22bf2d68ba42a50642b051fd7f6bc4bc39757290a731b66cdb54dab6939ba91b4f722834e2e6b10f8288bf0ae536ab588471b7bf5f638fb175ea520a6bbc39",
+   "sha1": "e76ed1bebe6c541edabd8c024ad98a720da1f5b4",
+   "title": "Create Fly",
+   "slug": "create-fly",
+   "version": "26.3-6.0.9-3",
+   "project_id": "dKvj0eNn",
+   "version_id": "uVANN3XY",
+   "date_published": "2026-12-03T21:29:34.561033Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 21573964,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "create"
+   ],
+   "top_ids": [
+    "create"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": "*",
+    "minecraft": ">=26.3- <26.4-",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/pB8O6fTf/CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+   "sha512": "850a061691e57815ba9ab5df9c6ff2ab2a452496660059fec0c6fdeb10cee18b3fd67b3f7b7c5aea5725db5da1df2df68a0b5d9cc04c0ba251524aabac2f4890",
+   "sha1": "4d28a1ccab6a6d6709472ee3fb23c6e06f291830",
+   "title": "CreativeCore",
+   "slug": "creativecore",
+   "version": "2.14.25",
+   "project_id": "OsZiaDHq",
+   "version_id": "pB8O6fTf",
+   "date_published": "2026-11-10T15:10:34.918787Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "ambientsounds"
+   ],
+   "size": 1422746,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "creativecore",
+    "net_neoforged_bus"
+   ],
+   "top_ids": [
+    "creativecore"
+   ],
+   "nested_ids": [
+    "net_neoforged_bus"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": ">=26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "cristellib-fabric-26.3-3.1.13.jar",
+   "url": "https://cdn.modrinth.com/data/cl223EMc/versions/rWxmPrGC/cristellib-fabric-26.3-3.1.13.jar",
+   "sha512": "96198dfc067ce7003cad9b211286e58e36efcaa29729af3c09c643d3e8bd8a54e5814eb8d88680a38caf9e6328a541151b6c6b1bd9ac117d9c7278d93d6de88c",
+   "sha1": "9cc655e54a8e613ccacdd0e372e360067986174d",
+   "title": "Cristel Lib",
+   "slug": "cristel-lib",
+   "version": "fabric-26.3-3.1.13",
+   "project_id": "cl223EMc",
+   "version_id": "rWxmPrGC",
+   "date_published": "2026-09-19T14:48:25.657302Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3",
+    "26.4"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "required_by": [
+    "towns-and-towers"
+   ],
+   "size": 588323,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "blue_endless_jankson",
+    "cristellib"
+   ],
+   "top_ids": [
+    "cristellib"
+   ],
+   "nested_ids": [
+    "blue_endless_jankson"
+   ],
+   "depends": {
+    "fabricloader": ">=0.18.5",
+    "fabric-api": "*",
+    "minecraft": ">=26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "delightlib-26.12.22-26.2-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/rmDY6fYt/versions/66tlD6RI/delightlib-26.12.22-26.2-fabric.jar",
+   "sha512": "989d0638ec1e504c642296807cd5d776b6f86c9bbcae57045d05f90aa90b6a287170bbdeec05294fd4f936400559afe8846c512523431af1b1bf1944cbfc5fbc",
+   "sha1": "8b5fa4d498ddbea2c045a1150b56027d7b38e830",
+   "title": "Delight Lib",
+   "slug": "delight-lib",
+   "version": "26.12.22-26.2-fabric",
+   "project_id": "rmDY6fYt",
+   "version_id": "66tlD6RI",
+   "date_published": "2026-12-23T22:27:13.526115Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.4.1",
+    "26.4",
+    "26.3",
+    "26.2"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "more-delight"
+   ],
+   "size": 61227,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "delightlib"
+   ],
+   "top_ids": [
+    "delightlib"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2 <=26.5",
+    "java": ">=25",
+    "fabric-api": "*",
+    "farmersdelight": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "do_a_barrel_roll-fabric-3.8.5+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/6FtRfnLg/versions/fmAJrjVS/do_a_barrel_roll-fabric-3.8.5%2B26.3.jar",
+   "sha512": "07faa040a0624e0cd3a95173090c6e045776103bf9a460323447a9dee75af9aced37137d112a778fcdd426573ae65272b98d1b3dcaba33359309e81d1eb44fd0",
+   "sha1": "c328a45b5b34fb1c7a7da35ae2099c8cbc8ae55c",
+   "title": "Do a Barrel Roll",
+   "slug": "do-a-barrel-roll",
+   "version": "3.8.5+26.3-fabric",
+   "project_id": "6FtRfnLg",
+   "version_id": "fmAJrjVS",
+   "date_published": "2026-09-21T07:21:58.235157Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 560685,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "do_a_barrel_roll",
+    "fabric-permissions-api-v0",
+    "mixinsquared"
+   ],
+   "top_ids": [
+    "do_a_barrel_roll"
+   ],
+   "nested_ids": [
+    "fabric-permissions-api-v0",
+    "mixinsquared"
+   ],
+   "depends": {
+    "fabricloader": ">=0.15",
+    "minecraft": ">=26.3 <26.4",
+    "fabric-api": "*",
+    "java": ">=17",
+    "cicada": ">=0.6.0 <1.0.0"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "dungeons-and-taverns-6.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/SeFWyzVX/dungeons-and-taverns-6.2.0.jar",
+   "sha512": "50026030aad407fac8cb461d3bc334fd53fc938ead4d80d618fa71c8d020c91c66e77649dea2331e977831d0363e6a39cdb734b8d91060364528baf1ecfc9a0a",
+   "sha1": "217ef7708dfb5c32f10021ddde2dd723c1ed2cbe",
+   "title": "Dungeons and Taverns",
+   "slug": "dungeons-and-taverns",
+   "version": "6.2.0+mod",
+   "project_id": "tpehi7ww",
+   "version_id": "SeFWyzVX",
+   "date_published": "2026-11-18T18:10:06.524852Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3",
+    "26.4"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 42569145,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "mr_dungeons_andtaverns"
+   ],
+   "top_ids": [
+    "mr_dungeons_andtaverns"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabric-resource-loader-v0": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "easyanvils-v26.3.1-mc26.3.x+fabric.jar",
+   "url": "https://cdn.modrinth.com/data/OZBR5JT5/versions/Unluz4cP/easyanvils-v26.3.1-mc26.3.x%2Bfabric.jar",
+   "sha512": "3a3b71fbb8b1777fa893357fdb3f632684e52a5c1ce5c774c1a11ba27120de9a5e5dda853728debeebfd7ab560aaef7f0700fe0f99a6900ffcd80b71b2889184",
+   "sha1": "5ecc428a87752385bd587e66f4e26500a5ba14f0",
+   "title": "Easy Anvils",
+   "slug": "easy-anvils",
+   "version": "26.3.1",
+   "project_id": "OZBR5JT5",
+   "version_id": "Unluz4cP",
+   "date_published": "2026-10-08T15:07:55.828601Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 115499,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "easyanvils"
+   ],
+   "top_ids": [
+    "easyanvils"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": "~26.3-",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.162.0",
+    "forgeconfigapiport": "*",
+    "puzzleslib": ">=26.3.12"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "endrem-fabric-26.3-6.2.2.jar",
+   "url": "https://cdn.modrinth.com/data/ZJTGwAND/versions/lw9DN2jy/endrem-fabric-26.3-6.2.2.jar",
+   "sha512": "a6f8f57a27f345419cb90b819b77c84f3b37c44507f4adcfaad45509c6b5a7c71cfa864a1fabc706acd96ab462ca1f3aefa3c53019c6040f3bfa147c06b59446",
+   "sha1": "9be316fa0f9310c281f86c7bb558d851ee91fdb1",
+   "title": "End Remastered",
+   "slug": "endrem",
+   "version": "6.2.2",
+   "project_id": "ZJTGwAND",
+   "version_id": "lw9DN2jy",
+   "date_published": "2026-10-05T00:00:58.151660Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 198400,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "endrem"
+   ],
+   "top_ids": [
+    "endrem"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "epic-knights-26.3-fabric-10.19.jar",
+   "url": "https://cdn.modrinth.com/data/L6jvzao4/versions/Z7zQJhDS/epic-knights-26.3-fabric-10.19.jar",
+   "sha512": "840fbadea6dd50a175ed222f8a6cc184aaa7e92cab6483e248f64328a5acf2cf15a99024776354ac35ccee11cfa010a3e2630e091dacebbbd341b92eb53f1876",
+   "sha1": "c459b877c0c2bcbad21d97f1c0f37ec635d03320",
+   "title": "Epic Knights: Shields Armor and Weapons",
+   "slug": "epic-knights-shields-armor-and-weapons",
+   "version": "10.19",
+   "project_id": "L6jvzao4",
+   "version_id": "Z7zQJhDS",
+   "date_published": "2026-12-12T19:30:48.975257Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 3064366,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "magistuarmory"
+   ],
+   "top_ids": [
+    "magistuarmory"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabric-api": "*",
+    "java": ">=25",
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <26.4",
+    "architectury": ">=22.0.5",
+    "cloth-config2": ">=26.3.159"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "ExplorersCompass-26.3-2.5.2-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/RV1qfVQ8/versions/69AbLioc/ExplorersCompass-26.3-2.5.2-fabric.jar",
+   "sha512": "83e7b4217fee0eda42bf91ced65ea66135846a03e6cfc353067ccbbfab279e967d3c59887de286c90742d3ed95946398e4362d506092a34d0d99b39b502b6428",
+   "sha1": "ed3ce8679835d81406c4b57f583a17db1b75be4e",
+   "title": "Explorer's Compass",
+   "slug": "explorers-compass",
+   "version": "26.3-2.5.2-fabric",
+   "project_id": "RV1qfVQ8",
+   "version_id": "69AbLioc",
+   "date_published": "2026-09-19T01:47:09.080626Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 178009,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "explorerscompass"
+   ],
+   "top_ids": [
+    "explorerscompass"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "fabric-api-0.170.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar",
+   "sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854",
+   "sha1": "da692dc95948b14896fa9b1dc1e16b6dcfeff7c9",
+   "title": "Fabric API",
+   "slug": "fabric-api",
+   "version": "0.170.0+26.3",
+   "project_id": "P7dR8mSH",
+   "version_id": "uim1dISX",
+   "date_published": "2026-12-18T10:49:23.102789Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "endrem",
+    "puzzles-lib",
+    "forge-config-api-port",
+    "villagerstradingplus",
+    "architectury-api",
+    "armor-model-api",
+    "structure-pool-api",
+    "spell-engine",
+    "spell-power",
+    "libz",
+    "codxlib",
+    "glitchcore",
+    "terrablender",
+    "cristel-lib",
+    "midnightlib",
+    "worldweaver",
+    "bclib",
+    "wunderlib",
+    "balm",
+    "shogi",
+    "cicada",
+    "mezzconfig",
+    "jamlib",
+    "yacl",
+    "iceberg",
+    "prism-lib",
+    "creativecore",
+    "mossylib"
+   ],
+   "size": 1838256,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "fabric-advancement-api-v1",
+    "fabric-api",
+    "fabric-api-base",
+    "fabric-api-lookup-api-v1",
+    "fabric-biome-api-v1",
+    "fabric-block-api-v1",
+    "fabric-block-getter-api-v2",
+    "fabric-client-tags-api-v1",
+    "fabric-command-api-v2",
+    "fabric-content-registries-v0",
+    "fabric-convention-tags-v2",
+    "fabric-crash-report-info-v1",
+    "fabric-creative-tab-api-v1",
+    "fabric-data-attachment-api-v1",
+    "fabric-data-generation-api-v1",
+    "fabric-debug-api-v1",
+    "fabric-dimensions-v1",
+    "fabric-entity-events-v1",
+    "fabric-events-interaction-v0",
+    "fabric-game-rule-api-v1",
+    "fabric-item-api-v1",
+    "fabric-key-mapping-api-v1",
+    "fabric-lifecycle-events-v1",
+    "fabric-loot-api-v3",
+    "fabric-menu-api-v1",
+    "fabric-message-api-v1",
+    "fabric-mod-protocol-api-v1",
+    "fabric-model-loading-api-v1",
+    "fabric-networking-api-v1",
+    "fabric-object-builder-api-v1",
+    "fabric-particles-v1",
+    "fabric-permission-api-v1",
+    "fabric-recipe-api-v1",
+    "fabric-registry-sync-v0",
+    "fabric-renderer-api-v1",
+    "fabric-renderer-indigo",
+    "fabric-rendering-fluids-v1",
+    "fabric-rendering-v1",
+    "fabric-resource-conditions-api-v1",
+    "fabric-resource-loader-v0",
+    "fabric-resource-loader-v1",
+    "fabric-screen-api-v1",
+    "fabric-serialization-api-v1",
+    "fabric-sound-api-v1",
+    "fabric-tag-api-v1",
+    "fabric-transfer-api-v1",
+    "fabric-transitive-access-wideners-v1"
+   ],
+   "top_ids": [
+    "fabric-api"
+   ],
+   "nested_ids": [
+    "fabric-advancement-api-v1",
+    "fabric-api-base",
+    "fabric-api-lookup-api-v1",
+    "fabric-biome-api-v1",
+    "fabric-block-api-v1",
+    "fabric-block-getter-api-v2",
+    "fabric-command-api-v2",
+    "fabric-content-registries-v0",
+    "fabric-convention-tags-v2",
+    "fabric-crash-report-info-v1",
+    "fabric-creative-tab-api-v1",
+    "fabric-data-attachment-api-v1",
+    "fabric-data-generation-api-v1",
+    "fabric-debug-api-v1",
+    "fabric-dimensions-v1",
+    "fabric-entity-events-v1",
+    "fabric-events-interaction-v0",
+    "fabric-game-rule-api-v1",
+    "fabric-item-api-v1",
+    "fabric-key-mapping-api-v1",
+    "fabric-lifecycle-events-v1",
+    "fabric-loot-api-v3",
+    "fabric-menu-api-v1",
+    "fabric-message-api-v1",
+    "fabric-mod-protocol-api-v1",
+    "fabric-model-loading-api-v1",
+    "fabric-networking-api-v1",
+    "fabric-object-builder-api-v1",
+    "fabric-particles-v1",
+    "fabric-permission-api-v1",
+    "fabric-recipe-api-v1",
+    "fabric-registry-sync-v0",
+    "fabric-renderer-api-v1",
+    "fabric-renderer-indigo",
+    "fabric-rendering-fluids-v1",
+    "fabric-rendering-v1",
+    "fabric-resource-conditions-api-v1",
+    "fabric-resource-loader-v0",
+    "fabric-resource-loader-v1",
+    "fabric-screen-api-v1",
+    "fabric-serialization-api-v1",
+    "fabric-sound-api-v1",
+    "fabric-tag-api-v1",
+    "fabric-transfer-api-v1",
+    "fabric-transitive-access-wideners-v1"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "java": ">=25",
+    "minecraft": "~26.3-"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+   "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+   "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+   "title": "Fabric Language Kotlin",
+   "slug": "fabric-language-kotlin",
+   "version": "1.14.4+kotlin.2.5.0",
+   "project_id": "Ha28R6CL",
+   "version_id": "5gm6MHc3",
+   "date_published": "2026-12-02T13:36:17.580590Z",
+   "version_type": "release",
+   "game_versions": [
+    "1.14",
+    "1.14.1",
+    "1.14.2",
+    "1.14.3",
+    "1.14.4",
+    "1.15",
+    "1.15.1",
+    "1.15.2",
+    "1.16",
+    "1.16.1",
+    "1.16.2",
+    "1.16.3",
+    "1.16.4",
+    "1.16.5",
+    "1.17",
+    "1.17.1",
+    "1.18",
+    "1.18.1",
+    "1.18.2",
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.2",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "1.21.10",
+    "1.21.11",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "veinminer"
+   ],
+   "size": 8344584,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "fabric-language-kotlin",
+    "org_jetbrains_kotlin_kotlin-reflect",
+    "org_jetbrains_kotlin_kotlin-stdlib",
+    "org_jetbrains_kotlin_kotlin-stdlib-jdk7",
+    "org_jetbrains_kotlin_kotlin-stdlib-jdk8",
+    "org_jetbrains_kotlinx_atomicfu-jvm",
+    "org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm",
+    "org_jetbrains_kotlinx_kotlinx-coroutines-jdk8",
+    "org_jetbrains_kotlinx_kotlinx-datetime-jvm",
+    "org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm",
+    "org_jetbrains_kotlinx_kotlinx-io-core-jvm",
+    "org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm",
+    "org_jetbrains_kotlinx_kotlinx-serialization-core-jvm",
+    "org_jetbrains_kotlinx_kotlinx-serialization-json-jvm"
+   ],
+   "top_ids": [
+    "fabric-language-kotlin"
+   ],
+   "nested_ids": [
+    "org_jetbrains_kotlin_kotlin-reflect",
+    "org_jetbrains_kotlin_kotlin-stdlib",
+    "org_jetbrains_kotlin_kotlin-stdlib-jdk7",
+    "org_jetbrains_kotlin_kotlin-stdlib-jdk8",
+    "org_jetbrains_kotlinx_atomicfu-jvm",
+    "org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm",
+    "org_jetbrains_kotlinx_kotlinx-coroutines-jdk8",
+    "org_jetbrains_kotlinx_kotlinx-datetime-jvm",
+    "org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm",
+    "org_jetbrains_kotlinx_kotlinx-io-core-jvm",
+    "org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm",
+    "org_jetbrains_kotlinx_kotlinx-serialization-core-jvm",
+    "org_jetbrains_kotlinx_kotlinx-serialization-json-jvm"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "fallingleaves-2.0.9+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/2mGKMscV/fallingleaves-2.0.9%2B26.3.jar",
+   "sha512": "3ecbd987f21e28fe2d9a7d7b9203fcf08280df448cc8a93b100e2045af359e1e8edc8efb3e9c26b4cfd2984dc13ccca998270f55e14c72a40efc8cc9a1e336e0",
+   "sha1": "b5204925ecd83ea9582e4926f381b60fce2f7db3",
+   "title": "Falling Leaves",
+   "slug": "fallingleaves",
+   "version": "2.0.9+26.3",
+   "project_id": "WhbRG4iK",
+   "version_id": "2mGKMscV",
+   "date_published": "2026-12-10T12:35:54.563754Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 181763,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "fallingleaves"
+   ],
+   "top_ids": [
+    "fallingleaves"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "cloth-config": "*",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "FarmersDelight-26.3-3.6.32+refabricated.jar",
+   "url": "https://cdn.modrinth.com/data/7vxePowz/versions/DgSkU0Wt/FarmersDelight-26.3-3.6.32%2Brefabricated.jar",
+   "sha512": "39c9233559dfed0a43d56b45a846fca0a7f491b1e33e4e58871f7eca8985790952d236138d5d059c01dc25b966de738a4eada0a814fb5824f9a1971e8b1c33be",
+   "sha1": "127734a7feb241e0cc4d4fb78244ddfdf65aa32f",
+   "title": "Farmer's Delight Refabricated",
+   "slug": "farmers-delight-refabricated",
+   "version": "26.3-3.6.32",
+   "project_id": "7vxePowz",
+   "version_id": "DgSkU0Wt",
+   "date_published": "2026-12-16T23:44:43.938200Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist",
+    "more-delight",
+    "ubes-delight",
+    "rustic-delight",
+    "delight-lib"
+   ],
+   "size": 3501744,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "farmersdelight"
+   ],
+   "top_ids": [
+    "farmersdelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+   "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/JpKvrr9J/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+   "sha512": "b9339c21e14beec2eae0ca215317284bcaacef72e1d1dee8b3dfbe2de0eefaa758a172446df85419b6534557c479abe972d7d21f4ec194f2d436f9ed4329cb9f",
+   "sha1": "a0d802d2cb010a5054c72f1ccf248433b6e0bafb",
+   "title": "Forge Config API Port",
+   "slug": "forge-config-api-port",
+   "version": "26.3.1",
+   "project_id": "ohNO6lps",
+   "version_id": "JpKvrr9J",
+   "date_published": "2026-09-21T10:41:45.910291Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "mutant-monsters"
+   ],
+   "size": 609574,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "com_electronwill_night-config_core",
+    "com_electronwill_night-config_toml",
+    "forgeconfigapiport"
+   ],
+   "top_ids": [
+    "forgeconfigapiport"
+   ],
+   "nested_ids": [
+    "com_electronwill_night-config_core",
+    "com_electronwill_night-config_toml"
+   ],
+   "depends": {
+    "minecraft": "~26.3-",
+    "fabricloader": ">=0.19.4",
+    "fabric-api": ">=0.160.6"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "friendsandfoes-fabric-5.0.9+mc26.3.jar",
+   "url": "https://cdn.modrinth.com/data/POQ2i9zu/versions/63VX8wD2/friendsandfoes-fabric-5.0.9%2Bmc26.3.jar",
+   "sha512": "17900c2bbc41dc76e21dbbe5808d4f9a79e95c454ad0abcf579c8133e74328c4ada44af656ea52b52dcd40773484edc875edd29bcb2f28983ef79d7ad694f115",
+   "sha1": "9cca9b0ef903fceb9eb97084155b7e7475844fdd",
+   "title": "Friends&Foes (Fabric/Quilt)",
+   "slug": "friends-and-foes",
+   "version": "fabric-5.0.9+mc26.3",
+   "project_id": "POQ2i9zu",
+   "version_id": "63VX8wD2",
+   "date_published": "2026-12-19T18:19:30.365624Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 4441771,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "friendsandfoes"
+   ],
+   "top_ids": [
+    "friendsandfoes"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "geckolib-fabric-26.3-5.5.7.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/kSxHvs99/geckolib-fabric-26.3-5.5.7.jar",
+   "sha512": "c7c89bd6c5f2801ef1575e2e1212202f5a3eff480d73503beff12b1d60dfb751112fccf36e36c243b26b6b492261cef12d8b2c1a92a734bb0b621daa8c158fc5",
+   "sha1": "064ad66ea62bcf3fd0e89a719843b1a06c81925c",
+   "title": "Geckolib",
+   "slug": "geckolib",
+   "version": "5.5.7",
+   "project_id": "8BmcQJ2H",
+   "version_id": "kSxHvs99",
+   "date_published": "2026-09-22T08:00:07.159374Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "the-graveyard-fabric"
+   ],
+   "size": 1191230,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "geckolib"
+   ],
+   "top_ids": [
+    "geckolib"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19",
+    "fabric-api": ">=0.160.5+26.3",
+    "java": ">=25",
+    "minecraft": ">=26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "GlitchCore-fabric-26.3-26.3.0.0.5.jar",
+   "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/kfFeDnrp/GlitchCore-fabric-26.3-26.3.0.0.5.jar",
+   "sha512": "f975535e561285898163e7512008fe61ffaac66b6fc60a4e4763d0f2279617f75900d7a2ab2708d8dc348337119df61d2783aa101a9f1a24020f99888aa0d457",
+   "sha1": "33efbdb5c192e8af21f6e1ee3c2799682bd4adf8",
+   "title": "GlitchCore",
+   "slug": "glitchcore",
+   "version": "26.3.0.0.5",
+   "project_id": "s3dmwKy5",
+   "version_id": "kfFeDnrp",
+   "date_published": "2026-10-11T03:55:54.316370Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "biomes-o-plenty"
+   ],
+   "size": 339788,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "com_electronwill_night-config_core",
+    "com_electronwill_night-config_toml",
+    "glitchcore",
+    "net_jodah_typetools"
+   ],
+   "top_ids": [
+    "glitchcore"
+   ],
+   "nested_ids": [
+    "com_electronwill_night-config_core",
+    "com_electronwill_night-config_toml",
+    "net_jodah_typetools"
+   ],
+   "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "java": ">=21"
+   }
+  },
+  {
+   "src": "curseforge",
+   "project": 1757205,
+   "file_id": 10324557,
+   "slug": "ice-and-fire-fabric",
+   "title": "Ice and Fire Fabric",
+   "name": "IceAndFire-Fabric-26.3-1.0.13-beta.jar",
+   "url": "https://edge.forgecdn.net/files/10324/557/IceAndFire-Fabric-26.3-1.0.13-beta.jar",
+   "sha1": "c7c3eee9253fecfb81d49769369e537434784fa5",
+   "murmur2": "8adf7fccd5e1c08b2fa9e538be55773b",
+   "version": "1.0.13-beta",
+   "sha512": "b77e3b4ce2e3fcb5f60cb83cd5b97dd4b06edc7fe8f78a670cb7620c6592894b5502b2680bb260ca798c7a58b80daf17cfac718b4366740238e6969c854855d0",
+   "size": 28708519,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "iceandfire_fabric"
+   ],
+   "top_ids": [
+    "iceandfire_fabric"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "Iceberg-26.3-fabric-1.4.3.1.jar",
+   "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/zhVGUJyW/Iceberg-26.3-fabric-1.4.3.1.jar",
+   "sha512": "22ab9c3394a289b16463c00116c44013e421bfca16f5370b92f32a193675322a9f47be47b21058721ecb2ce9ba534723bb1f39fd83e0c17dd0573d228a44ad4f",
+   "sha1": "e65d856fdfa925045b99283b60ba002dcca7e332",
+   "title": "Iceberg",
+   "slug": "iceberg",
+   "version": "1.4.3.1",
+   "project_id": "5faXoLqX",
+   "version_id": "zhVGUJyW",
+   "date_published": "2026-09-23T12:13:50.858605Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "advancement-plaques"
+   ],
+   "size": 361211,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "iceberg"
+   ],
+   "top_ids": [
+    "iceberg"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "icys-better-horses-2.5.1-fab-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/BfOHGMmM/icys-better-horses-2.5.1-fab-26.3.jar",
+   "sha512": "420dd2f7c6721b52052da0c99ab579d52a059ed0eff547897866a76c6ae7519867e952263a9f68a5edba7cd5c92b3f0d52e5e28f60f86b6e3bcfbc1a8f16e23b",
+   "sha1": "cf53f81b379b9a4c4939937362d12ba70430b2cf",
+   "title": "Icy's Better Horses",
+   "slug": "icys-better-horses",
+   "version": "2.5.1",
+   "project_id": "XlUm5I57",
+   "version_id": "BfOHGMmM",
+   "date_published": "2026-12-28T21:37:17.233794Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 8106099,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "icys-better-horses",
+    "icys_lib"
+   ],
+   "top_ids": [
+    "icys-better-horses"
+   ],
+   "nested_ids": [
+    "icys_lib"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "icys_lib": ">=1.2.0"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "immersive_aircraft-fabric-1.8.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/uvyS5I7W/immersive_aircraft-fabric-1.8.0%2B26.3.jar",
+   "sha512": "0147a71aeffaf3e1f034485e54b0ffe9dc4fdd01cc19049df79d9db5ed1f63312f283e0678faef77fd87d0340cb38406f0be4363863bfa215aae51bf1ad42b04",
+   "sha1": "31fd8a73cea20d4efe7b4ce8010ecaa9babbc54a",
+   "title": "Immersive Aircraft",
+   "slug": "immersive-aircraft",
+   "version": "1.8.0+26.3",
+   "project_id": "x3HZvrj6",
+   "version_id": "uvyS5I7W",
+   "date_published": "2026-12-27T14:35:31.142520Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 2569187,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "immersive_aircraft",
+    "org_mariuszgromada_math_mathparser_org-mxparser"
+   ],
+   "top_ids": [
+    "immersive_aircraft"
+   ],
+   "nested_ids": [
+    "org_mariuszgromada_math_mathparser_org-mxparser"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "integrated_api-fabric-26.3-1.10.1.jar",
+   "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/CWgjuYuN/integrated_api-fabric-26.3-1.10.1.jar",
+   "sha512": "af0bebef2b379357ed48d3a1df6bcf9e444f5db453f55972868dc602b60897343ef3d7094200e6ee9502857a132433c783c29a51898ef4e0b0cd367605c37bbb",
+   "title": "Integrated API",
+   "slug": "integrated-api",
+   "version": "1.10.1",
+   "project_id": "V6fKbpBN",
+   "version_id": "CWgjuYuN",
+   "date_published": "2026-12-05T00:25:33.635536Z",
+   "size": 484976,
+   "version_type": "release",
+   "lib": true,
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "sha1": "065a5e2c84a452aeceac44bfa12b936d52041906",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "integrated_api"
+   ],
+   "top_ids": [
+    "integrated_api"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": "*",
+    "minecraft": "~26.3",
+    "fabric-api": "*",
+    "midnightlib": ">=1.9.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "InventoryParticles-5.1.0+26.3+fabric.jar",
+   "url": "https://cdn.modrinth.com/data/XYnKrsxH/versions/PZcbk74r/InventoryParticles-5.1.0%2B26.3%2Bfabric.jar",
+   "sha512": "09f6b703b1ee8f546c36acce45789f0242cd8e6d5d057d11b94215c28da934a4f35d4573ae748113ae1b085e24e82434309472ac89ab79c1cd1fa3af6cf076ac",
+   "sha1": "45385ab226132210524320c8dd572c63c315344a",
+   "title": "Inventory Particles",
+   "slug": "inventory-particles",
+   "version": "5.1.0+26.3+fabric",
+   "project_id": "XYnKrsxH",
+   "version_id": "PZcbk74r",
+   "date_published": "2026-12-17T11:59:20.907602Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 2483690,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "inventory_particles"
+   ],
+   "top_ids": [
+    "inventory_particles"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "mossylib": ">=2.2.0+26.3+fabric",
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "inventoryhud.fabric.26.3-3.4.37.jar",
+   "url": "https://cdn.modrinth.com/data/Kp2uclYl/versions/9pX9Znqf/inventoryhud.fabric.26.3-3.4.37.jar",
+   "sha512": "6a3a17008e90dd37799f6447bcae02011eec7c4bd2973835043bac15028191b44b0aed75684e7ec8ce0f7726bd25e99d5e0eae9125df8011ae477c1f47fc7f37",
+   "sha1": "516c8b6726e297e713e951b4728676bae2517750",
+   "title": "InventoryHUD+",
+   "slug": "inventoryhudplus",
+   "version": "3.4.37",
+   "project_id": "Kp2uclYl",
+   "version_id": "9pX9Znqf",
+   "date_published": "2026-10-25T09:56:05.892152Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 240651,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "inventoryhud"
+   ],
+   "top_ids": [
+    "inventoryhud"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "Highlighter-26.3-fabric-1.2.3.jar",
+   "url": "https://cdn.modrinth.com/data/cVNW5lr6/versions/aaau0F2w/Highlighter-26.3-fabric-1.2.3.jar",
+   "sha512": "dc69485c9fb1679d35dab6b5e6842d10a59a8658906bfd9a287679e9347bb52ba577d8bcc1fff572e78aed7fa9c41885beb6430b05f0d2030e8eba4034597003",
+   "sha1": "a6345c4d5687de857eeeeb5eebc37b8c111385c7",
+   "title": "Item Highlighter",
+   "slug": "item-highlighter",
+   "version": "1.2.3",
+   "project_id": "cVNW5lr6",
+   "version_id": "aaau0F2w",
+   "date_published": "2026-09-22T18:03:49.488364Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 29418,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "highlighter"
+   ],
+   "top_ids": [
+    "highlighter"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "iceberg": ">=1.4.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "jamlib-fabric-2.3.3-26.3.x.jar",
+   "url": "https://cdn.modrinth.com/data/IYY9Siz8/versions/nlVdNwtg/jamlib-fabric-2.3.3-26.3.x.jar",
+   "sha512": "c61d181a2c8c3b7851fd4f7efe58c5f2eae156354c6c3c67864213415eae025f93fbc6d6274578f414e786d86273d0d8c2f947f5df100207b6663ddacb13144d",
+   "sha1": "3a54c1f53842ff332056f49f0c9e948d136dedd7",
+   "title": "JamLib",
+   "slug": "jamlib",
+   "version": "2.3.3+26.3.x",
+   "project_id": "IYY9Siz8",
+   "version_id": "nlVdNwtg",
+   "date_published": "2026-11-15T16:57:24.689661Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "rightclickharvest"
+   ],
+   "size": 265518,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "jamlib"
+   ],
+   "top_ids": [
+    "jamlib"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabric-api": ">=0.160.7+26.3",
+    "minecraft": ">=26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "jewelry-fabric-2.5.2+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/sNJAIjUm/versions/SSc5ciaY/jewelry-fabric-2.5.2%2B26.3.jar",
+   "sha512": "5b257c96d7ed7af5dfdb0f1c0ea15b32067758a47fb5c48ae101e23ef689d591d57c8e641b760c30191a0f8ad90f160248cbf438a58f72ee1cfa3cd991fbf54a",
+   "sha1": "07f79736d3519bdd3751f8d7862543a6e09c24b6",
+   "title": "Jewelry (RPG Series)",
+   "slug": "jewelry",
+   "version": "2.5.2+26.3-fabric",
+   "project_id": "sNJAIjUm",
+   "version_id": "SSc5ciaY",
+   "date_published": "2026-12-27T10:09:04.267096Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 677646,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "jewelry",
+    "tiny_config"
+   ],
+   "top_ids": [
+    "jewelry"
+   ],
+   "nested_ids": [
+    "tiny_config"
+   ],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=25",
+    "fabric-api": "*",
+    "spell_power": "*",
+    "ranged_weapon_api": "*",
+    "structure_pool_api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "jobsaddon-fabric-1.4.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/whv2X0ei/versions/MTAT3dbE/jobsaddon-fabric-1.4.0%2B26.3.jar",
+   "sha512": "36b7e283b10876069c190c95c19689101dde5bc20634ecfdef587d3b401bd0f4fac93671400c61d449ce664dbfbdc774a81de99758911ef506b17acda2d5bf2d",
+   "sha1": "85aa171e31f9b9e9b87feb8d78d895601632d066",
+   "title": "JobsAddon",
+   "slug": "jobsaddon",
+   "version": "1.4.0+26.3-fabric",
+   "project_id": "whv2X0ei",
+   "version_id": "MTAT3dbE",
+   "date_published": "2026-11-19T17:02:34.681513Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 171484,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "jobsaddon"
+   ],
+   "top_ids": [
+    "jobsaddon"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "java": ">=25",
+    "minecraft": ">=26.3",
+    "fabric-api": ">=0.166.2+26.3",
+    "fabricloader": ">=0.20.1",
+    "cloth-config2": ">=26.3.159",
+    "levelz": ">=2.0.0"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "jei-26.3-fabric-31.25.0.136.jar",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/E9rh5OqA/jei-26.3-fabric-31.25.0.136.jar",
+   "sha512": "b0efb9f2d484c8f125c228428e1bcbc59de27d337494c193eb2efadfdeba545a2a9045abe56c78fe5aab20ad2b586a438b96cca521d5fc6bae4481922316aba2",
+   "sha1": "bc34a2c2046c4d58fbb5637a1abd9968567cdd79",
+   "title": "Just Enough Items (JEI)",
+   "slug": "jei",
+   "version": "31.25.0.136",
+   "project_id": "u6dRKJwZ",
+   "version_id": "E9rh5OqA",
+   "date_published": "2026-12-05T15:04:38.643020Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 7158502,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "jei"
+   ],
+   "top_ids": [
+    "jei"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "mezz_config": ">=0.6.10 <1.0.0",
+    "fabricloader": ">=0.19.0",
+    "fabric-api": ">=0.156.3+26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "lambdynamiclights-4.13.1+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/psn1Sf1S/lambdynamiclights-4.13.1%2B26.3.jar",
+   "sha512": "c65af11f91ac026e2c88030ccee91bbd9c40f35c5b9945aad845bf7d2b7277340332898f65f11bcb9ec09a8e026ab08eb3da279eddbcc11e0144c66d3d2240e6",
+   "sha1": "55f32468fa1d515a637a65688bc02e03f35d329d",
+   "title": "LambDynamicLights - Dynamic Lights",
+   "slug": "lambdynamiclights",
+   "version": "4.13.1+26.3",
+   "project_id": "yBW8D80W",
+   "version_id": "psn1Sf1S",
+   "date_published": "2026-12-07T22:58:07.711751Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1345731,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "lambdynlights",
+    "lambdynlights_api",
+    "pride",
+    "spruceui",
+    "yumi-commons-collections",
+    "yumi-commons-core",
+    "yumi-commons-event",
+    "yumi_commons_collections",
+    "yumi_commons_core",
+    "yumi_commons_event",
+    "yumi_mc_core"
+   ],
+   "top_ids": [
+    "lambdynlights"
+   ],
+   "nested_ids": [
+    "lambdynlights_api",
+    "pride",
+    "spruceui",
+    "yumi_commons_collections",
+    "yumi_commons_core",
+    "yumi_commons_event",
+    "yumi_mc_core"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3-",
+    "java": ">=25",
+    "lambdynlights_api": ">=4.13.1+26.3",
+    "spruceui": ">=12.0.0+26.3",
+    "yumi_mc_core": ">=1.1.3+26.2",
+    "fabric-lifecycle-events-v1": ">=4.1.9+ffef5f672d",
+    "fabric-resource-loader-v1": ">=3.0.4+fcdff87f2d",
+    "fabric-resource-conditions-api-v1": ">=6.1.5+3434d6d92d"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "LegendaryTooltips-26.3-fabric-1.6.3.jar",
+   "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/Yqi0k5XH/LegendaryTooltips-26.3-fabric-1.6.3.jar",
+   "sha512": "1c11ae09fed974b61d0e4ff915625fcb6f7992f196cd87fb48bcef58355932e68b19d319a8373660afa565ef2c2ab0157ad03c50b22552d1ed1c3eb7884cccb1",
+   "sha1": "51e6ecdd6bf927bb5eddd8dfb88df8c98930d567",
+   "title": "Legendary Tooltips",
+   "slug": "legendary-tooltips",
+   "version": "1.6.3",
+   "project_id": "atHH8NyV",
+   "version_id": "Yqi0k5XH",
+   "date_published": "2026-09-22T18:05:05.558Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 67549,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "legendarytooltips"
+   ],
+   "top_ids": [
+    "legendarytooltips"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "iceberg": ">=1.4.3",
+    "prism": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "levelz-fabric-2.1.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/EFtixeiF/versions/N3O59ucj/levelz-fabric-2.1.0%2B26.3.jar",
+   "sha512": "8c0d562591219ed5b789886031abccd10bcb5ca1beb42f4bdfdec4bd1326860f52940ef9af66e8c16df41db07d6583ba18262ce0d89513871703d44ee622e705",
+   "sha1": "fab8c628f6f6fd1ad2fa33f0bbf6beb44700130e",
+   "title": "LevelZ",
+   "slug": "levelz",
+   "version": "2.1.0+26.3-fabric",
+   "project_id": "EFtixeiF",
+   "version_id": "N3O59ucj",
+   "date_published": "2026-11-17T18:45:40.563531Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist",
+    "jobsaddon",
+    "partyaddon"
+   ],
+   "size": 402733,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "levelz"
+   ],
+   "top_ids": [
+    "levelz"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "java": ">=25",
+    "minecraft": ">=26.3",
+    "fabric-api": ">=0.166.2+26.3",
+    "fabricloader": ">=0.20.1",
+    "cloth-config2": ">=26.3.159",
+    "libz": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "libz-fabric-1.3.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/yUBXc3AH/versions/ppY2thgW/libz-fabric-1.3.0%2B26.3.jar",
+   "sha512": "d6308fe3a652cd59b0ef0dee81bd6903072e45be4e7c416f9f5db7bbfcb74a5ca07d5c2be6dad1ec7b43863c2af9733e470d080504e4c0231eb1be36eb710c3b",
+   "sha1": "c5778f250def193f086c752a953fb28a3204fed2",
+   "title": "LibZ",
+   "slug": "libz",
+   "version": "1.3.0+26.3",
+   "project_id": "yUBXc3AH",
+   "version_id": "ppY2thgW",
+   "date_published": "2026-11-14T19:47:18.354970Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "levelz"
+   ],
+   "size": 123412,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "blue_endless_jankson",
+    "libz"
+   ],
+   "top_ids": [
+    "libz"
+   ],
+   "nested_ids": [
+    "blue_endless_jankson"
+   ],
+   "depends": {
+    "java": ">=25",
+    "minecraft": ">=26.3",
+    "fabric-api": ">=0.165.0+26.3",
+    "fabricloader": ">=0.20.1",
+    "cloth-config2": ">=26.3.159"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "medievalweapons-fabric-1.8.1+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/C37HUu02/versions/GWOYLudf/medievalweapons-fabric-1.8.1%2B26.3.jar",
+   "sha512": "34918398d473ebff17dc2461a76757db35e4ccdd979bc37e745cb87bd01f2433d088092499a3058c00e50fb0999ab8dd487dbc89fd746a0273a6a8a03bc990ab",
+   "sha1": "f1a668952dd20ed4b8f801c8d182327262286829",
+   "title": "MedievalWeapons",
+   "slug": "medievalweapons",
+   "version": "1.8.1+26.3-fabric",
+   "project_id": "C37HUu02",
+   "version_id": "GWOYLudf",
+   "date_published": "2026-11-23T17:31:38.665239Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1608540,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "medievalweapons"
+   ],
+   "top_ids": [
+    "medievalweapons"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "java": ">=25",
+    "minecraft": ">=26.3",
+    "fabric-api": ">=0.166.2+26.3",
+    "fabricloader": ">=0.20.1",
+    "cloth-config2": ">=26.3.159"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "mezz_config-26.3-fabric-0.7.6.jar",
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/MzGKWwYI/mezz_config-26.3-fabric-0.7.6.jar",
+   "sha512": "24031025961572a03548f41ad7a0e1b48bb170d9f1b4a90e83876ebee2f5d737c5b7c8f31a5057e3904132d19203ab3c8358455f8e10514088cd816ca9be8e2e",
+   "sha1": "c0cc9fa308b3fe243c8d6b60a4ab7ed74f86a184",
+   "title": "MezzConfig",
+   "slug": "mezzconfig",
+   "version": "0.7.6",
+   "project_id": "7tEfOcA7",
+   "version_id": "MzGKWwYI",
+   "date_published": "2026-12-20T03:03:29.011787Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "jei"
+   ],
+   "size": 390536,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "mezz_config"
+   ],
+   "top_ids": [
+    "mezz_config"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": ">=0.156.3+26.3",
+    "minecraft": "26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "midnightlib-fabric-1.10.1+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/codAaoxh/versions/BsK7ApXx/midnightlib-fabric-1.10.1%2B26.3.jar",
+   "sha512": "b04826a538ba55ba82d65a2e9310963386ebdb86ec62f779b0d592cfd208af97659dff64303b81f05f8d6ca47f71ab0286154f7c0991cab3cc38bcf9445ee6ad",
+   "sha1": "b1dc02b44b6e2cfa169c39b18ecdb9e21cf9f091",
+   "title": "MidnightLib",
+   "slug": "midnightlib",
+   "version": "1.10.1+26.3-fabric",
+   "project_id": "codAaoxh",
+   "version_id": "BsK7ApXx",
+   "date_published": "2026-12-14T13:04:57.379903Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "required_by": [
+    "repurposed-structures-fabric"
+   ],
+   "size": 66720,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "midnightlib"
+   ],
+   "top_ids": [
+    "midnightlib"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabric-resource-loader-v0": "*",
+    "minecraft": ">=26.3 <26.4"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "MoogsStructureLib-fabric-26.3-4.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/FTWnGmVI/MoogsStructureLib-fabric-26.3-4.1.1.jar",
+   "sha512": "a236c7c1ad5b758be026575210103df9d83407d7b41b280436dfe19d587297e608db5cece560562606df0f6dc6d7b26d9c46bb7343c375dfea264d66e049beb5",
+   "sha1": "fa2e0f979e04e0cc1564646961d3faf773006297",
+   "title": "Moog's Structure Lib (moogs_structures)",
+   "slug": "moogs-structure-lib",
+   "version": "4.1.1-fabric-26.3",
+   "project_id": "1oUDhxuy",
+   "version_id": "FTWnGmVI",
+   "date_published": "2026-12-09T19:21:43.988533Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "moogs-voyager-structures"
+   ],
+   "size": 1188378,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "com_github_llamalad7_mixinextras",
+    "mixinextras",
+    "moogs_structures"
+   ],
+   "top_ids": [
+    "moogs_structures"
+   ],
+   "nested_ids": [
+    "mixinextras"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <26.4",
+    "fabric-api": "*",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "moredelight-26.12.22-26.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/znHQQtuU/versions/3nAHjMDh/moredelight-26.12.22-26.3-fabric.jar",
+   "sha512": "9d83319aa03a5cc07cf582cdaa7d6ebcc9eecf7168c2a890e218477df447f96e52403e2d4bb42c6d9834fa6d887e4da00479bc522355587931e0df0e13e67014",
+   "sha1": "a0589285f6e505e82404d19a69db873dfc8eee8d",
+   "title": "More Delight (for Farmer's Delight)",
+   "slug": "more-delight",
+   "version": "26.12.22-26.3-fabric",
+   "project_id": "znHQQtuU",
+   "version_id": "3nAHjMDh",
+   "date_published": "2026-12-24T18:31:50.569973Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.4.1",
+    "26.4",
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 152539,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "moredelight"
+   ],
+   "top_ids": [
+    "moredelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.3 <=26.5",
+    "java": ">=25",
+    "fabric-api": "*",
+    "farmersdelight": "*",
+    "delightlib": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "MossyLib-2.2.0+26.3+fabric.jar",
+   "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/DhdgvpHH/MossyLib-2.2.0%2B26.3%2Bfabric.jar",
+   "sha512": "fa2e75f3e2ccad781e01b5afa6156184b13a4262182e3076df8662608c31d32ee19ed9ef1c868e34fab1fa1935767e8b631170f04eca85f317cc8473c50de7d5",
+   "sha1": "8774184863ff1c0284af7bbe72fa1450894184e0",
+   "title": "MossyLib",
+   "slug": "mossylib",
+   "version": "2.2.0+26.3+fabric",
+   "project_id": "ffLDUGbm",
+   "version_id": "DhdgvpHH",
+   "date_published": "2026-12-17T10:41:50.509829Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "inventory-particles"
+   ],
+   "size": 235448,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "mossylib"
+   ],
+   "top_ids": [
+    "mossylib"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "*",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "MouseTweaks-fabric-mc26.3-2.31.jar",
+   "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar",
+   "sha512": "61c011308b5d1d0b2163473cbbc1ad0f1b3ac873b77e3e9ff67ccb437a946fbe5f34077281ebd2b91647324969d319f6499ac4b319cfcb9ea027bac47a52c081",
+   "sha1": "65c0f5588900e7ade476164ec4915bfab52c129a",
+   "title": "Mouse Tweaks",
+   "slug": "mouse-tweaks",
+   "version": "26.3-2.31-fabric",
+   "project_id": "aC3cM3Vq",
+   "version_id": "LeMuMhLv",
+   "date_published": "2026-09-15T17:43:07.905822Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 74569,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "mousetweaks"
+   ],
+   "top_ids": [
+    "mousetweaks"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "mutantmonsters-v26.3.4-mc26.3.x+fabric.jar",
+   "url": "https://cdn.modrinth.com/data/derP0ten/versions/rSpVjOg8/mutantmonsters-v26.3.4-mc26.3.x%2Bfabric.jar",
+   "sha512": "d6863364e498d95e6dff358dc37869192dc9dd1b53e7fb56ad33386f3f413f4ce15992373d2c80701b14934d2bbac162af54d83a1b67e43ee097e29647c39fec",
+   "sha1": "22186c84ef1497c49d2d3d901035018ee998c7ab",
+   "title": "Mutant Monsters",
+   "slug": "mutant-monsters",
+   "version": "26.3.4",
+   "project_id": "derP0ten",
+   "version_id": "rSpVjOg8",
+   "date_published": "2026-12-21T10:30:25.859443Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1369782,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "mutantmonsters"
+   ],
+   "top_ids": [
+    "mutantmonsters"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": "~26.3-",
+    "fabricloader": ">=0.20.0",
+    "fabric-api": ">=0.163.0",
+    "forgeconfigapiport": "*",
+    "puzzleslib": ">=26.3.19"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+   "url": "https://cdn.modrinth.com/data/OQAgZMH1/versions/HR51fyq3/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+   "sha512": "62709546b44966bd3e1ace4d2659c1852af0db2c74a5bd02ec8883e88b41867aeccac13aee0d7f27ef5106d071fda73397e7c42dc77ec85653a8245407458c09",
+   "sha1": "95c33c5f4f0463031beba5aa810fd330126a7bd9",
+   "title": "MVS - Moog's Voyager Structures",
+   "slug": "moogs-voyager-structures",
+   "version": "5.2.1",
+   "project_id": "OQAgZMH1",
+   "version_id": "HR51fyq3",
+   "date_published": "2026-12-09T19:24:50.059961Z",
+   "version_type": "release",
+   "game_versions": [
+    "1.21",
+    "1.21.1",
+    "1.21.2",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "1.21.10",
+    "1.21.11",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 2346700,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "mvs"
+   ],
+   "top_ids": [
+    "mvs"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabric-resource-loader-v0": "*",
+    "moogs_structures": ">=4.1.0"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "mythicupgrades-fabric-26.3-5.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/ERH7cFoy/versions/QE0FfpB5/mythicupgrades-fabric-26.3-5.1.1.jar",
+   "sha512": "9bb17d1b923dae2b77fa8f131c9aaf4d8f3196ff633f4847b7a6572b5c2f47aa9dbba832c8c51d412b0e371211257b18a1bee7e2f8bc36a5d4290322b50bf1d8",
+   "sha1": "07c6e1d45e17eef672e1018eaefc5293802dac26",
+   "title": "Mythic Upgrades",
+   "slug": "mythic-upgrades",
+   "version": "5.1.1",
+   "project_id": "ERH7cFoy",
+   "version_id": "QE0FfpB5",
+   "date_published": "2026-09-28T13:27:06.226497Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 2375834,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "mythicupgrades"
+   ],
+   "top_ids": [
+    "mythicupgrades"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "cloth-config": ">=26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "naturalist-2.1.2-fabric-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/FA2DESX9/naturalist-2.1.2-fabric-26.3.jar",
+   "sha512": "9808cd08a773241c83938d91725ab164ae6b53dfac9599274846518c66754cfd50d7d327f3bb47a07c490893a6182e7ed0bc3b674f2c7ad9eb54b80bede900fe",
+   "sha1": "4510eb59930226df1e23cb92ffaffbc8ea69dd04",
+   "title": "Naturalist",
+   "slug": "naturalist",
+   "version": "2.1.2+26.3-fabric",
+   "project_id": "F8BQNPWX",
+   "version_id": "FA2DESX9",
+   "date_published": "2026-12-28T01:41:49.969981Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 17156624,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "naturalist"
+   ],
+   "top_ids": [
+    "naturalist"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.161.0+26.3",
+    "minecraft": "~26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "NaturesCompass-26.3-2.5.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/pHan4UQ9/NaturesCompass-26.3-2.5.1-fabric.jar",
+   "sha512": "3a6801d74a0427cb4a041b2bc15068e76858ecb0a4aaa221675b40eb2e26b3e20a25dfc00320802af33a0f9cc06e95dfd4b61805452aa33408056f94f664c475",
+   "sha1": "d09078e6793530a52e1ef9984c6f23174fa95385",
+   "title": "Nature's Compass",
+   "slug": "natures-compass",
+   "version": "26.3-2.5.1-fabric",
+   "project_id": "fPetb5Kh",
+   "version_id": "pHan4UQ9",
+   "date_published": "2026-09-19T01:48:01.351793Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 232647,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "naturescompass"
+   ],
+   "top_ids": [
+    "naturescompass"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "paladins-fabric-3.1.4.1+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/FxXkHaLe/versions/miPZjBNT/paladins-fabric-3.1.4.1%2B26.3.jar",
+   "sha512": "89e326d1d37823344b51af051d4011176f0d76d02f5ac0626ab5720cf94b4823873a7d9aeebe66e7ca6c2a63a095f525caca1f78456b0d1f1709a4b7fba707fe",
+   "sha1": "fca854f8ee6c42218181e5ea850ad6a55e336500",
+   "title": "Paladins & Priests (RPG Series)",
+   "slug": "paladins-and-priests",
+   "version": "3.1.4.1+26.3-fabric",
+   "project_id": "FxXkHaLe",
+   "version_id": "miPZjBNT",
+   "date_published": "2026-10-09T19:07:46.221994Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 3139847,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "paladins"
+   ],
+   "top_ids": [
+    "paladins"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "armor_model_api": ">=1.1.2+26.3",
+    "spell_engine": ">=1.10.9+26.3",
+    "spell_power": "*",
+    "runes": ">=1.3.2+26.3",
+    "structure_pool_api": "*",
+    "fabric-api": "*",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "partyaddon-fabric-1.2.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/oRqU5wIm/versions/MeTLh49X/partyaddon-fabric-1.2.0%2B26.3.jar",
+   "sha512": "3cf89b1291c58c3c766ee0e0f565cd06909dc48abe009c99e93f3c09874162af661a929f13a6d8439b63d149591f02dd4da330f58230ccea8c0e9c7f176a3ebf",
+   "sha1": "c4a520eb3cdd3626c1ae4fa9f7ff6bfae4cf4261",
+   "title": "PartyAddon",
+   "slug": "partyaddon",
+   "version": "1.2.0+26.3-fabric",
+   "project_id": "oRqU5wIm",
+   "version_id": "MeTLh49X",
+   "date_published": "2026-11-19T17:07:30.084962Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 111158,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "partyaddon"
+   ],
+   "top_ids": [
+    "partyaddon"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "java": ">=25",
+    "minecraft": ">=26.3",
+    "fabric-api": ">=0.166.2+26.3",
+    "fabricloader": ">=0.20.1",
+    "cloth-config2": ">=26.3.159",
+    "levelz": ">=2.1.0",
+    "libz": ">=1.3.0"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "PlayerAnimationLibMerged-1.3.1+mc.26.x.jar",
+   "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/akwsPdPB/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar",
+   "sha512": "ef07a223087c2c2669a98544414700b3b6f13cc808520dda518ab26edc78bdc78874cbedfabd8382e3e51ea3e0dcad25183ad9b46a4fcf5d0d7a78d08a2cba62",
+   "sha1": "0b00a694ab8a6cc75a917ea2e269cefb99ebd5d9",
+   "title": "Player Animation Library",
+   "slug": "player-animation-library",
+   "version": "1.3.1+mc.26.x",
+   "project_id": "ha1mEyJS",
+   "version_id": "akwsPdPB",
+   "date_published": "2026-12-15T12:40:48.259035Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.4",
+    "26.3",
+    "26.2",
+    "26.1.2",
+    "26.1.1",
+    "26.1"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge"
+   ],
+   "required_by": [
+    "better-combat",
+    "spell-engine"
+   ],
+   "size": 1496932,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "org_redlance_common-utils_services",
+    "org_redlance_mochafloats_lexer",
+    "org_redlance_mochafloats_parser",
+    "org_redlance_mochafloats_runtime",
+    "org_redlance_smalt_smalt",
+    "player_animation_library"
+   ],
+   "top_ids": [
+    "player_animation_library"
+   ],
+   "nested_ids": [
+    "org_redlance_common-utils_services",
+    "org_redlance_mochafloats_lexer",
+    "org_redlance_mochafloats_parser",
+    "org_redlance_mochafloats_runtime",
+    "org_redlance_smalt_smalt"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.1",
+    "fabric-resource-loader-v1": "*",
+    "fabric-command-api-v2": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "PresenceFootsteps-1.15.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/dadB31Pe/PresenceFootsteps-1.15.0%2B26.3.jar",
+   "sha512": "c8d7a58ca3810b510d06aa081f15675389398c8d22d90dd291866b86c9adf1e938bc058c0319876962aae983992ed0984d7490c863d100535e92ae6010d377e1",
+   "sha1": "d9b01d75484287ad0fb222b8fc1d8a510d74d688",
+   "title": "Presence Footsteps",
+   "slug": "presence-footsteps",
+   "version": "1.15.0+26.3",
+   "project_id": "rcTfTZr3",
+   "version_id": "dadB31Pe",
+   "date_published": "2026-12-11T21:39:56.391652Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3-rc-3",
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 5770377,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "kirin",
+    "presencefootsteps"
+   ],
+   "top_ids": [
+    "presencefootsteps"
+   ],
+   "nested_ids": [
+    "kirin"
+   ],
+   "depends": {
+    "minecraft": ">=26.3-rc.3 <=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=21",
+    "fabric-api": ">=0.160.5+26.3",
+    "kirin": ">=1.22.2+26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "Prism-26.3-fabric-1.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/ETN2U7Rc/Prism-26.3-fabric-1.1.3.jar",
+   "sha512": "fe6c9760c85ca6157e3219b1d61004ab8b2190a5ae9ccd1475a4ed2eec121dcf6c02883bb7575b4a31667c4f2d477d92081656c582f5274ee85a262fa9fb874f",
+   "sha1": "91852e4f48ccc0bffe216ba000115c10a4afd84a",
+   "title": "Prism",
+   "slug": "prism-lib",
+   "version": "1.1.3",
+   "project_id": "1OE8wbN0",
+   "version_id": "ETN2U7Rc",
+   "date_published": "2026-09-22T18:05:58.294729Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "legendary-tooltips"
+   ],
+   "size": 60462,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "prism"
+   ],
+   "top_ids": [
+    "prism"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "punchy-3.2c-fabric-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/yXF9lsEp/punchy-3.2c-fabric-26.3.jar",
+   "sha512": "8020e7c32f692b2f165a9b846e4a386fc2f1e53636f6a6dff8593d2e47c730d7514de3ee917813bd348d3843c22e427ff69436c0bbfec30b50ad5b224e3a40db",
+   "sha1": "00a795c84075d945bb5417c50461439379dce70f",
+   "title": "Punchy!",
+   "slug": "punchy-fpa",
+   "version": "3.2c",
+   "project_id": "8aoMKplv",
+   "version_id": "yXF9lsEp",
+   "date_published": "2026-12-08T18:06:14.123206Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 4798725,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "punchy"
+   ],
+   "top_ids": [
+    "punchy"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "punchy-moves-1.1-fabric-26.3.jar",
+   "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/77iXryAs/punchy-moves-1.1-fabric-26.3.jar",
+   "sha512": "4b18dc87fbaab9b0f09acfd09c3697a23835cca49fa0ac5119031f0404a4cb7b39e92397077147ea759612da8f407895323c2ed5dce92fe8182c004a57a2d196",
+   "sha1": "89c2d1f6aee1fef738910ea527ec0afdb71814ab",
+   "title": "Punchy! Moves",
+   "slug": "punchymoves",
+   "version": "1.1",
+   "project_id": "mzgtK8pY",
+   "version_id": "77iXryAs",
+   "date_published": "2026-12-08T18:29:38.221773Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1879877,
+   "env": "client",
+   "side": "client",
+   "modids": [
+    "com_github_llamalad7_mixinextras",
+    "mixinextras",
+    "punchy_expressions",
+    "punchy_moves"
+   ],
+   "top_ids": [
+    "punchy_moves"
+   ],
+   "nested_ids": [
+    "mixinextras",
+    "punchy_expressions"
+   ],
+   "depends": {
+    "mixinextras": ">=0.5.5",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "punchy_expressions": ">=1.0.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "puzzleslib-v26.3.19-mc26.3.x+fabric.jar",
+   "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/DD11hxwX/puzzleslib-v26.3.19-mc26.3.x%2Bfabric.jar",
+   "sha512": "fe974d66f6ab0390de5f1893e13abcfb5566430c7d188f3a38f034b8d3ffc8d004ea8335b472085a4b19313085474f7d4aa471d628774122feb6c1546bd940f9",
+   "sha1": "55fda18d4f90799340ccc0c61769a9ea4e3a9495",
+   "title": "Puzzles Lib",
+   "slug": "puzzles-lib",
+   "version": "26.3.19",
+   "project_id": "QAGBst4M",
+   "version_id": "DD11hxwX",
+   "date_published": "2026-11-25T09:23:25.212225Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "mutant-monsters"
+   ],
+   "size": 1097860,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "puzzleslib"
+   ],
+   "top_ids": [
+    "puzzleslib"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": "~26.3-",
+    "fabricloader": ">=0.20.0",
+    "fabric-api": ">=0.163.0",
+    "forgeconfigapiport": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "ranged_weapon_api-fabric-4.0.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/5ywtfrkS/ranged_weapon_api-fabric-4.0.0%2B26.3.jar",
+   "sha512": "16b32dbb748d74e110f13d0b7189ed961878647268de282d7a60fb20936763df45a2df8a51a77eb04de6d091aa9faae674efaf06b75a4042614f09082c1555bd",
+   "sha1": "6363eab67f2dc22ce24f61fe25d4eeba45713f6b",
+   "title": "Ranged Weapon API",
+   "slug": "ranged-weapon-api",
+   "version": "4.0.0+26.3-fabric",
+   "project_id": "AqaIIO6D",
+   "version_id": "5ywtfrkS",
+   "date_published": "2026-09-28T23:11:11.467602Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "archers"
+   ],
+   "size": 158362,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "ranged_weapon_api"
+   ],
+   "top_ids": [
+    "ranged_weapon_api"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "repurposed_structures-7.8.6+26.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/muf0XoRe/versions/y2QCI8Uh/repurposed_structures-7.8.6%2B26.3-fabric.jar",
+   "sha512": "3174decfbd1f2534619920f45409a6c454513d1d07af504aae1ddbe97f263c96df4c5172da5c22351138e844bb7b2a8b569a3af526b5a856ff11c683af3edf18",
+   "sha1": "f784635ff9c190d8880b5cb0d305579c54723e41",
+   "title": "Repurposed Structures - Fabric",
+   "slug": "repurposed-structures-fabric",
+   "version": "7.8.6+26.3-fabric",
+   "project_id": "muf0XoRe",
+   "version_id": "y2QCI8Uh",
+   "date_published": "2026-12-12T15:28:03.455851Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 8917650,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "repurposed_structures"
+   ],
+   "top_ids": [
+    "repurposed_structures"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "midnightlib": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "rightclickharvest-fabric-4.7.2-26.3.x.jar",
+   "url": "https://cdn.modrinth.com/data/Cnejf5xM/versions/UDkHxLtI/rightclickharvest-fabric-4.7.2-26.3.x.jar",
+   "sha512": "1e835494b4ca6911283b8b64406be8d0bea61450d2f5d50f683c671fe6698247ab6fee8fdf746eceaef0b2de2f5d5cdab49a29be433eeb6021c8be7282bac2dd",
+   "sha1": "4c780f26e08e88802084a9e9352470cf241c2410",
+   "title": "RightClickHarvest",
+   "slug": "rightclickharvest",
+   "version": "4.7.2+26.3.x",
+   "project_id": "Cnejf5xM",
+   "version_id": "UDkHxLtI",
+   "date_published": "2026-11-22T13:11:37.699520Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 280709,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "rightclickharvest"
+   ],
+   "top_ids": [
+    "rightclickharvest"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabric-api": ">=0.160.7+26.3",
+    "minecraft": ">=26.3",
+    "jamlib": ">=2.3.1+26.3.x"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "rogues-fabric-3.1.4.1+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/3MKqoGuP/versions/vMFN5Fd1/rogues-fabric-3.1.4.1%2B26.3.jar",
+   "sha512": "abe53ff442936fc62ab5d8bdd593d8f4e0229d962c6437b7e442f68e1a2c2dcb5da80dade1f5179245a95bdceada78429c701d95c13ab18241587f327d1a679d",
+   "sha1": "fcb674bec4ed02a7f28c711818c27c9b4c074447",
+   "title": "Rogues & Warriors (RPG Series)",
+   "slug": "rogues-and-warriors",
+   "version": "3.1.4.1+26.3-fabric",
+   "project_id": "3MKqoGuP",
+   "version_id": "vMFN5Fd1",
+   "date_published": "2026-10-09T19:07:43.816842Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1810048,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "rogues"
+   ],
+   "top_ids": [
+    "rogues"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=25",
+    "fabric-api": "*",
+    "armor_model_api": ">=1.1.2+26.3",
+    "spell_engine": ">=1.10.9+26.3",
+    "structure_pool_api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "runes-fabric-1.3.2+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/lP9Yrr1E/versions/PwSpmtFJ/runes-fabric-1.3.2%2B26.3.jar",
+   "sha512": "a2b3d1af9a2eaf918a34b56f8ea07c2c72c3e9cc418f1aa7628cc5d9ed6bbbae17d4865d52a66f14afa19ef16981759f0627244cae66ae0ae8225dada9de7f4c",
+   "sha1": "7b1bf05fdecc57754d32b3a4748225861a29376c",
+   "title": "Runes",
+   "slug": "runes",
+   "version": "1.3.2+26.3-fabric",
+   "project_id": "lP9Yrr1E",
+   "version_id": "PwSpmtFJ",
+   "date_published": "2026-09-29T17:41:34.952929Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist",
+    "wizards",
+    "paladins-and-priests"
+   ],
+   "size": 386519,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "bundleapi",
+    "runes"
+   ],
+   "top_ids": [
+    "runes"
+   ],
+   "nested_ids": [
+    "bundleapi"
+   ],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "rusticdelight-fabric-26.3-1.7.0.jar",
+   "url": "https://cdn.modrinth.com/data/foa4fGIH/versions/ietejMuZ/rusticdelight-fabric-26.3-1.7.0.jar",
+   "sha512": "736b828e78fb14e79a0b57e01e206aa5ddc5bbdfd506bfe99882e17006b9d5488f548b2b49d97f8b92689f49109f2fa79338360df4a8f0dc32151ee30ba14189",
+   "sha1": "eeccaad85c330367c33dcbef4366f8f6f0d45804",
+   "title": "Rustic Delight",
+   "slug": "rustic-delight",
+   "version": "1.7.0",
+   "project_id": "foa4fGIH",
+   "version_id": "ietejMuZ",
+   "date_published": "2026-09-17T20:54:27.626754Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1064440,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "rusticdelight"
+   ],
+   "top_ids": [
+    "rusticdelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <=26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.160.7",
+    "farmersdelight": ">=26.3-3.6.25",
+    "cloth-config": ">=26.3.158"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "shogi-fabric-26.3-26.3.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/bi4iCmsw/versions/9gkJoFhj/shogi-fabric-26.3-26.3.0.3.jar",
+   "sha512": "f050b6360b188a82ca7e3fbb0d00eff4c02b9b39bc991fbddcf4a3588f594887d15f6421e50d5a7452a53ec35d44ec9b325d7826f77393af9543fe3383cb142d",
+   "sha1": "5a24c09a6b175c9fc2a0f4a9cab114c14e00aaa9",
+   "title": "Shogi",
+   "slug": "shogi",
+   "version": "26.3.0.3+fabric-26.3",
+   "project_id": "bi4iCmsw",
+   "version_id": "9gkJoFhj",
+   "date_published": "2026-09-26T06:47:33.262702Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "waystones"
+   ],
+   "size": 466899,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "shogi",
+    "shogi_api"
+   ],
+   "top_ids": [
+    "shogi"
+   ],
+   "nested_ids": [
+    "shogi_api"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3-",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "sizeable_foliage-fabric-26.3-1.4.0.jar",
+   "url": "https://cdn.modrinth.com/data/lgD8igI0/versions/xSKxlARu/sizeable_foliage-fabric-26.3-1.4.0.jar",
+   "sha512": "ba34e99be01bb6fafdf3ae628275d023de94aa2e8866498b0044a291eacf737b07e9ae8e9a4a07d442af3a2aaa449f283d29cdb348ffa2797666f05a27854ada",
+   "title": "Sizeable Foliage",
+   "slug": "sizeable-foliage",
+   "version": "1.4.0",
+   "project_id": "lgD8igI0",
+   "version_id": "xSKxlARu",
+   "date_published": "2026-11-20T20:33:28.491955Z",
+   "size": 208158,
+   "version_type": "release",
+   "lib": true,
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "sha1": "14b69057f8b846b8b1786b1f89398f81ba92f708",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "sizeable_foliage"
+   ],
+   "top_ids": [
+    "sizeable_foliage"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "sound-physics-remastered-fabric-1.5.5+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/JETFdFk8/sound-physics-remastered-fabric-1.5.5%2B26.3.jar",
+   "sha512": "fc3ef434e742216b8f7bd6ba69de83d982e3d7a7494176f2dd96e67eaf705c1bb839f1d775d5e420d39e081e0a5c4d5d4887bbced2966b1e1f4c8a396490861e",
+   "sha1": "10720a0e64351341afced0dbb07cbcda6fb6ec10",
+   "title": "Sound Physics Remastered",
+   "slug": "sound-physics-remastered",
+   "version": "fabric-1.5.5+26.3",
+   "project_id": "qyVF9oeo",
+   "version_id": "JETFdFk8",
+   "date_published": "2026-12-08T15:31:48.108016Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 205634,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "sound_physics_remastered"
+   ],
+   "top_ids": [
+    "sound_physics_remastered"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.3.x",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "spell_engine-fabric-1.10.9+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/XvoWJaA2/versions/kgVsejrW/spell_engine-fabric-1.10.9%2B26.3.jar",
+   "sha512": "b6e9e1b0e6b5e2b51912385d0a0af79eab911bedd97a5ec1b9174110736385f9d386e3f3715fb9b32ac95fb94476d0793831b48eca8ff82d0a1a3076d0c27dba",
+   "sha1": "7315ceea437dd46789559eb3852a7db9fa1bdb74",
+   "title": "Spell Engine",
+   "slug": "spell-engine",
+   "version": "1.10.9+26.3-fabric",
+   "project_id": "XvoWJaA2",
+   "version_id": "kgVsejrW",
+   "date_published": "2026-09-29T18:49:30.152665Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "wizards"
+   ],
+   "size": 4763225,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "spell_engine",
+    "tiny_config"
+   ],
+   "top_ids": [
+    "spell_engine"
+   ],
+   "nested_ids": [
+    "tiny_config"
+   ],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "java": ">=25",
+    "cloth-config": ">=26.3.158",
+    "player_animation_library": "*",
+    "spell_power": ">=1.6.2+26.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "spell_power-fabric-1.6.2+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/8ooWzSQP/versions/YdRPWTj8/spell_power-fabric-1.6.2%2B26.3.jar",
+   "sha512": "26fbf824391fd4acf3a2e91d660705c745c6bf144d76eddf5a74e05f87fa3d0fc16e3f616b972e00657a93c590ecc85d822895133eb3cfc34882d28cab5e9be4",
+   "sha1": "5b59aa59eb9ab307a5543d1556725f4187853eba",
+   "title": "Spell Power Attributes",
+   "slug": "spell-power",
+   "version": "1.6.2+26.3-fabric",
+   "project_id": "8ooWzSQP",
+   "version_id": "YdRPWTj8",
+   "date_published": "2026-09-28T23:08:59.206614Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "jewelry"
+   ],
+   "size": 226520,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "spell_power",
+    "tiny_config"
+   ],
+   "top_ids": [
+    "spell_power"
+   ],
+   "nested_ids": [
+    "tiny_config"
+   ],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "storagedelight-26.10.05-26.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/LTTvOp5L/versions/Dvt58c6k/storagedelight-26.10.05-26.3-fabric.jar",
+   "sha512": "47a79d3361bbf54b420b4af0fe702cad8219af4b99ea6d08f395dc343d83cc5225c11652f0a39926ca4c32d03850bad2b4a97a53aea1212f6510cdb1d1cfeddc",
+   "sha1": "7e1e048af05081d2fc9677e5c6209988670ced00",
+   "title": "Storage Delight",
+   "slug": "storage-delight",
+   "version": "26.10.05-26.3-fabric",
+   "project_id": "LTTvOp5L",
+   "version_id": "Dvt58c6k",
+   "date_published": "2026-10-05T19:37:11.709613Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1048365,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "storagedelight"
+   ],
+   "top_ids": [
+    "storagedelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "structure_pool_api-fabric-1.3.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/LrYZi08Q/versions/Zxs162Py/structure_pool_api-fabric-1.3.0%2B26.3.jar",
+   "sha512": "3848879b5cdbc78d9be10fb94b98b65db24868560a96464f21247649d5688bd41f1f1ca34b4fa63d77d807aae0c2fcc7c3721454b6f5082a43f83a6b1d178561",
+   "sha1": "1b0a4ed5f7800ea0641cafb086ed0618dc328874",
+   "title": "Structure Pool API",
+   "slug": "structure-pool-api",
+   "version": "1.3.0+26.3-fabric",
+   "project_id": "LrYZi08Q",
+   "version_id": "Zxs162Py",
+   "date_published": "2026-09-28T23:10:02.075590Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "wizards"
+   ],
+   "size": 127264,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "structure_pool_api"
+   ],
+   "top_ids": [
+    "structure_pool_api"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "TerraBlender-fabric-26.3-26.3.0.0.9.jar",
+   "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/xirJYe1V/TerraBlender-fabric-26.3-26.3.0.0.9.jar",
+   "sha512": "183f809fe992aaaaf4d84c594730b95b392338caf17b690debbb14434b23b46f5923cfcc5aecb81368ea06a299503a3738dcf942b7f179abd000f1312cf2cbdb",
+   "sha1": "6f9aebaa6c59cf0ff9929b5b0a952caa37f0ca7c",
+   "title": "TerraBlender",
+   "slug": "terrablender",
+   "version": "26.3.0.0.9",
+   "project_id": "kkmrDlKT",
+   "version_id": "xirJYe1V",
+   "date_published": "2026-10-02T03:03:48.236419Z",
+   "version_type": "beta",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "biomes-o-plenty"
+   ],
+   "size": 358202,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "com_electronwill_night-config_core",
+    "com_electronwill_night-config_toml",
+    "terrablender"
+   ],
+   "top_ids": [
+    "terrablender"
+   ],
+   "nested_ids": [
+    "com_electronwill_night-config_core",
+    "com_electronwill_night-config_toml"
+   ],
+   "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "graveyard-FABRIC-4.0.0+mc26.3.jar",
+   "url": "https://cdn.modrinth.com/data/QivVPB8W/versions/yeFv1Dnk/graveyard-FABRIC-4.0.0%2Bmc26.3.jar",
+   "sha512": "2dd4fdf0111843803d5ce78e2f175e596fffcafc2196297062cce60f6f5cf366b6ad70e8ed94c0927f71d7659bffcd58dae9988cb9e48311c9e88b8dcf43d489",
+   "sha1": "3f9192220205ee08090455ed5b502e2abebe3c66",
+   "title": "The Graveyard (Fabric/Neoforge)",
+   "slug": "the-graveyard-fabric",
+   "version": "4.0.0+mc26.3-fabric",
+   "project_id": "QivVPB8W",
+   "version_id": "yeFv1Dnk",
+   "date_published": "2026-10-27T20:46:41.816923Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 11132850,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "graveyard"
+   ],
+   "top_ids": [
+    "graveyard"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.162.0",
+    "villagertradingplus": ">=1.1.0 <2",
+    "minecraft": "26.3",
+    "geckolib": ">=5.5.7 <6",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+   "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/vHZIKy6e/t_and_t-fabric-neoforge-1.13.13.jar",
+   "sha512": "bd0469d23a80d1bbbb0a3696b3c1a62f90cc5ad16e4cc58fe9e0e08e7453c3015ff7619b1d429106a034279b46fe909a0962b6dc9e970920f717fc518d9e292d",
+   "sha1": "02e5907b2a2db5337fc84f56f2221ddc77abd74e",
+   "title": "Towns and Towers",
+   "slug": "towns-and-towers",
+   "version": "1.13.13",
+   "project_id": "DjLobEOy",
+   "version_id": "vHZIKy6e",
+   "date_published": "2026-10-27T10:07:35.927802Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3",
+    "26.4"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 3194933,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "t_and_t"
+   ],
+   "top_ids": [
+    "t_and_t"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "cristellib": ">=3.1.13"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "travelersbackpack-fabric-26.3-11.4.8.jar",
+   "url": "https://cdn.modrinth.com/data/rlloIFEV/versions/3Paj7hsT/travelersbackpack-fabric-26.3-11.4.8.jar",
+   "sha512": "ae929114fd5afead697dd8cf5a8438bbfe4740a0bc49c1e8021ed6cc1795f1579e310a4a718e709813f1f88c3a497ed8199fd44497fd0e08ff8e1a815cfbbf18",
+   "sha1": "826073c118e759c1976a6f9cad45b3cc4af911da",
+   "title": "Traveler's Backpack",
+   "slug": "travelersbackpack",
+   "version": "26.3-11.4.8",
+   "project_id": "rlloIFEV",
+   "version_id": "3Paj7hsT",
+   "date_published": "2026-12-16T01:28:41.195449Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1587975,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "travelersbackpack"
+   ],
+   "top_ids": [
+    "travelersbackpack"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": ">=0.167.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "forgeconfigapiport": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "trinkets-4.2.1+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/XaT8sLP6/versions/lVR1OKgV/trinkets-4.2.1%2B26.3.jar",
+   "sha512": "d4038e93b95462cff05075dad5b97669871f62212c0228ec6483782e22476d0354d1869f0e523fdb23b2a233fa0f15ff01d497fd2c8a5292ab20838dc464d15a",
+   "sha1": "134fa691e3afac2236bd72e8a07ebfeabaacd531",
+   "title": "Trinkets Updated",
+   "slug": "trinkets-updated",
+   "version": "4.2.1+26.3",
+   "project_id": "XaT8sLP6",
+   "version_id": "lVR1OKgV",
+   "date_published": "2026-09-26T07:27:21.506303Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge"
+   ],
+   "required_by": [
+    "jewelry"
+   ],
+   "size": 663821,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "trinkets",
+    "trinkets-updated",
+    "trinkets_updated",
+    "yumi-commons-collections",
+    "yumi-commons-core",
+    "yumi-commons-event",
+    "yumi_commons_collections",
+    "yumi_commons_core",
+    "yumi_commons_event",
+    "yumi_mc_core"
+   ],
+   "top_ids": [
+    "trinkets_updated"
+   ],
+   "nested_ids": [
+    "yumi_commons_collections",
+    "yumi_commons_core",
+    "yumi_commons_event",
+    "yumi_mc_core"
+   ],
+   "depends": {
+    "minecraft": "26.3.x",
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "yumi_mc_core": ">=1.1.0+26.2"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "ubesdelight-fabric-26.3-0.4.15.jar",
+   "url": "https://cdn.modrinth.com/data/PYjpoAys/versions/iuTYZFPU/ubesdelight-fabric-26.3-0.4.15.jar",
+   "sha512": "57469b91ea91423f9003dc047339aadb3569ec079c7742c65d5e37475b9477d124f4d30d3acaf7d36e1085f896c96915d5706fdf17e943e40fd841010c9c06bd",
+   "sha1": "2f698a34b2636a4be67ebbf022befa37f0724737",
+   "title": "Ube's Delight",
+   "slug": "ubes-delight",
+   "version": "26.3-0.4.15",
+   "project_id": "PYjpoAys",
+   "version_id": "iuTYZFPU",
+   "date_published": "2026-09-27T15:56:28.540666Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 989897,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "midnightlib",
+    "ubesdelight"
+   ],
+   "top_ids": [
+    "ubesdelight"
+   ],
+   "nested_ids": [
+    "midnightlib"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19",
+    "fabric-api": "*",
+    "minecraft": ">=26.3 <=26.3",
+    "farmersdelight": ">=26.3-3.6.21+refabricated"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "veinminer-fabric-2.14.1.jar",
+   "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/drjxSKGX/veinminer-fabric-2.14.1.jar",
+   "sha512": "6669b6cce26afba678cbd95e8e9364efe5733ae524be6773bd6bc1ab37cd400b9c523510df7bf859f7b033ce0ee94ab11b4785c101edbf2e495a66da598648ea",
+   "sha1": "de5426620dffca570bde47c7f6f2b2569c3a0b1a",
+   "title": "VeinMiner",
+   "slug": "veinminer",
+   "version": "2.14.1",
+   "project_id": "OhduvhIc",
+   "version_id": "drjxSKGX",
+   "date_published": "2026-11-30T21:05:06.734809Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 998164,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "de_miraculixx_core",
+    "de_miraculixx_veinminer-common",
+    "fabric-permissions-api-v0",
+    "veinminer"
+   ],
+   "top_ids": [
+    "veinminer"
+   ],
+   "nested_ids": [
+    "de_miraculixx_core",
+    "de_miraculixx_veinminer-common",
+    "fabric-permissions-api-v0"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "villagertradingplus-fabric-mc26.3-1.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/DhOXUfnP/versions/uut3GStm/villagertradingplus-fabric-mc26.3-1.1.0.jar",
+   "sha512": "297a33a1fbb28ad7dc588d877f12cd2952a33f90305f33ab3f1ce20c7ffa3671eacaf25e10ab705dfa2542817bb8d7452a780764b96be221a7f89e25a4aa9771",
+   "sha1": "35f8441c6d32f0dfc7246eef82de8a73c0cee608",
+   "title": "VillagersTradingPlus",
+   "slug": "villagerstradingplus",
+   "version": "1.1.0+mc26.3-fabric",
+   "project_id": "DhOXUfnP",
+   "version_id": "uut3GStm",
+   "date_published": "2026-10-27T20:44:50.606725Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "the-graveyard-fabric"
+   ],
+   "size": 266767,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "villagertradingplus"
+   ],
+   "top_ids": [
+    "villagertradingplus"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.162.0",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "voidz-fabric-1.1.0+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/OMiCHIwt/versions/Z1f5upAw/voidz-fabric-1.1.0%2B26.3.jar",
+   "sha512": "d92bb43c518779f4fba18f4bd60003aa4b0f8b627d1b778b5b6f1ea6a707de8e090ccc650beb0b2a69dd8a7757e26761fc6548d787514b15fb3ae027d8ff180f",
+   "sha1": "de640e6a246679013df868b601d5cf83101ad0fd",
+   "title": "VoidZ",
+   "slug": "voidz",
+   "version": "1.1.0+26.3-fabric",
+   "project_id": "OMiCHIwt",
+   "version_id": "Z1f5upAw",
+   "date_published": "2026-11-20T20:25:00.589522Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 81423,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "voidz"
+   ],
+   "top_ids": [
+    "voidz"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "java": ">=25",
+    "minecraft": ">=26.3",
+    "fabric-api": ">=0.166.2+26.3",
+    "fabricloader": ">=0.20.1",
+    "cloth-config2": ">=26.3.159",
+    "adventurez": "*"
+   }
+  },
+  {
+   "src": "curseforge",
+   "project": 1844249,
+   "file_id": 10647603,
+   "slug": "waybound-quests-story",
+   "title": "Waybound [Quests & Story]",
+   "name": "waybound-3.3-mc26.3-neoforge-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10647/603/waybound-3.3-mc26.3-neoforge-fabric.jar",
+   "sha1": "e59cba5f7f10ea7c62d0a060da80e9f5298bd97d",
+   "murmur2": "87a18cb4d4a9bb498780b59226791380",
+   "version": "3.3",
+   "sha512": "d4ea80c80e7e64663a868895a959a3cfd9e0f1d6cd982171179008c041f83b7779ca3487fa04587798cf181f7812127d7de62371bd889c719a7e25ebfc31c9f6",
+   "size": 8736118,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "waybound",
+    "waybound_bundle"
+   ],
+   "top_ids": [
+    "waybound_bundle"
+   ],
+   "nested_ids": [
+    "waybound"
+   ],
+   "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.170.0+26.3",
+    "minecraft": [
+     "26.3"
+    ],
+    "java": ">=25",
+    "waybound": "=3.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "waystones-fabric-26.3-26.3.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/ErVJRuWP/waystones-fabric-26.3-26.3.0.4.jar",
+   "sha512": "c2cbe8734ecbcb7e9240f0eea559a2e225a65e79f1a9b7af4e8ee9f5557802d06aa839394d109b0fae6b94b075e602b79fc0484e14435e8a55cad9f6b40834e2",
+   "sha1": "72be66de6f963be0e8006cada66add088ca76e4a",
+   "title": "Waystones",
+   "slug": "waystones",
+   "version": "26.3.0.4+fabric-26.3",
+   "project_id": "LOpKHB2A",
+   "version_id": "ErVJRuWP",
+   "date_published": "2026-12-04T10:25:41.651486Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 1262628,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "waystones"
+   ],
+   "top_ids": [
+    "waystones"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "java": ">=25",
+    "minecraft": "~26.3-",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.160.5+26.3",
+    "balm": ">=26.3.0.3",
+    "shogi": ">=26.3.0.3"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "wizards-fabric-3.1.4+26.3.jar",
+   "url": "https://cdn.modrinth.com/data/NkGaQMDA/versions/KQuYpfVP/wizards-fabric-3.1.4%2B26.3.jar",
+   "sha512": "c93d1034a348c9ec29316b5e6a80fe4f29b35868ed7f27090c6c809ac4f2a018a87baa602c31071b6a3adba4cecec22925c9e5df0eed0461bf9f9f972f602e71",
+   "sha1": "d068d42039c59811fa5e7b2ac3fd21e990510548",
+   "title": "Wizards (RPG Series)",
+   "slug": "wizards",
+   "version": "3.1.4+26.3-fabric",
+   "project_id": "NkGaQMDA",
+   "version_id": "KQuYpfVP",
+   "date_published": "2026-10-04T20:25:37.054922Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 4570044,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "wizards"
+   ],
+   "top_ids": [
+    "wizards"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "java": ">=25",
+    "armor_model_api": ">=1.1.2+26.3",
+    "spell_engine": ">=1.10.9+26.3",
+    "runes": ">=1.3.2+26.3",
+    "structure_pool_api": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "worldweaver-26.303.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/RiN8rDVs/versions/nuoLrwz1/worldweaver-26.303.0-fabric.jar",
+   "sha512": "24f9d8487e2c4c1b84adb9a217fc32fc6744628802a7449076ce672fe70b5873bb60d0f8bdda2d13516c76171f9470f0fbf494fb95b0b1bd00a56c57f351fedb",
+   "sha1": "eea9c88287c9c5e1f155b4e84dcb24b144e7fbf1",
+   "title": "World Weaver",
+   "slug": "worldweaver",
+   "version": "26.303.0",
+   "project_id": "RiN8rDVs",
+   "version_id": "nuoLrwz1",
+   "date_published": "2026-12-23T11:16:53.276462Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "betternether",
+    "bclib"
+   ],
+   "size": 4696979,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "wover",
+    "wover-biome",
+    "wover-feature",
+    "wover-generator",
+    "wover-portal",
+    "wover-preset",
+    "wover-story",
+    "wover-structure",
+    "wover-structure-test",
+    "wover-surface"
+   ],
+   "top_ids": [
+    "wover"
+   ],
+   "nested_ids": [
+    "wover-biome",
+    "wover-feature",
+    "wover-generator",
+    "wover-portal",
+    "wover-preset",
+    "wover-story",
+    "wover-structure",
+    "wover-structure-test",
+    "wover-surface"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": [
+     "26.3"
+    ],
+    "java": ">=25",
+    "fabric-api": ">=0.155.0",
+    "wunderlib": "26.303.x"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "wunderlib-26.303.0-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/8O0Adq7w/versions/fBmgx2P5/wunderlib-26.303.0-fabric.jar",
+   "sha512": "bbcd244dbb85cd8acd6cccdb56f50ad0e253e9d8c711b95255dcde6b81078ed0c9a14b0eb0ba3006a6b034c6f1b48ae9bdf71848099a92f1853150bca6755c67",
+   "sha1": "ae879dcc8df4b09b99ec77be16fbc608e9b46182",
+   "title": "WunderLib",
+   "slug": "wunderlib",
+   "version": "26.303.0",
+   "project_id": "8O0Adq7w",
+   "version_id": "fBmgx2P5",
+   "date_published": "2026-12-23T11:16:22.530202Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "betternether"
+   ],
+   "size": 3315555,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "wunder-block",
+    "wunder-common",
+    "wunder-core",
+    "wunder-datagen",
+    "wunder-events",
+    "wunder-item",
+    "wunder-loot",
+    "wunder-math",
+    "wunder-pottable",
+    "wunder-recipe",
+    "wunder-sets",
+    "wunder-tag",
+    "wunder-test",
+    "wunder-ui",
+    "wunderlib"
+   ],
+   "top_ids": [
+    "wunderlib"
+   ],
+   "nested_ids": [
+    "wunder-block",
+    "wunder-common",
+    "wunder-core",
+    "wunder-datagen",
+    "wunder-events",
+    "wunder-item",
+    "wunder-loot",
+    "wunder-math",
+    "wunder-pottable",
+    "wunder-recipe",
+    "wunder-sets",
+    "wunder-tag",
+    "wunder-test",
+    "wunder-ui"
+   ],
+   "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": ">=0.155.0",
+    "minecraft": [
+     "26.3"
+    ],
+    "java": ">=25"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
+   "sha512": "1972859c87846bccbb40cd5c13ca82ffd4542d403b22cac49c073ce8dceebbf7e0b100cb2531170fa1c00b887d0559603bc253321e80e54488a40772bb2eef2d",
+   "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
+   "title": "YetAnotherConfigLib (YACL)",
+   "slug": "yacl",
+   "version": "3.9.12+26.3-fabric",
+   "project_id": "1eAoo2KR",
+   "version_id": "GAdyZJj9",
+   "date_published": "2026-12-09T02:14:50.020726Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "required_by": [
+    "zoomify"
+   ],
+   "size": 1127152,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "com_twelvemonkeys_common_common-image",
+    "com_twelvemonkeys_common_common-io",
+    "com_twelvemonkeys_common_common-lang",
+    "com_twelvemonkeys_imageio_imageio-core",
+    "com_twelvemonkeys_imageio_imageio-metadata",
+    "com_twelvemonkeys_imageio_imageio-webp",
+    "org_quiltmc_parsers_gson",
+    "org_quiltmc_parsers_json",
+    "yet_another_config_lib_v3"
+   ],
+   "top_ids": [
+    "yet_another_config_lib_v3"
+   ],
+   "nested_ids": [
+    "com_twelvemonkeys_common_common-image",
+    "com_twelvemonkeys_common_common-io",
+    "com_twelvemonkeys_common_common-lang",
+    "com_twelvemonkeys_imageio_imageio-core",
+    "com_twelvemonkeys_imageio_imageio-metadata",
+    "com_twelvemonkeys_imageio_imageio-webp",
+    "org_quiltmc_parsers_gson",
+    "org_quiltmc_parsers_json"
+   ],
+   "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.3",
+    "fabric-resource-loader-v1": "*"
+   }
+  },
+  {
+   "src": "modrinth",
+   "name": "zoomify-2.17.2+mc26.3-universal.jar",
+   "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar",
+   "sha512": "5565307333e60c837a0fce541833a6c424f5f1f26115dafb7a035d4ba6d74ef56c9b3230b8511b04f70ce3b8148ec31fd444f58762cb618673f6412ec4775c2d",
+   "sha1": "e32d4b48c0e07cc38056594836834f5cafd5cbc9",
+   "title": "Zoomify (Zoom)",
+   "slug": "zoomify",
+   "version": "2.17.2+mc26.3",
+   "project_id": "w7ThoJFB",
+   "version_id": "TmQ26dl5",
+   "date_published": "2026-12-09T04:08:02.405204Z",
+   "version_type": "release",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge"
+   ],
+   "required_by": [
+    "modlist"
+   ],
+   "size": 580221,
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "zoomify"
+   ],
+   "top_ids": [
+    "zoomify"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3 <26.4",
+    "yet_another_config_lib_v3": "*",
+    "fabricloader": ">=0.19"
+   }
+  }
+ ]
+}

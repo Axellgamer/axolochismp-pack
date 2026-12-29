@@ -1,0 +1,13 @@
+name = "AntOS Computer | Quests + Guidebook"
+filename = "antos-fabric-26.3-1.7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "0431d5e9b482ec6913069b1e3e622ee429914381266b4dc09ae59173d8edc2939da079b5a70f8504cdaca9a9163cff1da29735ac71b969870ac3837bc137bb97"
+url = "https://cdn.modrinth.com/data/MzU6Lh9B/versions/b0dJIWiJ/antos-fabric-26.3-1.7.1.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "MzU6Lh9B"
+version = "b0dJIWiJ"

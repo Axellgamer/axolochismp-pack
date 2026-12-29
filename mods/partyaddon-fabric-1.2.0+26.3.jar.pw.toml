@@ -1,0 +1,13 @@
+name = "PartyAddon"
+filename = "partyaddon-fabric-1.2.0+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "3cf89b1291c58c3c766ee0e0f565cd06909dc48abe009c99e93f3c09874162af661a929f13a6d8439b63d149591f02dd4da330f58230ccea8c0e9c7f176a3ebf"
+url = "https://cdn.modrinth.com/data/oRqU5wIm/versions/MeTLh49X/partyaddon-fabric-1.2.0%2B26.3.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "oRqU5wIm"
+version = "MeTLh49X"

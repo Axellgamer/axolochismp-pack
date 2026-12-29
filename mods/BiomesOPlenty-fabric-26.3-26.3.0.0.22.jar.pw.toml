@@ -1,0 +1,13 @@
+name = "Biomes O' Plenty"
+filename = "BiomesOPlenty-fabric-26.3-26.3.0.0.22.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "dce29352cba00433ecb57af862dfa1bc997e0e85fd89982d0b4cde313da1a0d1edf01ec31b4b3b0393520f48979275cc26710517295ff0791d3bbee49467f53c"
+url = "https://cdn.modrinth.com/data/HXF82T3G/versions/YdMRZFee/BiomesOPlenty-fabric-26.3-26.3.0.0.22.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "HXF82T3G"
+version = "YdMRZFee"

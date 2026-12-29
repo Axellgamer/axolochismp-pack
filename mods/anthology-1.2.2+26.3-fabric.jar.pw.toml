@@ -1,0 +1,13 @@
+name = "Anthology: Time & Space API"
+filename = "anthology-1.2.2+26.3-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "130cb9c9b130fbb23d60dd613333b0206b1572c92c14f8471fffa7ca8794539d97708a5868dff4995e8ee4ead127354ad080653e25cd0738cd2368687de34450"
+url = "https://cdn.modrinth.com/data/L7cI8p0P/versions/iUbH7CLo/anthology-1.2.2%2B26.3-fabric.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "L7cI8p0P"
+version = "iUbH7CLo"

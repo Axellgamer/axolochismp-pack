@@ -1,0 +1,13 @@
+name = "Mutant Monsters"
+filename = "mutantmonsters-v26.3.4-mc26.3.x+fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "d6863364e498d95e6dff358dc37869192dc9dd1b53e7fb56ad33386f3f413f4ce15992373d2c80701b14934d2bbac162af54d83a1b67e43ee097e29647c39fec"
+url = "https://cdn.modrinth.com/data/derP0ten/versions/rSpVjOg8/mutantmonsters-v26.3.4-mc26.3.x%2Bfabric.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "derP0ten"
+version = "rSpVjOg8"

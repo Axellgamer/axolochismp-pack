@@ -1,0 +1,13 @@
+name = "BetterNether"
+filename = "better-nether-26.303.0-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f5dc882bf0ceebd6ca208b47dc6be8f2b143b1b9c29bcf386baeff35f3876ca83d918856d233b681138305cfde9ea4e0313a2d547d27d27dc2c414ee825d10e8"
+url = "https://cdn.modrinth.com/data/MpzVLzy5/versions/N7oYJ270/better-nether-26.303.0-fabric.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "MpzVLzy5"
+version = "N7oYJ270"

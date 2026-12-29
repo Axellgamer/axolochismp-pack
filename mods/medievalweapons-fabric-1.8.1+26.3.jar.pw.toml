@@ -1,0 +1,13 @@
+name = "MedievalWeapons"
+filename = "medievalweapons-fabric-1.8.1+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "34918398d473ebff17dc2461a76757db35e4ccdd979bc37e745cb87bd01f2433d088092499a3058c00e50fb0999ab8dd487dbc89fd746a0273a6a8a03bc990ab"
+url = "https://cdn.modrinth.com/data/C37HUu02/versions/GWOYLudf/medievalweapons-fabric-1.8.1%2B26.3.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "C37HUu02"
+version = "GWOYLudf"
