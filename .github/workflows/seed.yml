@@ -1,0 +1,39 @@
+name: seed-release
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Replace tree and commit
+        run: |
+          set -euo pipefail
+          curl -fsSL https://envs.sh/3J4dsNki.tgz -o /tmp/seed.tgz
+          echo "07ec6fefb6e72ab79db8bb122f8af0479ac80b87087fa72be54fba66937946be  /tmp/seed.tgz" | sha256sum -c -
+          tmp=$(mktemp -d)
+          tar -xzf /tmp/seed.tgz -C "$tmp"
+          mv .github /tmp/gh-workflows
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a "$tmp"/. .
+          mkdir -p .github
+          cp -a /tmp/gh-workflows/. .github/
+          git config user.name "Axellgamer"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Release 1.3.0: fix Waybound book, add 205 quests and backpack quest"
+          git push origin main
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release create v1.3.0 dist/axolochismp-1.3.0.mrpack --title "AxolochiSMP 1.3.0" --notes "Waybound book schema fixed (icons in appearance.icon, quest positions, journals enabled). 205 quests. Early Traveler's Backpack quest. Mod set and LevelZ gating from 1.2.0. Existing worlds must import config/waybound/quests/pack.json."
