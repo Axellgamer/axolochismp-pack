@@ -1,0 +1,8 @@
+name = "AxolochiSMP Data (LevelZ gating)"
+filename = "axolochismp-data-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "39e3aa48f97a3b78757287f19ae6ad73f1d816fb93939c2c5908601af0b215d02aa03ea02170690dbdd6ecabb85bcc19909083ff3fdebd6b124f37e16696c37d"
+url = "https://raw.githubusercontent.com/Axellgamer/axolochismp-pack/main/data-mod/axolochismp-data-1.3.0.jar"

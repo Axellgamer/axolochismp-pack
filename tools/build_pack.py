@@ -9,15 +9,15 @@ Inputs:
 import json, os, hashlib, zipfile, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PACK_VERSION = "1.2.0"
+PACK_VERSION = "1.3.0"
 MC = "26.3"
 FABRIC = "0.20.1"
 JAVA = "25"
 PACK_NAME = "AxolochiSMP"
 AUTHOR = "Axellgamer"
 REPO = "Axellgamer/axolochismp-pack"
-DATA_MOD_VERSION = "1.2.0"
-DATA_MOD_FILE = f"axolochismp-data-1.2.0.jar"
+DATA_MOD_VERSION = "1.3.0"
+DATA_MOD_FILE = f"axolochismp-data-1.3.0.jar"
 
 EXCLUDED = [
     {"name": "Silent Gear", "source": "Modrinth (silent-gear)", "reason": "No 26.3 Fabric build. The 26.3 and 26.4 files are NeoForge only."},
@@ -192,7 +192,7 @@ open(os.path.join(mods_dir, DATA_MOD_FILE + ".pw.toml"), "w").write("\n".join([
 os.makedirs(os.path.join(ROOT, "config"), exist_ok=True)
 open(os.path.join(ROOT, "config", "levelz.json5"), "w").write("""{
   // LevelZ config for AxolochiSMP (Fabric 26.3).
-  // Skill max levels are raised to 100 by the data pack in axolochismp-data-1.2.0.jar,
+  // Skill max levels are raised to 100 by the data pack in axolochismp-data-1.3.0.jar,
   // so the 60+ endgame requirements are reachable.
 
   // Keep the built-in vanilla restrictions and add the pack restrictions.

@@ -21,7 +21,7 @@ import json, os, re, sys, zipfile, urllib.request, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = json.load(open(os.path.join(ROOT, "tools", "item_index.json")))
 ITEMS = {ns: set(v) for ns, v in INDEX["items"].items()}
-MOD_VERSION = "1.2.0"
+MOD_VERSION = "1.3.0"
 SKILL_MAX_LEVEL = 100
 
 def has(item):

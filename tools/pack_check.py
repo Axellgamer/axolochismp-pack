@@ -47,6 +47,15 @@ VANILLA_ITEMS = {
     "arrow", "feather", "spyglass", "golden_apple", "diamond", "wither_skeleton_skull", "netherite_scrap",
     "enchanted_golden_apple", "netherite_upgrade_smithing_template", "blaze_rod", "ender_pearl", "shulker_shell", "chest",
     "zombie", "netherite_ingot", "iron_pickaxe", "lantern",
+    "anvil", "apple", "blaze_rod", "bowl", "buried_treasure_map", "carrot", "coal", "cocoa_beans", "compass",
+    "crafting_table", "diamond_axe", "diamond_boots", "diamond_chestplate", "diamond_helmet", "diamond_leggings",
+    "diamond_pickaxe", "diamond_sword", "dragon_egg", "dragon_head", "egg", "enchanting_table", "end_crystal",
+    "end_stone", "ender_eye", "flint_and_steel", "furnace", "glass", "glow_berries", "golden_pickaxe", "golden_sword",
+    "grindstone", "heart_of_the_sea", "honey_bottle", "iron_axe", "iron_boots", "iron_chestplate", "iron_helmet",
+    "iron_leggings", "leather_boots", "leather_chestplate", "leather_helmet", "netherite_chestplate", "oak_boat",
+    "obsidian", "potato", "sculk", "skeleton_skull", "smithing_table", "soul_lantern", "stick", "stone_axe",
+    "filled_map",
+    "stone_pickaxe", "stone_sword", "sugar", "wheat", "wooden_axe", "wooden_pickaxe", "wooden_sword",
 }
 
 def item_exists(item):
@@ -64,6 +73,35 @@ def entity_exists(ent):
     if ns == "minecraft":
         return True
     return ent.split(":", 1)[1] in set(INDEX["entities"].get(ns, []))
+
+# Waybound 3.3 PackValidator$Check allowed fields (read from the 3.3 Fabric jar).
+BOOK_FIELDS = {"schema", "id", "revision", "title", "chapters", "types", "quests", "journals",
+               "reputation_groups", "chapter_text", "features", "settings"}
+CHAPTER_FIELDS = {"id", "title", "subtitle", "ownership", "introduction", "completion", "tree",
+                  "quest_groups", "chapter_group", "journey", "appearance", "hidden_from_journal",
+                  "ftb_source_visibility", "ftb_source"}
+QUEST_FIELDS = {"id", "title", "subtitle", "description", "hint", "chapter", "type", "guide_page",
+                "ponder_item", "ownership", "optional", "archived", "visibility", "dependency_visibility",
+                "reveal_after_tasks", "repeat_on_claim", "latch_tasks", "sequential_tasks",
+                "max_completable_dependants", "progression", "prerequisites", "objectives", "rewards",
+                "artwork", "appearance", "position", "text_styles", "quest_group", "chapter_links",
+                "difficulty", "length", "recommended_level", "recommended_item", "announce_completion",
+                "time_limit_seconds", "repeat_seconds", "max_repeats", "streak_period", "fail_on_death",
+                "retry_delay_seconds", "minimum_objectives", "quest_points", "guild_points", "season_week",
+                "map", "dialogue", "journey", "ignore_reward_blocking", "disable_toast",
+                "hide_text_until_complete", "individual_rewards", "tags", "ftb_missing_item_tags",
+                "ftb_missing_items", "ftb_missing_namespaces", "ftb_missing_scripts",
+                "ftb_missing_targets", "ftb_item_repair", "ftb_preset_applied", "ftb_source",
+                "ftb_original", "ftb_locked", "ftb_simplified", "ftb_prior_gate", "ftb_placeholder"}
+APPEARANCE_FIELDS = {"icon", "shape", "frame", "frame_overlay", "size", "icon_scale",
+                      "entity_icon_scale", "hide_dependency_lines", "hide_dependent_lines", "role"}
+ICON_FIELDS = {"kind", "resource", "components"}
+POSITION_FIELDS = {"x", "y"}
+PREREQ_FIELDS = {"mode", "minimum", "quests", "objectives"}
+OBJ_FIELDS = {"id", "type", "version", "data", "stage", "bonus_rewards", "entity_display",
+              "appearance", "optional", "label"}
+REWARD_FIELDS = {"id", "type", "version", "data", "exclude_from_claim_all", "auto_claim",
+                 "team_reward", "claim_group", "label", "appearance"}
 
 HEX = re.compile(r"^[0-9a-f]+$")
 
@@ -239,28 +277,88 @@ if book:
     for k in ("schema", "id", "revision", "title", "chapters", "types", "quests"):
         if k not in book:
             fail(f"book missing top-level key {k}")
+    for k in book:
+        if k not in BOOK_FIELDS:
+            fail(f"book has unknown Waybound field {k}")
+    if "journals" in book:
+        for k in book["journals"]:
+            if k not in ("story", "quests"):
+                fail(f"book journals has unknown Waybound field {k}")
     if book.get("schema") != 1:
         fail("book schema is not 1")
     chs = book.get("chapters", [])
     if len(chs) != 9:
         fail(f"book has {len(chs)} chapters, expected 9")
+    for c in chs:
+        for k in c:
+            if k not in CHAPTER_FIELDS:
+                fail(f"chapter {c.get('id')} has unknown Waybound field {k} (icon and position are not chapter fields)")
+        ap = c.get("appearance")
+        if not isinstance(ap, dict):
+            fail(f"chapter {c.get('id')} has no appearance object")
+        else:
+            for k in ap:
+                if k not in APPEARANCE_FIELDS:
+                    fail(f"chapter {c.get('id')} appearance has unknown Waybound field {k}")
+            ic = ap.get("icon")
+            if not isinstance(ic, dict) or ic.get("kind") != "item" or not item_exists(ic.get("resource", "")):
+                fail(f"chapter {c.get('id')} appearance.icon is not a valid item icon: {ic}")
+            elif any(k not in ICON_FIELDS for k in ic):
+                fail(f"chapter {c.get('id')} icon has unknown Waybound field")
+        if not c.get("title") or not c.get("ownership"):
+            fail(f"chapter {c.get('id')} missing title or ownership")
     qids = [q["id"] for q in book.get("quests", [])]
     if len(qids) != len(set(qids)):
         fail("book has duplicate quest ids")
+    if len(qids) < 150:
+        fail(f"book has {len(qids)} quests, expected 150 or more")
     cids = {c["id"] for c in chs}
     book_fails_before = len(fails)
     eye_quests = []
+    per_chapter = collections.Counter()
     for q in book.get("quests", []):
+        for k in q:
+            if k not in QUEST_FIELDS:
+                fail(f"quest {q['id']} has unknown Waybound field {k} (icon must be in appearance and position must be {{x,y}})")
         if q.get("chapter") not in cids:
             fail(f"quest {q['id']} has unknown chapter")
-        for p in q.get("prerequisites", {}).get("quests", []):
-            if p not in qids:
-                fail(f"quest {q['id']} has unknown prerequisite {p}")
-        if not q.get("icon") or not item_exists(q["icon"]):
-            fail(f"quest {q['id']} has invalid icon {q.get('icon')}")
+        per_chapter[q.get("chapter")] += 1
+        ap = q.get("appearance")
+        if not isinstance(ap, dict):
+            fail(f"quest {q['id']} has no appearance object")
+        else:
+            for k in ap:
+                if k not in APPEARANCE_FIELDS:
+                    fail(f"quest {q['id']} appearance has unknown Waybound field {k}")
+            ic = ap.get("icon")
+            if not isinstance(ic, dict) or ic.get("kind") != "item" or not item_exists(ic.get("resource", "")):
+                fail(f"quest {q['id']} appearance.icon is not a valid item icon: {ic}")
+        pos = q.get("position")
+        if not isinstance(pos, dict) or set(pos) - POSITION_FIELDS:
+            fail(f"quest {q['id']} position must be an object with only x and y")
+        elif not all(isinstance(pos.get(a), int) and -8192 <= pos.get(a) <= 8192 for a in ("x", "y")):
+            fail(f"quest {q['id']} position x/y must be integers in -8192..8192")
+        pre = q.get("prerequisites")
+        if pre is not None:
+            if not isinstance(pre, dict):
+                fail(f"quest {q['id']} prerequisites must be an object")
+            else:
+                for k in pre:
+                    if k not in PREREQ_FIELDS:
+                        fail(f"quest {q['id']} prerequisites has unknown Waybound field {k}")
+                if pre.get("mode", "all") not in ("all", "any", "at_least"):
+                    fail(f"quest {q['id']} prerequisites mode invalid")
+                if "minimum" in pre and pre.get("mode") != "at_least":
+                    fail(f"quest {q['id']} prerequisites minimum needs mode at_least")
+            for p in q.get("prerequisites", {}).get("quests", []):
+                if p not in qids:
+                    fail(f"quest {q['id']} has unknown prerequisite {p}")
         if not q.get("objectives"):
             fail(f"quest {q['id']} has no objectives")
         for o in q.get("objectives", []):
+            for k in o:
+                if k not in OBJ_FIELDS:
+                    fail(f"quest {q['id']} objective has unknown Waybound field {k}")
             t = o.get("type")
             d = o.get("data", {})
             if t == "waybound:have" or t == "waybound:craft":
@@ -279,6 +377,9 @@ if book:
                 if key not in ("item", "count", "entity"):
                     fail(f"quest {q['id']} objective has unexpected data key {key}")
         for r in q.get("rewards", []):
+            for k in r:
+                if k not in REWARD_FIELDS:
+                    fail(f"quest {q['id']} reward has unknown Waybound field {k}")
             t = r.get("type")
             d = r.get("data", {})
             if t == "waybound:item":
@@ -289,8 +390,14 @@ if book:
                     fail(f"quest {q['id']} xp reward invalid")
             else:
                 fail(f"quest {q['id']} uses unsupported reward type {t}")
+            for key in d:
+                if key not in ("item", "count", "points"):
+                    fail(f"quest {q['id']} reward has unexpected data key {key}")
         if q["chapter"] == "axolochismp:sixteen_eyes_ledger" and q["id"].startswith("axolochismp:eye_"):
             eye_quests.append(q)
+    empty_ch = [c for c in cids if per_chapter[c] == 0]
+    if empty_ch:
+        fail(f"chapters with no quests: {sorted(empty_ch)}")
     eyes_seen = sorted(q["objectives"][0]["data"]["item"] for q in eye_quests)
     expected = sorted(f"endrem:{e}" for e in ["old_eye", "rogue_eye", "nether_eye", "cold_eye", "corrupted_eye", "magical_eye",
                                                "black_eye", "lost_eye", "cursed_eye", "guardian_eye", "wither_eye", "exotic_eye",
@@ -305,10 +412,16 @@ if book:
         fail("book is missing the ch7_the_illusioner quest")
     elif not any(o.get("type") == "waybound:kill" and o.get("data", {}).get("entity") == "illusioner:illusioner" for o in boss["objectives"]):
         fail("ch7_the_illusioner must have a kill objective for illusioner:illusioner")
-    gone = {"ch3_skyward_engineering", "ch6_towers_and_towns", "ch6_into_the_abyss", "ch9_horizons_of_better_end"}
+    gone = {"ch3_skyward_engineering", "ch6_towers_and_towns", "ch6_into_the_abyss",
+            "ch9_horizons_of_better_end", "ch9_depths_of_better_nether"}
     still = [q for q in qids if q.split(":", 1)[1] in gone]
     if still:
         fail(f"book still has quests for removed mods: {still}")
+    backpack_q = next((q for q in book.get("quests", []) if q["id"] == "axolochismp:ch1_backpack_bound"), None)
+    if not backpack_q or not any(o.get("type") == "waybound:have" and o.get("data", {}).get("item") == "travelersbackpack:standard" for o in backpack_q["objectives"]):
+        fail("book is missing the early backpack quest for travelersbackpack:standard")
+    elif backpack_q.get("chapter") != "axolochismp:first_steps":
+        fail("backpack quest must be in chapter 1 (first_steps)")
     if "axolochismp:ch2_delightful_pantry" in qids:
         fail("book still has the temporary ch2_delightful_pantry quest")
     restored = {"ch2_rustic_pantry": ["cratedelight:apple_crate", "storagedelight:acacia_drawer"],
@@ -325,7 +438,7 @@ if book:
             if it not in obj_items:
                 fail(f"restored quest {local} must have an objective for {it}")
     if len(fails) == book_fails_before:
-        ok(f"Waybound book: 9 chapters, {len(qids)} quests, 16/16 eye ledger entries, Illusioner boss quest, restored addon quests, all item ids and prerequisites resolve")
+        ok(f"Waybound book: 9 chapters, {len(qids)} quests, icons in appearance.icon, quest positions, zero unknown fields per Waybound 3.3 validator, 16/16 eye ledger entries, Illusioner boss quest, backpack quest, restored addon quests, all item ids and prerequisites resolve")
 
 # ------------------------------------------------------------------ 8b: big cuts stay out, addons are back
 present_files = {m.get("file") or m["name"] for m in mods}
@@ -391,6 +504,15 @@ for ns, expect in (("archers", {"archery", "defense", "melee"}), ("rogues", {"me
         fail(f"LevelZ gating for {ns} items must sit in the 20-40 band on {sorted(expect)}, found skills {sorted(sk)} levels {sorted(lvls)}")
 if rest.get("magic_20_eye_ledger_boss", {}).get("items") != ["endrem:lost_eye"]:
     fail("Lost Eye must be gated at Magic 20 (group magic_20_eye_ledger_boss)")
+bp_group = next((v for v in rest.values() if "travelersbackpack:standard" in v.get("items", [])), None)
+if not bp_group:
+    fail("Traveler's Backpack is not gated at all")
+else:
+    bp_lvl = list(bp_group["skills"].values())[0]
+    if bp_lvl > 5:
+        fail(f"Traveler's Backpack gating at level {bp_lvl} blocks the early backpack recipe (start points = 5)")
+    if bp_group.get("items") != ["travelersbackpack:standard"]:
+        fail("Traveler's Backpack gating must only cover travelersbackpack:standard")
 if not any("restriction" in x or "skill" in x or "item" in x for x in fails):
     ok(f"LevelZ gating: {len(seen_items)} items in {len(rest)} restriction groups; bands {dict(bands)}; skill cap 100")
 
