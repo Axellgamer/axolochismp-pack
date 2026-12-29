@@ -15,9 +15,10 @@ Format notes:
 - Result: when the player who lands the last hit defeats The Illusioner, the Lost Eye goes straight into that player's inventory. It is not a world item, and another player cannot pick it up.
 - The data mod loads after End Remastered (`fabric:resource_load_order` -> `after: ["endrem"]`) so the empty loot table wins.
 
-## Removed in 1.1.0
+## Changed in 1.1.0 and 1.2.0
 
-Quests for the cut mods were removed: Create: Fly, Towns and Towers, Repurposed Structures, Alex's Caves Continued, Better End, Archers, Rogues & Warriors, and Jewelry. The pantry quest now uses More Delight items. A new quest, *The Illusioner*, is in chapter 7.
+- 1.1.0 removed quests for Create: Fly, Towns and Towers, Repurposed Structures, Alex's Caves Continued, and Better End. Those 4 quests stay out. It also added *The Illusioner* in chapter 7.
+- 1.2.0 brought back the storage, food, and RPG addons, so their 4 quests return: *Rustic Pantry* (`ch2_rustic_pantry`), *Keen Eye* (`ch5_keen_eye`), *Shadow Step* (`ch5_shadow_step`), and *Jeweler's Touch* (`ch5_jewelers_touch`). The Lost Eye and The Illusioner are unchanged.
 
 ## How to use it
 
@@ -25,7 +26,7 @@ Quests for the cut mods were removed: Create: Fly, Towns and Towers, Repurposed 
 - Existing worlds keep their own book. To load it there: enable editing in-game, open *Pack Creator > Import* and import `config/waybound/quests/pack.json`, or set it as the starter book.
 - To change quests, edit in-game in *Pack Creator* and publish to *This world and new worlds*, or edit the JSON and run `python3 tools/build_book.py` / `tools/pack_check.py`.
 
-Chapters: **9**. Quests: **62**.
+Chapters: **9**. Quests: **65**.
 
 ## First Steps & Homestead
 
@@ -52,7 +53,7 @@ Chapters: **9**. Quests: **62**.
 | **Cutting Board Mastery** (`ch2_cutting_board_mastery`) | have `farmersdelight:cutting_board` x1; have `farmersdelight:iron_knife` x1 | `minecraft:cooked_beef` x4, 75 XP | `ch2_the_cooking_pot` |
 | **Chef's Apprentice** (`ch2_chefs_apprentice`) | checkmark (press Mark Done) | `minecraft:emerald` x6, 100 XP | `ch2_cutting_board_mastery` |
 | **Tropical Tastes** (`ch2_tropical_tastes`) | have `ubesdelight:halo_halo` x1; have `ubesdelight:milk_tea_ube` x1 | `ubesdelight:pandesal` x4, `ubesdelight:cookie_ube` x4, 100 XP | `ch2_the_cooking_pot` |
-| **Delightful Pantry** (`ch2_delightful_pantry`) | have `moredelight:loaded_hamburger` x1; have `moredelight:toast` x1; checkmark (press Mark Done) | `minecraft:golden_apple` x2, 150 XP | `ch2_cutting_board_mastery` |
+| **Rustic Pantry** (`ch2_rustic_pantry`) | have `cratedelight:apple_crate` x1; have `storagedelight:acacia_drawer` x1; checkmark (press Mark Done) | `minecraft:golden_apple` x2, 150 XP | `ch2_cutting_board_mastery` |
 | **Feast on the Table** (`ch2_feast_on_the_table`) | have `placeable_food:big_hamburger` x1; have `placeable_food:bread` x1 | `minecraft:lantern` x8, 150 XP | `ch2_cutting_board_mastery` |
 | **Supply the Guild** (`ch2_supply_the_guild`) | checkmark (press Mark Done) | `minecraft:emerald` x12, 200 XP | `ch2_feast_on_the_table` |
 
@@ -79,13 +80,16 @@ Chapters: **9**. Quests: **62**.
 
 ## Runes, Relics & Spellcraft
 
-`axolochismp:runes_relics_spellcraft` - Unlock Spell Engine classes (Wizards, Paladins & Priests), Runes, and spell gear.
+`axolochismp:runes_relics_spellcraft` - Unlock Spell Engine classes (Wizards, Paladins & Priests, Archers, Rogues & Warriors), Runes, and magical jewelry.
 
 | Quest | Objectives | Rewards | Prerequisite |
 | --- | --- | --- | --- |
 | **Awakening the Craft** (`ch5_awakening_the_craft`) | have `runes:crafting_altar` x1; have `runes:arcane_stone` x1 | `minecraft:lapis_lazuli` x16, 150 XP | `ch4_feel_the_impact` |
 | **Path of the Wizard** (`ch5_path_of_the_wizard`) | have `wizards:staff_fire` x1; have `wizards:spell_book_arcane` x1 | `minecraft:lapis_lazuli` x8, 200 XP | `ch5_awakening_the_craft` |
 | **Oath of the Light** (`ch5_oath_of_the_light`) | have `paladins:holy_staff` x1; have `paladins:spell_book_paladin` x1 | `minecraft:gold_ingot` x8, 200 XP | `ch5_awakening_the_craft` |
+| **Keen Eye** (`ch5_keen_eye`) | have `archers:composite_longbow` x1; have `archers:heavy_crossbow` x1 | `minecraft:arrow` x64, `minecraft:feather` x16, 200 XP | `ch5_awakening_the_craft` |
+| **Shadow Step** (`ch5_shadow_step`) | have `rogues:iron_dagger` x1; have `rogues:assassin_armor_chest` x1 | `minecraft:golden_apple` x2, 200 XP | `ch5_awakening_the_craft` |
+| **Jeweler's Touch** (`ch5_jewelers_touch`) | have `jewelry:citrine_ring` x1; have `jewelry:citrine_necklace` x1 | `jewelry:citrine` x2, `jewelry:jade` x2, 200 XP | `ch5_awakening_the_craft` |
 
 ## Delving & World Discovery
 

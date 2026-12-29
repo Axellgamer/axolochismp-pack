@@ -105,7 +105,7 @@ chapters = [
         "id": qid("runes_relics_spellcraft"),
         "title": "Runes, Relics & Spellcraft",
         "ownership": "party",
-        "introduction": "Unlock Spell Engine classes (Wizards, Paladins & Priests), Runes, and spell gear.",
+        "introduction": "Unlock Spell Engine classes (Wizards, Paladins & Priests, Archers, Rogues & Warriors), Runes, and magical jewelry.",
         "completion": "Every school of magic answers to you.",
     },
     {
@@ -205,11 +205,11 @@ add("ch2_tropical_tastes", "Tropical Tastes", "ubesdelight:halo_halo", "hearth_h
     [("item", ("ubesdelight:pandesal", 4)), ("item", ("ubesdelight:cookie_ube", 4)), ("xp", (100,))],
     "Harvest Ube and cook dishes from Ube's Delight.",
     "Halo-halo and Ube milk tea are two of the dishes you can make.", ["ch2_the_cooking_pot"])
-add("ch2_delightful_pantry", "Delightful Pantry", "moredelight:loaded_hamburger", "hearth_harvest",
-    [("have", ("moredelight:loaded_hamburger", 1)), ("have", ("moredelight:toast", 1)), ("check", ())],
+add("ch2_rustic_pantry", "Rustic Pantry", "cratedelight:apple_crate", "hearth_harvest",
+    [("have", ("cratedelight:apple_crate", 1)), ("have", ("storagedelight:acacia_drawer", 1)), ("check", ())],
     [("item", ("minecraft:golden_apple", 2)), ("xp", (150,))],
-    "Cook 3 different meals from More Delight, Chef's Delight, or Ube's Delight.",
-    "Make a Loaded Hamburger and some Toast from More Delight. Then cook 3 different meals and press Mark Done.", ["ch2_cutting_board_mastery"])
+    "Craft storage crates and cook 3 different meals from Rustic Delight or More Delight.",
+    "The crate and the drawer are the first objectives. Then cook 3 distinct meals and press Mark Done.", ["ch2_cutting_board_mastery"])
 add("ch2_feast_on_the_table", "Feast on the Table", "placeable_food:big_hamburger", "hearth_harvest",
     [("have", ("placeable_food:big_hamburger", 1)), ("have", ("placeable_food:bread", 1))],
     [("item", ("minecraft:lantern", 8)), ("xp", (150,))],
@@ -276,6 +276,21 @@ add("ch5_oath_of_the_light", "Oath of the Light", "paladins:holy_staff", "runes_
     [("item", ("minecraft:gold_ingot", 8)), ("xp", (200,))],
     "Craft a Paladin or Priest weapon or spell book.",
     "Paladins & Priests gear needs level 25 to 40 in the matching skill.", ["ch5_awakening_the_craft"])
+add("ch5_keen_eye", "Keen Eye", "archers:heavy_crossbow", "runes_relics_spellcraft",
+    [("have", ("archers:composite_longbow", 1)), ("have", ("archers:heavy_crossbow", 1))],
+    [("item", ("minecraft:arrow", 64)), ("item", ("minecraft:feather", 16)), ("xp", (200,))],
+    "Craft an Archer bow or crossbow and clear a skeleton camp.",
+    "Archers gear needs Archery 25 (netherite, ruby, aether, aeternium: 30 to 40).", ["ch5_awakening_the_craft"])
+add("ch5_shadow_step", "Shadow Step", "rogues:iron_dagger", "runes_relics_spellcraft",
+    [("have", ("rogues:iron_dagger", 1)), ("have", ("rogues:assassin_armor_chest", 1))],
+    [("item", ("minecraft:golden_apple", 2)), ("xp", (200,))],
+    "Craft daggers or warrior gear and win a close-quarters duel.",
+    "Rogues & Warriors gear needs Melee 25 (higher tiers: 30 to 40).", ["ch5_awakening_the_craft"])
+add("ch5_jewelers_touch", "Jeweler's Touch", "jewelry:citrine_ring", "runes_relics_spellcraft",
+    [("have", ("jewelry:citrine_ring", 1)), ("have", ("jewelry:citrine_necklace", 1))],
+    [("item", ("jewelry:citrine", 2)), ("item", ("jewelry:jade", 2)), ("xp", (200,))],
+    "Craft and equip a magical ring or necklace in a Trinkets slot.",
+    "Jewelry needs Magic 25 (unique and netherite jewelry: 35).", ["ch5_awakening_the_craft"])
 
 # ---------------------------------------------------------------- Chapter 6
 add("ch6_cartographers_tour", "Cartographer's Tour", "naturescompass:naturescompass", "delving_world_discovery",
@@ -419,7 +434,7 @@ add("ch9_beyond_netherite", "Beyond Netherite", "advancednetherite:netherite_dia
 book = {
     "schema": 1,
     "id": BOOK_ID,
-    "revision": 2,
+    "revision": 3,
     "title": "AxolochiSMP Guild Journal",
     "chapters": chapters,
     "types": [],

@@ -9,15 +9,15 @@ Inputs:
 import json, os, hashlib, zipfile, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PACK_VERSION = "1.1.0"
+PACK_VERSION = "1.2.0"
 MC = "26.3"
 FABRIC = "0.20.1"
 JAVA = "25"
 PACK_NAME = "AxolochiSMP"
 AUTHOR = "Axellgamer"
 REPO = "Axellgamer/axolochismp-pack"
-DATA_MOD_VERSION = "1.1.0"
-DATA_MOD_FILE = f"axolochismp-data-{DATA_MOD_VERSION}.jar"
+DATA_MOD_VERSION = "1.2.0"
+DATA_MOD_FILE = f"axolochismp-data-1.2.0.jar"
 
 EXCLUDED = [
     {"name": "Silent Gear", "source": "Modrinth (silent-gear)", "reason": "No 26.3 Fabric build. The 26.3 and 26.4 files are NeoForge only."},
@@ -43,6 +43,14 @@ REMOVED_IN_1_1 = [
     {"name": "Ranged Weapon API", "file": "ranged_weapon_api-fabric-4.0.0+26.3.jar", "reason": "Library: only Archers needed it."},
     {"name": "Trinkets Updated", "file": "trinkets-4.2.1+26.3.jar", "reason": "Library: only Jewelry needed it."},
 ]
+
+# Restored in 1.2.0 with the addons. CodxLib and Cristel Lib stay out because only the big cuts need them.
+RESTORED_IN_1_2 = [
+    "Storage Delight", "Crate Delight", "Rustic Delight", "Archers (RPG Series)",
+    "Rogues & Warriors (RPG Series)", "Jewelry (RPG Series)",
+    "Bundle API", "Ranged Weapon API", "Trinkets Updated",
+]
+REMOVED_IN_1_2 = [x for x in REMOVED_IN_1_1 if x["name"] not in RESTORED_IN_1_2]
 
 mods = json.load(open("/tmp/all_mods.json"))["mods"]
 analysis = json.load(open("/tmp/analysis.json"))
@@ -97,6 +105,8 @@ lock = {
                  "path": f"data-mod/{DATA_MOD_FILE}", "side": "both"},
     "excluded": EXCLUDED,
     "removed_in_1_1": REMOVED_IN_1_1,
+    "restored_in_1_2": RESTORED_IN_1_2,
+    "removed_in_1_2": REMOVED_IN_1_2,
     "mods": records,
 }
 os.makedirs(os.path.join(ROOT, "tools"), exist_ok=True)
@@ -182,7 +192,7 @@ open(os.path.join(mods_dir, DATA_MOD_FILE + ".pw.toml"), "w").write("\n".join([
 os.makedirs(os.path.join(ROOT, "config"), exist_ok=True)
 open(os.path.join(ROOT, "config", "levelz.json5"), "w").write("""{
   // LevelZ config for AxolochiSMP (Fabric 26.3).
-  // Skill max levels are raised to 100 by the data pack in axolochismp-data-1.1.0.jar,
+  // Skill max levels are raised to 100 by the data pack in axolochismp-data-1.2.0.jar,
   // so the 60+ endgame requirements are reachable.
 
   // Keep the built-in vanilla restrictions and add the pack restrictions.

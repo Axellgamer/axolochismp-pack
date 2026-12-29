@@ -1,14 +1,14 @@
 {
  "pack": "AxolochiSMP",
- "version": "1.1.0",
+ "version": "1.2.0",
  "repo": "Axellgamer/axolochismp-pack",
  "minecraft": "26.3",
  "fabric_loader": "0.20.1",
  "java": "25",
  "data_mod": {
-  "file": "axolochismp-data-1.1.0.jar",
-  "version": "1.1.0",
-  "path": "data-mod/axolochismp-data-1.1.0.jar",
+  "file": "axolochismp-data-1.2.0.jar",
+  "version": "1.2.0",
+  "path": "data-mod/axolochismp-data-1.2.0.jar",
   "side": "both"
  },
  "excluded": [
@@ -105,6 +105,54 @@
    "reason": "Library: only Jewelry needed it."
   }
  ],
+ "restored_in_1_2": [
+  "Storage Delight",
+  "Crate Delight",
+  "Rustic Delight",
+  "Archers (RPG Series)",
+  "Rogues & Warriors (RPG Series)",
+  "Jewelry (RPG Series)",
+  "Bundle API",
+  "Ranged Weapon API",
+  "Trinkets Updated"
+ ],
+ "removed_in_1_2": [
+  {
+   "name": "Alex's Caves Continued",
+   "file": "alexscaves-1.1.3-fabric+26.3.jar",
+   "reason": "Content cut for RAM (72.4 MB of cave biomes and mobs)."
+  },
+  {
+   "name": "BetterEnd",
+   "file": "better-end-26.303.0-fabric.jar",
+   "reason": "Content cut for RAM (90.9 MB of End biomes). Better Nether stays."
+  },
+  {
+   "name": "Create Fly",
+   "file": "create-fly-26.3-6.0.9-3.jar",
+   "reason": "Content cut for RAM. Create is not needed by the rest of the pack."
+  },
+  {
+   "name": "Repurposed Structures - Fabric",
+   "file": "repurposed_structures-7.8.6+26.3-fabric.jar",
+   "reason": "Content cut for RAM. Dungeons and Taverns, ATi Structures, and MVS stay."
+  },
+  {
+   "name": "Towns and Towers",
+   "file": "t_and_t-fabric-neoforge-1.13.13.jar",
+   "reason": "Content cut for RAM (many extra village and tower pieces)."
+  },
+  {
+   "name": "CodxLib",
+   "file": "codxlib-1.6.1-fabric+26.3.jar",
+   "reason": "Library: only Alex's Caves Continued needed it."
+  },
+  {
+   "name": "Cristel Lib",
+   "file": "cristellib-fabric-26.3-3.1.13.jar",
+   "reason": "Library: only Towns and Towers needed it."
+  }
+ ],
  "mods": [
   {
    "src": "modrinth",
@@ -126,10 +174,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "3d_placeable_food-3.0.2-fabric-26.2-26.3.jar",
    "size": 1131953,
+   "env": "*",
+   "side": "both",
    "modids": [
     "placeable_food"
    ],
@@ -166,10 +214,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "advancednetherite-fabric-2.4.4-26.3.jar",
    "size": 568803,
+   "env": "*",
+   "side": "both",
    "modids": [
     "advancednetherite"
    ],
@@ -203,10 +251,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "AdvancementPlaques-26.3-fabric-1.7.3.jar",
    "size": 196090,
+   "env": "client",
+   "side": "client",
    "modids": [
     "advancementplaques"
    ],
@@ -242,10 +290,10 @@
     "modlist",
     "voidz"
    ],
-   "env": "*",
-   "side": "both",
    "name": "adventurez-fabric-1.6.2+26.3.jar",
    "size": 5696769,
+   "env": "*",
+   "side": "both",
    "modids": [
     "adventurez"
    ],
@@ -280,10 +328,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
    "size": 84825097,
+   "env": "client",
+   "side": "client",
    "modids": [
     "ambientsounds"
    ],
@@ -317,10 +365,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "antarchy-2.6.3+26.3-fabric.jar",
    "size": 87844695,
+   "env": "*",
+   "side": "both",
    "modids": [
     "antarchy"
    ],
@@ -344,6 +392,7 @@
    "src": "modrinth",
    "url": "https://cdn.modrinth.com/data/L7cI8p0P/versions/iUbH7CLo/anthology-1.2.2%2B26.3-fabric.jar",
    "sha512": "130cb9c9b130fbb23d60dd613333b0206b1572c92c14f8471fffa7ca8794539d97708a5868dff4995e8ee4ead127354ad080653e25cd0738cd2368687de34450",
+   "sha1": "924a1229a5f5f592ecf29a3a502efe9b069606bc",
    "title": "Anthology: Time & Space API",
    "slug": "anthology",
    "version": "1.2.2+26.3-fabric",
@@ -355,11 +404,10 @@
    "loaders": [
     "fabric"
    ],
-   "sha1": "924a1229a5f5f592ecf29a3a502efe9b069606bc",
-   "env": "*",
-   "side": "both",
    "name": "anthology-1.2.2+26.3-fabric.jar",
    "size": 732721,
+   "env": "*",
+   "side": "both",
    "modids": [
     "anthology"
    ],
@@ -378,6 +426,7 @@
    "src": "modrinth",
    "url": "https://cdn.modrinth.com/data/MzU6Lh9B/versions/b0dJIWiJ/antos-fabric-26.3-1.7.1.jar",
    "sha512": "0431d5e9b482ec6913069b1e3e622ee429914381266b4dc09ae59173d8edc2939da079b5a70f8504cdaca9a9163cff1da29735ac71b969870ac3837bc137bb97",
+   "sha1": "851d3fd77e488ed7d2054f8a6b7bf7e4fb8b622b",
    "title": "AntOS Computer | Quests + Guidebook",
    "slug": "antos",
    "version": "1.7.1",
@@ -389,11 +438,10 @@
    "loaders": [
     "fabric"
    ],
-   "sha1": "851d3fd77e488ed7d2054f8a6b7bf7e4fb8b622b",
-   "env": "*",
-   "side": "both",
    "name": "antos-fabric-26.3-1.7.1.jar",
    "size": 3131834,
+   "env": "*",
+   "side": "both",
    "modids": [
     "antos"
    ],
@@ -428,10 +476,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "appleskin-fabric-mc26.3-3.0.10.jar",
    "size": 180194,
+   "env": "*",
+   "side": "both",
    "modids": [
     "appleskin"
    ],
@@ -442,6 +490,89 @@
    "depends": {
     "fabricloader": ">=0.15.10",
     "fabric-api": "*"
+   }
+  },
+  {
+   "slug": "archers",
+   "title": "Archers (RPG Series)",
+   "project_id": "QgooUXAJ",
+   "version_id": "SXwTz6Sf",
+   "version_number": "3.1.4+26.3-fabric",
+   "name": "archers-fabric-3.1.4+26.3.jar",
+   "date_published": "2026-10-04T20:25:38.697738Z",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/QgooUXAJ/versions/SXwTz6Sf/archers-fabric-3.1.4%2B26.3.jar",
+   "sha512": "afda3614fe6391d12c1b276b58e499dcaf913a4665080db7d1b589da2a6f71d2132d8e2a85a365956a64e0a62628d634d9a4f60c08b60855bd14476084a8c79d",
+   "size": 964820,
+   "required_by": [
+    "modlist"
+   ],
+   "deps": [
+    {
+     "version_id": null,
+     "project_id": "P7dR8mSH",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "LrYZi08Q",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "AqaIIO6D",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "n8QN6Z1a",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "onz2NN2n",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "XvoWJaA2",
+     "file_name": null,
+     "dependency_type": "required"
+    }
+   ],
+   "label": "Archers (RPG Series)",
+   "src": "modrinth",
+   "sha1": "4881abae4b3bfa38188b530768c9145190323013",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "archers"
+   ],
+   "top_ids": [
+    "archers"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "java": ">=25",
+    "armor_model_api": ">=1.1.2+26.3",
+    "spell_engine": ">=1.10.9+26.3",
+    "ranged_weapon_api": ">=4.0.0+26.3",
+    "structure_pool_api": "*",
+    "bundleapi": "*"
    }
   },
   {
@@ -463,10 +594,10 @@
    "required_by": [
     "epic-knights-shields-armor-and-weapons"
    ],
-   "env": "*",
-   "side": "both",
    "name": "architectury-fabric-22.1.9.jar",
    "size": 653704,
+   "env": "*",
+   "side": "both",
    "modids": [
     "architectury"
    ],
@@ -499,10 +630,10 @@
    "required_by": [
     "wizards"
    ],
-   "env": "*",
-   "side": "both",
    "name": "armor_model_api-fabric-1.1.2+26.3.jar",
    "size": 101021,
+   "env": "*",
+   "side": "both",
    "modids": [
     "armor_model_api"
    ],
@@ -540,10 +671,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "ATi Structures Vanilla V1.4.7 (26.3).jar",
    "size": 7864716,
+   "env": "*",
+   "side": "both",
    "modids": [
     "mr_ati_structuresvanillaedition"
    ],
@@ -576,10 +707,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "AxesAreWeapons-1.11.0-fabric-26.3.jar",
    "size": 35737,
+   "env": "*",
+   "side": "both",
    "modids": [
     "axesareweapons"
    ],
@@ -613,10 +744,10 @@
    "required_by": [
     "waystones"
    ],
-   "env": "*",
-   "side": "both",
    "name": "balm-fabric-26.3-26.3.0.4.jar",
    "size": 1216682,
+   "env": "*",
+   "side": "both",
    "modids": [
     "balm",
     "balm-fabric",
@@ -654,10 +785,10 @@
    "required_by": [
     "betternether"
    ],
-   "env": "*",
-   "side": "both",
    "name": "bclib-26.303.0-fabric.jar",
    "size": 1002108,
+   "env": "*",
+   "side": "both",
    "modids": [
     "bclib"
    ],
@@ -695,10 +826,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "bettercombat-fabric-3.2.2+26.3.jar",
    "size": 931245,
+   "env": "*",
+   "side": "both",
    "modids": [
     "bettercombat",
     "tiny_config"
@@ -737,10 +868,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "BetterF3-20.0.0-Fabric-26.3.jar",
    "size": 719577,
+   "env": "client",
+   "side": "client",
    "modids": [
     "betterf3"
    ],
@@ -774,10 +905,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "better-nether-26.303.0-fabric.jar",
    "size": 24881599,
+   "env": "*",
+   "side": "both",
    "modids": [
     "betternether"
    ],
@@ -816,10 +947,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "BiomesOPlenty-fabric-26.3-26.3.0.0.22.jar",
    "size": 23207891,
+   "env": "*",
+   "side": "both",
    "modids": [
     "biomesoplenty",
     "com_electronwill_night-config_core",
@@ -864,10 +995,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "boss_checklist-fabric-5.5.0+26.3.jar",
    "size": 956604,
+   "env": "*",
+   "side": "both",
    "modids": [
     "boss_checklist",
     "yo_telemetry"
@@ -885,18 +1016,18 @@
   },
   {
    "src": "curseforge",
-   "project": 1809432,
-   "file_id": 10266931,
-   "slug": "bosses-of-mass-destruction-reforged",
-   "title": "Bosses of Mass Destruction Reforged",
    "url": "https://edge.forgecdn.net/files/10266/931/bosses_of_mass_destruction-26.3-fabric-1.3.0.jar",
-   "sha1": "a6bc12ae723af6ea740430dfc6ff1e360f6bae93",
-   "version": "1.3.0",
    "sha512": "757261cb518f14511a900104c1475705a74034229c35859f61bcf198162f06b80349e0f39364b531e59628f5b3ac6f8e168d18d63a1c008f289fee46dd737039",
-   "env": "*",
-   "side": "both",
+   "sha1": "a6bc12ae723af6ea740430dfc6ff1e360f6bae93",
+   "title": "Bosses of Mass Destruction Reforged",
+   "slug": "bosses-of-mass-destruction-reforged",
+   "version": "1.3.0",
    "name": "bosses_of_mass_destruction-26.3-fabric-1.3.0.jar",
    "size": 1922441,
+   "project": 1809432,
+   "file_id": 10266931,
+   "env": "*",
+   "side": "both",
    "modids": [
     "bosses_of_mass_destruction"
    ],
@@ -910,6 +1041,46 @@
     "java": ">=25",
     "fabric-api": "*",
     "geckolib": ">=0.0.1"
+   }
+  },
+  {
+   "slug": "bundle-api",
+   "title": "Bundle API",
+   "project_id": "n8QN6Z1a",
+   "version_id": "mQ3mo5tp",
+   "version_number": "5.0.0+26.3-fabric",
+   "name": "bundle-api-fabric-5.0.0+26.3.jar",
+   "date_published": "2026-09-27T12:56:12.582303Z",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/n8QN6Z1a/versions/mQ3mo5tp/bundle-api-fabric-5.0.0%2B26.3.jar",
+   "sha512": "de58f657b581222a74c91e62bda6b180a902dab535a73590fc159acca6342770de7ccccd526f82cbad03ae1942ff5c46cee2ad287d20fdd8152d6c2f63121ae7",
+   "size": 110433,
+   "required_by": [
+    "runes"
+   ],
+   "deps": [],
+   "label": "Bundle API",
+   "src": "modrinth",
+   "sha1": "7883e38c21bcfc97503848796f26e1998ec7b9fe",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "bundleapi"
+   ],
+   "top_ids": [
+    "bundleapi"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=25"
    }
   },
   {
@@ -931,10 +1102,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "carryon-fabric-26.3-2.12.4.jar",
    "size": 382538,
+   "env": "*",
+   "side": "both",
    "modids": [
     "carryon"
    ],
@@ -968,10 +1139,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "chat_heads-1.3.8-fabric-26.3.jar",
    "size": 98823,
+   "env": "client",
+   "side": "client",
    "modids": [
     "chat_heads"
    ],
@@ -1003,10 +1174,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "chefsdelight-1.0.61-fa-26.3.jar",
    "size": 139777,
+   "env": "*",
+   "side": "both",
    "modids": [
     "chefsdelight"
    ],
@@ -1041,10 +1212,10 @@
    "required_by": [
     "do-a-barrel-roll"
    ],
-   "env": "*",
-   "side": "both",
    "name": "cicada-lib-0.15.4+26.3.jar",
    "size": 360737,
+   "env": "*",
+   "side": "both",
    "modids": [
     "cicada",
     "org_yaml_snakeyaml"
@@ -1063,18 +1234,18 @@
   },
   {
    "src": "curseforge",
-   "project": 1776645,
-   "file_id": 9971166,
-   "slug": "cinematic-delight",
-   "title": "Cinematic Delight",
    "url": "https://edge.forgecdn.net/files/9971/166/cinematic-delight-0.3.0-fabric26.3.jar",
-   "sha1": "6fa1aaa9f7c86383146b2595baab7094c3811e66",
-   "version": "0.3.0",
    "sha512": "61ffb02a7b08bd4d5656184a7ddea60c4215484b6ea59784a9324f2bed7f59fa221275ad88a0dbf147c8b6a55bcac1d92b152dcefe363acfbee887315096416a",
-   "env": "client",
-   "side": "client",
+   "sha1": "6fa1aaa9f7c86383146b2595baab7094c3811e66",
+   "title": "Cinematic Delight",
+   "slug": "cinematic-delight",
+   "version": "0.3.0",
    "name": "cinematic-delight-0.3.0-fabric26.3.jar",
    "size": 191965,
+   "project": 1776645,
+   "file_id": 9971166,
+   "env": "client",
+   "side": "client",
    "modids": [
     "cinematic_delight"
    ],
@@ -1091,18 +1262,18 @@
   },
   {
    "src": "curseforge",
-   "project": 1743441,
-   "file_id": 9345442,
-   "slug": "cinematic-interactions",
-   "title": "Cinematic Interactions",
    "url": "https://edge.forgecdn.net/files/9345/442/Cinematic%20Interaction-Fabric-26.3-0.18.30.jar",
-   "sha1": "25d1de53f86cec5b3a98020f3f2f8d52b190647b",
-   "version": "0.18.30",
    "sha512": "467e4a6f0fec726cbf759c6093feaafe3a06f94c7905a51761a82c94a543afb061b518f6e27e1242d78a499448dad81213ff0141c7986f73ce01f0b2b2b12bef",
-   "env": "*",
-   "side": "both",
+   "sha1": "25d1de53f86cec5b3a98020f3f2f8d52b190647b",
+   "title": "Cinematic Interactions",
+   "slug": "cinematic-interactions",
+   "version": "0.18.30",
    "name": "Cinematic Interaction-Fabric-26.3-0.18.30.jar",
    "size": 1329871,
+   "project": 1743441,
+   "file_id": 9345442,
+   "env": "*",
+   "side": "both",
    "modids": [
     "cinematic"
    ],
@@ -1139,10 +1310,10 @@
     "libz",
     "cristel-lib"
    ],
-   "env": "*",
-   "side": "both",
    "name": "cloth-config-fabric-26.3.172.jar",
    "size": 1135848,
+   "env": "*",
+   "side": "both",
    "modids": [
     "cloth-basic-math",
     "cloth-config",
@@ -1180,10 +1351,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "continuity-3.0.1+26.3.jar",
    "size": 1002033,
+   "env": "client",
+   "side": "client",
    "modids": [
     "continuity"
    ],
@@ -1215,10 +1386,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "craftingtweaks-fabric-26.3-26.3.0.2.jar",
    "size": 266402,
+   "env": "*",
+   "side": "both",
    "modids": [
     "craftingtweaks"
    ],
@@ -1232,6 +1403,49 @@
     "balm-fabric": ">=26.3.0.3",
     "minecraft": "~26.3-",
     "java": ">=25"
+   }
+  },
+  {
+   "slug": "crate-delight",
+   "title": "Crate Delight",
+   "project_id": "9rlXSyLg",
+   "version_id": "P2dwptMV",
+   "version_number": "26.12.22-26.3-fabric",
+   "name": "cratedelight-26.12.22-26.3-fabric.jar",
+   "date_published": "2026-12-23T19:05:30.266351Z",
+   "game_versions": [
+    "26.4.1",
+    "26.4",
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/9rlXSyLg/versions/P2dwptMV/cratedelight-26.12.22-26.3-fabric.jar",
+   "sha512": "861be1c169b94cc4f083f696bba7f6f558b5d639ba062c699c554ff651fedc796600f5fdfdeb4424d531b67dbe8f4b14879460ce61622f5fb25fae50526f07be",
+   "size": 200219,
+   "required_by": [
+    "modlist"
+   ],
+   "deps": [],
+   "label": "Crate Delight",
+   "src": "modrinth",
+   "sha1": "56a2dba40f8bf2ddb24709d7aeefaabcb704f5fa",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "cratedelight"
+   ],
+   "top_ids": [
+    "cratedelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.3 <=26.5",
+    "java": ">=25",
+    "fabric-api": "*"
    }
   },
   {
@@ -1253,10 +1467,10 @@
    "required_by": [
     "ambientsounds"
    ],
-   "env": "*",
-   "side": "both",
    "name": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
    "size": 1422746,
+   "env": "*",
+   "side": "both",
    "modids": [
     "creativecore",
     "net_neoforged_bus"
@@ -1295,10 +1509,10 @@
    "required_by": [
     "more-delight"
    ],
-   "env": "*",
-   "side": "both",
    "name": "delightlib-26.12.22-26.2-fabric.jar",
    "size": 61227,
+   "env": "*",
+   "side": "both",
    "modids": [
     "delightlib"
    ],
@@ -1333,10 +1547,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "do_a_barrel_roll-fabric-3.8.5+26.3.jar",
    "size": 560685,
+   "env": "*",
+   "side": "both",
    "modids": [
     "do_a_barrel_roll",
     "fabric-permissions-api-v0",
@@ -1377,10 +1591,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "dungeons-and-taverns-6.2.0.jar",
    "size": 42569145,
+   "env": "*",
+   "side": "both",
    "modids": [
     "mr_dungeons_andtaverns"
    ],
@@ -1411,10 +1625,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "easyanvils-v26.3.1-mc26.3.x+fabric.jar",
    "size": 115499,
+   "env": "*",
+   "side": "both",
    "modids": [
     "easyanvils"
    ],
@@ -1449,10 +1663,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "endrem-fabric-26.3-6.2.2.jar",
    "size": 198400,
+   "env": "*",
+   "side": "both",
    "modids": [
     "endrem"
    ],
@@ -1486,10 +1700,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "epic-knights-26.3-fabric-10.19.jar",
    "size": 3064366,
+   "env": "*",
+   "side": "both",
    "modids": [
     "magistuarmory"
    ],
@@ -1525,10 +1739,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "ExplorersCompass-26.3-2.5.2-fabric.jar",
    "size": 178009,
+   "env": "*",
+   "side": "both",
    "modids": [
     "explorerscompass"
    ],
@@ -1588,10 +1802,10 @@
     "creativecore",
     "mossylib"
    ],
-   "env": "*",
-   "side": "both",
    "name": "fabric-api-0.170.0+26.3.jar",
    "size": 1838256,
+   "env": "*",
+   "side": "both",
    "modids": [
     "fabric-advancement-api-v1",
     "fabric-api",
@@ -1826,10 +2040,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "fallingleaves-2.0.9+26.3.jar",
    "size": 181763,
+   "env": "client",
+   "side": "client",
    "modids": [
     "fallingleaves"
    ],
@@ -1868,10 +2082,10 @@
     "rustic-delight",
     "delight-lib"
    ],
-   "env": "*",
-   "side": "both",
    "name": "FarmersDelight-26.3-3.6.32+refabricated.jar",
    "size": 3501744,
+   "env": "*",
+   "side": "both",
    "modids": [
     "farmersdelight"
    ],
@@ -1904,10 +2118,10 @@
    "required_by": [
     "mutant-monsters"
    ],
-   "env": "*",
-   "side": "both",
    "name": "ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
    "size": 609574,
+   "env": "*",
+   "side": "both",
    "modids": [
     "com_electronwill_night-config_core",
     "com_electronwill_night-config_toml",
@@ -1946,10 +2160,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "friendsandfoes-fabric-5.0.9+mc26.3.jar",
    "size": 4441771,
+   "env": "*",
+   "side": "both",
    "modids": [
     "friendsandfoes"
    ],
@@ -1982,10 +2196,10 @@
    "required_by": [
     "the-graveyard-fabric"
    ],
-   "env": "*",
-   "side": "both",
    "name": "geckolib-fabric-26.3-5.5.7.jar",
    "size": 1191230,
+   "env": "*",
+   "side": "both",
    "modids": [
     "geckolib"
    ],
@@ -2019,10 +2233,10 @@
    "required_by": [
     "biomes-o-plenty"
    ],
-   "env": "*",
-   "side": "both",
    "name": "GlitchCore-fabric-26.3-26.3.0.0.5.jar",
    "size": 339788,
+   "env": "*",
+   "side": "both",
    "modids": [
     "com_electronwill_night-config_core",
     "com_electronwill_night-config_toml",
@@ -2046,18 +2260,18 @@
   },
   {
    "src": "curseforge",
-   "project": 1757205,
-   "file_id": 10324557,
-   "slug": "ice-and-fire-fabric",
-   "title": "Ice and Fire Fabric",
    "url": "https://edge.forgecdn.net/files/10324/557/IceAndFire-Fabric-26.3-1.0.13-beta.jar",
-   "sha1": "c7c3eee9253fecfb81d49769369e537434784fa5",
-   "version": "1.0.13-beta",
    "sha512": "b77e3b4ce2e3fcb5f60cb83cd5b97dd4b06edc7fe8f78a670cb7620c6592894b5502b2680bb260ca798c7a58b80daf17cfac718b4366740238e6969c854855d0",
-   "env": "*",
-   "side": "both",
+   "sha1": "c7c3eee9253fecfb81d49769369e537434784fa5",
+   "title": "Ice and Fire Fabric",
+   "slug": "ice-and-fire-fabric",
+   "version": "1.0.13-beta",
    "name": "IceAndFire-Fabric-26.3-1.0.13-beta.jar",
    "size": 28708519,
+   "project": 1757205,
+   "file_id": 10324557,
+   "env": "*",
+   "side": "both",
    "modids": [
     "iceandfire_fabric"
    ],
@@ -2091,10 +2305,10 @@
    "required_by": [
     "advancement-plaques"
    ],
-   "env": "*",
-   "side": "both",
    "name": "Iceberg-26.3-fabric-1.4.3.1.jar",
    "size": 361211,
+   "env": "*",
+   "side": "both",
    "modids": [
     "iceberg"
    ],
@@ -2128,10 +2342,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "icys-better-horses-2.5.1-fab-26.3.jar",
    "size": 8106099,
+   "env": "*",
+   "side": "both",
    "modids": [
     "icys-better-horses",
     "icys_lib"
@@ -2169,10 +2383,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "immersive_aircraft-fabric-1.8.0+26.3.jar",
    "size": 2569187,
+   "env": "*",
+   "side": "both",
    "modids": [
     "immersive_aircraft",
     "org_mariuszgromada_math_mathparser_org-mxparser"
@@ -2194,6 +2408,7 @@
    "src": "modrinth",
    "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/CWgjuYuN/integrated_api-fabric-26.3-1.10.1.jar",
    "sha512": "af0bebef2b379357ed48d3a1df6bcf9e444f5db453f55972868dc602b60897343ef3d7094200e6ee9502857a132433c783c29a51898ef4e0b0cd367605c37bbb",
+   "sha1": "065a5e2c84a452aeceac44bfa12b936d52041906",
    "title": "Integrated API",
    "slug": "integrated-api",
    "version": "1.10.1",
@@ -2205,11 +2420,10 @@
    "loaders": [
     "fabric"
    ],
-   "sha1": "065a5e2c84a452aeceac44bfa12b936d52041906",
-   "env": "*",
-   "side": "both",
    "name": "integrated_api-fabric-26.3-1.10.1.jar",
    "size": 484976,
+   "env": "*",
+   "side": "both",
    "modids": [
     "integrated_api"
    ],
@@ -2243,10 +2457,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "InventoryParticles-5.1.0+26.3+fabric.jar",
    "size": 2483690,
+   "env": "client",
+   "side": "client",
    "modids": [
     "inventory_particles"
    ],
@@ -2281,10 +2495,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "inventoryhud.fabric.26.3-3.4.37.jar",
    "size": 240651,
+   "env": "client",
+   "side": "client",
    "modids": [
     "inventoryhud"
    ],
@@ -2318,10 +2532,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "Highlighter-26.3-fabric-1.2.3.jar",
    "size": 29418,
+   "env": "client",
+   "side": "client",
    "modids": [
     "highlighter"
    ],
@@ -2356,10 +2570,10 @@
    "required_by": [
     "rightclickharvest"
    ],
-   "env": "*",
-   "side": "both",
    "name": "jamlib-fabric-2.3.3-26.3.x.jar",
    "size": 265518,
+   "env": "*",
+   "side": "both",
    "modids": [
     "jamlib"
    ],
@@ -2370,6 +2584,84 @@
    "depends": {
     "fabric-api": ">=0.160.7+26.3",
     "minecraft": ">=26.3"
+   }
+  },
+  {
+   "slug": "jewelry",
+   "title": "Jewelry (RPG Series)",
+   "project_id": "sNJAIjUm",
+   "version_id": "SSc5ciaY",
+   "version_number": "2.5.2+26.3-fabric",
+   "name": "jewelry-fabric-2.5.2+26.3.jar",
+   "date_published": "2026-12-27T10:09:04.267096Z",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/sNJAIjUm/versions/SSc5ciaY/jewelry-fabric-2.5.2%2B26.3.jar",
+   "sha512": "5b257c96d7ed7af5dfdb0f1c0ea15b32067758a47fb5c48ae101e23ef689d591d57c8e641b760c30191a0f8ad90f160248cbf438a58f72ee1cfa3cd991fbf54a",
+   "size": 677646,
+   "required_by": [
+    "modlist"
+   ],
+   "deps": [
+    {
+     "version_id": null,
+     "project_id": "8ooWzSQP",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "XaT8sLP6",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "AqaIIO6D",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "P7dR8mSH",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "LrYZi08Q",
+     "file_name": null,
+     "dependency_type": "required"
+    }
+   ],
+   "label": "Jewelry (RPG Series)",
+   "src": "modrinth",
+   "sha1": "07f79736d3519bdd3751f8d7862543a6e09c24b6",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "jewelry",
+    "tiny_config"
+   ],
+   "top_ids": [
+    "jewelry"
+   ],
+   "nested_ids": [
+    "tiny_config"
+   ],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=25",
+    "fabric-api": "*",
+    "spell_power": "*",
+    "ranged_weapon_api": "*",
+    "structure_pool_api": "*"
    }
   },
   {
@@ -2391,10 +2683,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "jobsaddon-fabric-1.4.0+26.3.jar",
    "size": 171484,
+   "env": "*",
+   "side": "both",
    "modids": [
     "jobsaddon"
    ],
@@ -2430,10 +2722,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "jei-26.3-fabric-31.25.0.136.jar",
    "size": 7158502,
+   "env": "*",
+   "side": "both",
    "modids": [
     "jei"
    ],
@@ -2469,10 +2761,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "lambdynamiclights-4.13.1+26.3.jar",
    "size": 1345731,
+   "env": "client",
+   "side": "client",
    "modids": [
     "lambdynlights",
     "lambdynlights_api",
@@ -2529,10 +2821,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "LegendaryTooltips-26.3-fabric-1.6.3.jar",
    "size": 67549,
+   "env": "client",
+   "side": "client",
    "modids": [
     "legendarytooltips"
    ],
@@ -2570,10 +2862,10 @@
     "jobsaddon",
     "partyaddon"
    ],
-   "env": "*",
-   "side": "both",
    "name": "levelz-fabric-2.1.0+26.3.jar",
    "size": 402733,
+   "env": "*",
+   "side": "both",
    "modids": [
     "levelz"
    ],
@@ -2609,10 +2901,10 @@
    "required_by": [
     "levelz"
    ],
-   "env": "*",
-   "side": "both",
    "name": "libz-fabric-1.3.0+26.3.jar",
    "size": 123412,
+   "env": "*",
+   "side": "both",
    "modids": [
     "blue_endless_jankson",
     "libz"
@@ -2650,10 +2942,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "medievalweapons-fabric-1.8.1+26.3.jar",
    "size": 1608540,
+   "env": "*",
+   "side": "both",
    "modids": [
     "medievalweapons"
    ],
@@ -2688,10 +2980,10 @@
    "required_by": [
     "jei"
    ],
-   "env": "*",
-   "side": "both",
    "name": "mezz_config-26.3-fabric-0.7.6.jar",
    "size": 390536,
+   "env": "*",
+   "side": "both",
    "modids": [
     "mezz_config"
    ],
@@ -2726,10 +3018,10 @@
    "required_by": [
     "repurposed-structures-fabric"
    ],
-   "env": "*",
-   "side": "both",
    "name": "midnightlib-fabric-1.10.1+26.3.jar",
    "size": 66720,
+   "env": "*",
+   "side": "both",
    "modids": [
     "midnightlib"
    ],
@@ -2761,10 +3053,10 @@
    "required_by": [
     "moogs-voyager-structures"
    ],
-   "env": "*",
-   "side": "both",
    "name": "MoogsStructureLib-fabric-26.3-4.1.1.jar",
    "size": 1188378,
+   "env": "*",
+   "side": "both",
    "modids": [
     "com_github_llamalad7_mixinextras",
     "mixinextras",
@@ -2804,10 +3096,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "moredelight-26.12.22-26.3-fabric.jar",
    "size": 152539,
+   "env": "*",
+   "side": "both",
    "modids": [
     "moredelight"
    ],
@@ -2843,10 +3135,10 @@
    "required_by": [
     "inventory-particles"
    ],
-   "env": "*",
-   "side": "both",
    "name": "MossyLib-2.2.0+26.3+fabric.jar",
    "size": 235448,
+   "env": "*",
+   "side": "both",
    "modids": [
     "mossylib"
    ],
@@ -2880,10 +3172,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "MouseTweaks-fabric-mc26.3-2.31.jar",
    "size": 74569,
+   "env": "client",
+   "side": "client",
    "modids": [
     "mousetweaks"
    ],
@@ -2917,10 +3209,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "mutantmonsters-v26.3.4-mc26.3.x+fabric.jar",
    "size": 1369782,
+   "env": "*",
+   "side": "both",
    "modids": [
     "mutantmonsters"
    ],
@@ -2975,10 +3267,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
    "size": 2346700,
+   "env": "*",
+   "side": "both",
    "modids": [
     "mvs"
    ],
@@ -3010,10 +3302,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "mythicupgrades-fabric-26.3-5.1.1.jar",
    "size": 2375834,
+   "env": "*",
+   "side": "both",
    "modids": [
     "mythicupgrades"
    ],
@@ -3048,10 +3340,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "naturalist-2.1.2-fabric-26.3.jar",
    "size": 17156624,
+   "env": "*",
+   "side": "both",
    "modids": [
     "naturalist"
    ],
@@ -3085,10 +3377,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "NaturesCompass-26.3-2.5.1-fabric.jar",
    "size": 232647,
+   "env": "*",
+   "side": "both",
    "modids": [
     "naturescompass"
    ],
@@ -3121,10 +3413,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "paladins-fabric-3.1.4.1+26.3.jar",
    "size": 3139847,
+   "env": "*",
+   "side": "both",
    "modids": [
     "paladins"
    ],
@@ -3163,10 +3455,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "partyaddon-fabric-1.2.0+26.3.jar",
    "size": 111158,
+   "env": "*",
+   "side": "both",
    "modids": [
     "partyaddon"
    ],
@@ -3210,10 +3502,10 @@
     "better-combat",
     "spell-engine"
    ],
-   "env": "*",
-   "side": "both",
    "name": "PlayerAnimationLibMerged-1.3.1+mc.26.x.jar",
    "size": 1496932,
+   "env": "*",
+   "side": "both",
    "modids": [
     "org_redlance_common-utils_services",
     "org_redlance_mochafloats_lexer",
@@ -3260,10 +3552,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "PresenceFootsteps-1.15.0+26.3.jar",
    "size": 5770377,
+   "env": "client",
+   "side": "client",
    "modids": [
     "kirin",
     "presencefootsteps"
@@ -3301,10 +3593,10 @@
    "required_by": [
     "legendary-tooltips"
    ],
-   "env": "client",
-   "side": "client",
    "name": "Prism-26.3-fabric-1.1.3.jar",
    "size": 60462,
+   "env": "client",
+   "side": "client",
    "modids": [
     "prism"
    ],
@@ -3338,10 +3630,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "punchy-3.2c-fabric-26.3.jar",
    "size": 4798725,
+   "env": "client",
+   "side": "client",
    "modids": [
     "punchy"
    ],
@@ -3375,10 +3667,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "client",
-   "side": "client",
    "name": "punchy-moves-1.1-fabric-26.3.jar",
    "size": 1879877,
+   "env": "client",
+   "side": "client",
    "modids": [
     "com_github_llamalad7_mixinextras",
     "mixinextras",
@@ -3420,10 +3712,10 @@
    "required_by": [
     "mutant-monsters"
    ],
-   "env": "*",
-   "side": "both",
    "name": "puzzleslib-v26.3.19-mc26.3.x+fabric.jar",
    "size": 1097860,
+   "env": "*",
+   "side": "both",
    "modids": [
     "puzzleslib"
    ],
@@ -3436,6 +3728,47 @@
     "fabricloader": ">=0.20.0",
     "fabric-api": ">=0.163.0",
     "forgeconfigapiport": "*"
+   }
+  },
+  {
+   "slug": "ranged-weapon-api",
+   "title": "Ranged Weapon API",
+   "project_id": "AqaIIO6D",
+   "version_id": "5ywtfrkS",
+   "version_number": "4.0.0+26.3-fabric",
+   "name": "ranged_weapon_api-fabric-4.0.0+26.3.jar",
+   "date_published": "2026-09-28T23:11:11.467602Z",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/5ywtfrkS/ranged_weapon_api-fabric-4.0.0%2B26.3.jar",
+   "sha512": "16b32dbb748d74e110f13d0b7189ed961878647268de282d7a60fb20936763df45a2df8a51a77eb04de6d091aa9faae674efaf06b75a4042614f09082c1555bd",
+   "size": 158362,
+   "required_by": [
+    "archers"
+   ],
+   "deps": [],
+   "label": "Ranged Weapon API",
+   "src": "modrinth",
+   "sha1": "6363eab67f2dc22ce24f61fe25d4eeba45713f6b",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "ranged_weapon_api"
+   ],
+   "top_ids": [
+    "ranged_weapon_api"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
    }
   },
   {
@@ -3457,10 +3790,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "rightclickharvest-fabric-4.7.2-26.3.x.jar",
    "size": 280709,
+   "env": "*",
+   "side": "both",
    "modids": [
     "rightclickharvest"
    ],
@@ -3472,6 +3805,75 @@
     "fabric-api": ">=0.160.7+26.3",
     "minecraft": ">=26.3",
     "jamlib": ">=2.3.1+26.3.x"
+   }
+  },
+  {
+   "slug": "rogues-and-warriors",
+   "title": "Rogues & Warriors (RPG Series)",
+   "project_id": "3MKqoGuP",
+   "version_id": "vMFN5Fd1",
+   "version_number": "3.1.4.1+26.3-fabric",
+   "name": "rogues-fabric-3.1.4.1+26.3.jar",
+   "date_published": "2026-10-09T19:07:43.816842Z",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/3MKqoGuP/versions/vMFN5Fd1/rogues-fabric-3.1.4.1%2B26.3.jar",
+   "sha512": "abe53ff442936fc62ab5d8bdd593d8f4e0229d962c6437b7e442f68e1a2c2dcb5da80dade1f5179245a95bdceada78429c701d95c13ab18241587f327d1a679d",
+   "size": 1810048,
+   "required_by": [
+    "modlist"
+   ],
+   "deps": [
+    {
+     "version_id": null,
+     "project_id": "onz2NN2n",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "P7dR8mSH",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "LrYZi08Q",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "XvoWJaA2",
+     "file_name": null,
+     "dependency_type": "required"
+    }
+   ],
+   "label": "Rogues & Warriors (RPG Series)",
+   "src": "modrinth",
+   "sha1": "fcb674bec4ed02a7f28c711818c27c9b4c074447",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "rogues"
+   ],
+   "top_ids": [
+    "rogues"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "minecraft": ">=26.3",
+    "fabricloader": ">=0.19.5",
+    "java": ">=25",
+    "fabric-api": "*",
+    "armor_model_api": ">=1.1.2+26.3",
+    "spell_engine": ">=1.10.9+26.3",
+    "structure_pool_api": "*"
    }
   },
   {
@@ -3495,10 +3897,10 @@
     "wizards",
     "paladins-and-priests"
    ],
-   "env": "*",
-   "side": "both",
    "name": "runes-fabric-1.3.2+26.3.jar",
    "size": 386519,
+   "env": "*",
+   "side": "both",
    "modids": [
     "bundleapi",
     "runes"
@@ -3514,6 +3916,68 @@
     "fabricloader": ">=0.19.5",
     "java": ">=25",
     "fabric-api": "*"
+   }
+  },
+  {
+   "slug": "rustic-delight",
+   "title": "Rustic Delight",
+   "project_id": "foa4fGIH",
+   "version_id": "ietejMuZ",
+   "version_number": "1.7.0",
+   "name": "rusticdelight-fabric-26.3-1.7.0.jar",
+   "date_published": "2026-09-17T20:54:27.626754Z",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/foa4fGIH/versions/ietejMuZ/rusticdelight-fabric-26.3-1.7.0.jar",
+   "sha512": "736b828e78fb14e79a0b57e01e206aa5ddc5bbdfd506bfe99882e17006b9d5488f548b2b49d97f8b92689f49109f2fa79338360df4a8f0dc32151ee30ba14189",
+   "size": 1064440,
+   "required_by": [
+    "modlist"
+   ],
+   "deps": [
+    {
+     "version_id": null,
+     "project_id": "9s6osm5g",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "7vxePowz",
+     "file_name": null,
+     "dependency_type": "required"
+    },
+    {
+     "version_id": null,
+     "project_id": "P7dR8mSH",
+     "file_name": null,
+     "dependency_type": "required"
+    }
+   ],
+   "label": "Rustic Delight",
+   "src": "modrinth",
+   "sha1": "eeccaad85c330367c33dcbef4366f8f6f0d45804",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "rusticdelight"
+   ],
+   "top_ids": [
+    "rusticdelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <=26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.160.7",
+    "farmersdelight": ">=26.3-3.6.25",
+    "cloth-config": ">=26.3.158"
    }
   },
   {
@@ -3535,10 +3999,10 @@
    "required_by": [
     "waystones"
    ],
-   "env": "*",
-   "side": "both",
    "name": "shogi-fabric-26.3-26.3.0.3.jar",
    "size": 466899,
+   "env": "*",
+   "side": "both",
    "modids": [
     "shogi",
     "shogi_api"
@@ -3560,6 +4024,7 @@
    "src": "modrinth",
    "url": "https://cdn.modrinth.com/data/lgD8igI0/versions/xSKxlARu/sizeable_foliage-fabric-26.3-1.4.0.jar",
    "sha512": "ba34e99be01bb6fafdf3ae628275d023de94aa2e8866498b0044a291eacf737b07e9ae8e9a4a07d442af3a2aaa449f283d29cdb348ffa2797666f05a27854ada",
+   "sha1": "14b69057f8b846b8b1786b1f89398f81ba92f708",
    "title": "Sizeable Foliage",
    "slug": "sizeable-foliage",
    "version": "1.4.0",
@@ -3571,11 +4036,10 @@
    "loaders": [
     "fabric"
    ],
-   "sha1": "14b69057f8b846b8b1786b1f89398f81ba92f708",
-   "env": "*",
-   "side": "both",
    "name": "sizeable_foliage-fabric-26.3-1.4.0.jar",
    "size": 208158,
+   "env": "*",
+   "side": "both",
    "modids": [
     "sizeable_foliage"
    ],
@@ -3610,10 +4074,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "sound-physics-remastered-fabric-1.5.5+26.3.jar",
    "size": 205634,
+   "env": "*",
+   "side": "both",
    "modids": [
     "sound_physics_remastered"
    ],
@@ -3646,10 +4110,10 @@
    "required_by": [
     "wizards"
    ],
-   "env": "*",
-   "side": "both",
    "name": "spell_engine-fabric-1.10.9+26.3.jar",
    "size": 4763225,
+   "env": "*",
+   "side": "both",
    "modids": [
     "spell_engine",
     "tiny_config"
@@ -3689,10 +4153,10 @@
    "required_by": [
     "jewelry"
    ],
-   "env": "*",
-   "side": "both",
    "name": "spell_power-fabric-1.6.2+26.3.jar",
    "size": 226520,
+   "env": "*",
+   "side": "both",
    "modids": [
     "spell_power",
     "tiny_config"
@@ -3706,6 +4170,47 @@
    "depends": {
     "minecraft": ">=26.3",
     "fabricloader": ">=0.19.5",
+    "java": ">=25",
+    "fabric-api": "*"
+   }
+  },
+  {
+   "slug": "storage-delight",
+   "title": "Storage Delight",
+   "project_id": "LTTvOp5L",
+   "version_id": "Dvt58c6k",
+   "version_number": "26.10.05-26.3-fabric",
+   "name": "storagedelight-26.10.05-26.3-fabric.jar",
+   "date_published": "2026-10-05T19:37:11.709613Z",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/LTTvOp5L/versions/Dvt58c6k/storagedelight-26.10.05-26.3-fabric.jar",
+   "sha512": "47a79d3361bbf54b420b4af0fe702cad8219af4b99ea6d08f395dc343d83cc5225c11652f0a39926ca4c32d03850bad2b4a97a53aea1212f6510cdb1d1cfeddc",
+   "size": 1048365,
+   "required_by": [
+    "modlist"
+   ],
+   "deps": [],
+   "label": "Storage Delight",
+   "src": "modrinth",
+   "sha1": "7e1e048af05081d2fc9677e5c6209988670ced00",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "storagedelight"
+   ],
+   "top_ids": [
+    "storagedelight"
+   ],
+   "nested_ids": [],
+   "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
     "java": ">=25",
     "fabric-api": "*"
    }
@@ -3729,10 +4234,10 @@
    "required_by": [
     "wizards"
    ],
-   "env": "*",
-   "side": "both",
    "name": "structure_pool_api-fabric-1.3.0+26.3.jar",
    "size": 127264,
+   "env": "*",
+   "side": "both",
    "modids": [
     "structure_pool_api"
    ],
@@ -3766,10 +4271,10 @@
    "required_by": [
     "biomes-o-plenty"
    ],
-   "env": "*",
-   "side": "both",
    "name": "TerraBlender-fabric-26.3-26.3.0.0.9.jar",
    "size": 358202,
+   "env": "*",
+   "side": "both",
    "modids": [
     "com_electronwill_night-config_core",
     "com_electronwill_night-config_toml",
@@ -3808,10 +4313,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "graveyard-FABRIC-4.0.0+mc26.3.jar",
    "size": 11132850,
+   "env": "*",
+   "side": "both",
    "modids": [
     "graveyard"
    ],
@@ -3830,25 +4335,25 @@
   },
   {
    "src": "curseforge",
-   "project": 1805888,
-   "file_id": 10602238,
-   "slug": "the-illusioner",
-   "title": "The Illusioner",
-   "name": "the-illusioner-1.6.1-26.3.jar",
    "url": "https://edge.forgecdn.net/files/10602/238/the-illusioner-1.6.1-26.3.jar",
+   "sha512": "9749f688966c84983dcfccc44389b89bccecdbfe7429b18228065b747646e78a485c46041a7b2dcdac31c5a1a9e7d9d156f8c355ee2062984e51a38c813aa7a3",
    "sha1": "58a1084cea0d94977b2ace67cbca3c65cd4ec9ba",
-   "murmur2": "f14343c65ef4d9757432e9295f80c75f",
+   "title": "The Illusioner",
+   "slug": "the-illusioner",
    "version": "1.6.1",
-   "required_by": [
-    "modlist"
-   ],
    "game_versions": [
     "26.3",
     "Fabric"
    ],
-   "lastUpdated": "2026-12-25T15:06:39.237Z",
-   "sha512": "9749f688966c84983dcfccc44389b89bccecdbfe7429b18228065b747646e78a485c46041a7b2dcdac31c5a1a9e7d9d156f8c355ee2062984e51a38c813aa7a3",
+   "required_by": [
+    "modlist"
+   ],
+   "name": "the-illusioner-1.6.1-26.3.jar",
    "size": 9239022,
+   "project": 1805888,
+   "file_id": 10602238,
+   "murmur2": "f14343c65ef4d9757432e9295f80c75f",
+   "lastUpdated": "2026-12-25T15:06:39.237Z",
    "env": "*",
    "side": "both",
    "modids": [
@@ -3884,10 +4389,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "travelersbackpack-fabric-26.3-11.4.8.jar",
    "size": 1587975,
+   "env": "*",
+   "side": "both",
    "modids": [
     "travelersbackpack"
    ],
@@ -3901,6 +4406,62 @@
     "minecraft": "~26.3",
     "java": ">=25",
     "forgeconfigapiport": "*"
+   }
+  },
+  {
+   "slug": "trinkets-updated",
+   "title": "Trinkets Updated",
+   "project_id": "XaT8sLP6",
+   "version_id": "lVR1OKgV",
+   "version_number": "4.2.1+26.3",
+   "name": "trinkets-4.2.1+26.3.jar",
+   "date_published": "2026-09-26T07:27:21.506303Z",
+   "game_versions": [
+    "26.3"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge"
+   ],
+   "version_type": "release",
+   "url": "https://cdn.modrinth.com/data/XaT8sLP6/versions/lVR1OKgV/trinkets-4.2.1%2B26.3.jar",
+   "sha512": "d4038e93b95462cff05075dad5b97669871f62212c0228ec6483782e22476d0354d1869f0e523fdb23b2a233fa0f15ff01d497fd2c8a5292ab20838dc464d15a",
+   "size": 663821,
+   "required_by": [
+    "jewelry"
+   ],
+   "deps": [],
+   "label": "Trinkets Updated",
+   "src": "modrinth",
+   "sha1": "134fa691e3afac2236bd72e8a07ebfeabaacd531",
+   "env": "*",
+   "side": "both",
+   "modids": [
+    "trinkets",
+    "trinkets-updated",
+    "trinkets_updated",
+    "yumi-commons-collections",
+    "yumi-commons-core",
+    "yumi-commons-event",
+    "yumi_commons_collections",
+    "yumi_commons_core",
+    "yumi_commons_event",
+    "yumi_mc_core"
+   ],
+   "top_ids": [
+    "trinkets_updated"
+   ],
+   "nested_ids": [
+    "yumi_commons_collections",
+    "yumi_commons_core",
+    "yumi_commons_event",
+    "yumi_mc_core"
+   ],
+   "depends": {
+    "minecraft": "26.3.x",
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "yumi_mc_core": ">=1.1.0+26.2"
    }
   },
   {
@@ -3922,10 +4483,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "ubesdelight-fabric-26.3-0.4.15.jar",
    "size": 989897,
+   "env": "*",
+   "side": "both",
    "modids": [
     "midnightlib",
     "ubesdelight"
@@ -3963,10 +4524,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "veinminer-fabric-2.14.1.jar",
    "size": 998164,
+   "env": "*",
+   "side": "both",
    "modids": [
     "de_miraculixx_core",
     "de_miraculixx_veinminer-common",
@@ -4008,10 +4569,10 @@
    "required_by": [
     "the-graveyard-fabric"
    ],
-   "env": "*",
-   "side": "both",
    "name": "villagertradingplus-fabric-mc26.3-1.1.0.jar",
    "size": 266767,
+   "env": "*",
+   "side": "both",
    "modids": [
     "villagertradingplus"
    ],
@@ -4045,10 +4606,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "voidz-fabric-1.1.0+26.3.jar",
    "size": 81423,
+   "env": "*",
+   "side": "both",
    "modids": [
     "voidz"
    ],
@@ -4067,18 +4628,18 @@
   },
   {
    "src": "curseforge",
-   "project": 1844249,
-   "file_id": 10647603,
-   "slug": "waybound-quests-story",
-   "title": "Waybound [Quests & Story]",
    "url": "https://edge.forgecdn.net/files/10647/603/waybound-3.3-mc26.3-neoforge-fabric.jar",
-   "sha1": "e59cba5f7f10ea7c62d0a060da80e9f5298bd97d",
-   "version": "3.3",
    "sha512": "d4ea80c80e7e64663a868895a959a3cfd9e0f1d6cd982171179008c041f83b7779ca3487fa04587798cf181f7812127d7de62371bd889c719a7e25ebfc31c9f6",
-   "env": "*",
-   "side": "both",
+   "sha1": "e59cba5f7f10ea7c62d0a060da80e9f5298bd97d",
+   "title": "Waybound [Quests & Story]",
+   "slug": "waybound-quests-story",
+   "version": "3.3",
    "name": "waybound-3.3-mc26.3-neoforge-fabric.jar",
    "size": 8736118,
+   "project": 1844249,
+   "file_id": 10647603,
+   "env": "*",
+   "side": "both",
    "modids": [
     "waybound",
     "waybound_bundle"
@@ -4118,10 +4679,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "waystones-fabric-26.3-26.3.0.4.jar",
    "size": 1262628,
+   "env": "*",
+   "side": "both",
    "modids": [
     "waystones"
    ],
@@ -4157,10 +4718,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "wizards-fabric-3.1.4+26.3.jar",
    "size": 4570044,
+   "env": "*",
+   "side": "both",
    "modids": [
     "wizards"
    ],
@@ -4199,10 +4760,10 @@
     "betternether",
     "bclib"
    ],
-   "env": "*",
-   "side": "both",
    "name": "worldweaver-26.303.0-fabric.jar",
    "size": 4696979,
+   "env": "*",
+   "side": "both",
    "modids": [
     "wover",
     "wover-biome",
@@ -4258,10 +4819,10 @@
    "required_by": [
     "betternether"
    ],
-   "env": "*",
-   "side": "both",
    "name": "wunderlib-26.303.0-fabric.jar",
    "size": 3315555,
+   "env": "*",
+   "side": "both",
    "modids": [
     "wunder-block",
     "wunder-common",
@@ -4326,10 +4887,10 @@
    "required_by": [
     "zoomify"
    ],
-   "env": "*",
-   "side": "both",
    "name": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
    "size": 1127152,
+   "env": "*",
+   "side": "both",
    "modids": [
     "com_twelvemonkeys_common_common-image",
     "com_twelvemonkeys_common_common-io",
@@ -4380,10 +4941,10 @@
    "required_by": [
     "modlist"
    ],
-   "env": "*",
-   "side": "both",
    "name": "zoomify-2.17.2+mc26.3-universal.jar",
    "size": 580221,
+   "env": "*",
+   "side": "both",
    "modids": [
     "zoomify"
    ],

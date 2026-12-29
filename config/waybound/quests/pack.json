@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "axolochismp:guild_journal",
-  "revision": 2,
+  "revision": 3,
   "title": "AxolochiSMP Guild Journal",
   "chapters": [
     {
@@ -36,7 +36,7 @@
       "id": "axolochismp:runes_relics_spellcraft",
       "title": "Runes, Relics & Spellcraft",
       "ownership": "party",
-      "introduction": "Unlock Spell Engine classes (Wizards, Paladins & Priests), Runes, and spell gear.",
+      "introduction": "Unlock Spell Engine classes (Wizards, Paladins & Priests, Archers, Rogues & Warriors), Runes, and magical jewelry.",
       "completion": "Every school of magic answers to you."
     },
     {
@@ -704,11 +704,11 @@
       ]
     },
     {
-      "id": "axolochismp:ch2_delightful_pantry",
-      "title": "Delightful Pantry",
-      "description": "Cook 3 different meals from More Delight, Chef's Delight, or Ube's Delight.",
-      "hint": "Make a Loaded Hamburger and some Toast from More Delight. Then cook 3 different meals and press Mark Done.",
-      "icon": "moredelight:loaded_hamburger",
+      "id": "axolochismp:ch2_rustic_pantry",
+      "title": "Rustic Pantry",
+      "description": "Craft storage crates and cook 3 different meals from Rustic Delight or More Delight.",
+      "hint": "The crate and the drawer are the first objectives. Then cook 3 distinct meals and press Mark Done.",
+      "icon": "cratedelight:apple_crate",
       "chapter": "axolochismp:hearth_harvest",
       "ownership": "party",
       "prerequisites": {
@@ -719,25 +719,25 @@
       },
       "objectives": [
         {
-          "id": "axolochismp:ch2_delightful_pantry_1",
+          "id": "axolochismp:ch2_rustic_pantry_1",
           "type": "waybound:have",
           "version": 1,
           "data": {
-            "item": "moredelight:loaded_hamburger",
+            "item": "cratedelight:apple_crate",
             "count": 1
           }
         },
         {
-          "id": "axolochismp:ch2_delightful_pantry_2",
+          "id": "axolochismp:ch2_rustic_pantry_2",
           "type": "waybound:have",
           "version": 1,
           "data": {
-            "item": "moredelight:toast",
+            "item": "storagedelight:acacia_drawer",
             "count": 1
           }
         },
         {
-          "id": "axolochismp:ch2_delightful_pantry_3",
+          "id": "axolochismp:ch2_rustic_pantry_3",
           "type": "waybound:checkmark",
           "version": 1,
           "data": {}
@@ -745,7 +745,7 @@
       ],
       "rewards": [
         {
-          "id": "axolochismp:ch2_delightful_pantry_reward_1",
+          "id": "axolochismp:ch2_rustic_pantry_reward_1",
           "type": "waybound:item",
           "version": 1,
           "data": {
@@ -754,7 +754,7 @@
           }
         },
         {
-          "id": "axolochismp:ch2_delightful_pantry_reward_2",
+          "id": "axolochismp:ch2_rustic_pantry_reward_2",
           "type": "waybound:xp",
           "version": 1,
           "data": {
@@ -1361,6 +1361,186 @@
         },
         {
           "id": "axolochismp:ch5_oath_of_the_light_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_keen_eye",
+      "title": "Keen Eye",
+      "description": "Craft an Archer bow or crossbow and clear a skeleton camp.",
+      "hint": "Archers gear needs Archery 25 (netherite, ruby, aether, aeternium: 30 to 40).",
+      "icon": "archers:heavy_crossbow",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch5_awakening_the_craft"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_keen_eye_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "archers:composite_longbow",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_keen_eye_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "archers:heavy_crossbow",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_keen_eye_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:arrow",
+            "count": 64
+          }
+        },
+        {
+          "id": "axolochismp:ch5_keen_eye_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:feather",
+            "count": 16
+          }
+        },
+        {
+          "id": "axolochismp:ch5_keen_eye_reward_3",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_shadow_step",
+      "title": "Shadow Step",
+      "description": "Craft daggers or warrior gear and win a close-quarters duel.",
+      "hint": "Rogues & Warriors gear needs Melee 25 (higher tiers: 30 to 40).",
+      "icon": "rogues:iron_dagger",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch5_awakening_the_craft"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_shadow_step_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "rogues:iron_dagger",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_shadow_step_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "rogues:assassin_armor_chest",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_shadow_step_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:golden_apple",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch5_shadow_step_reward_2",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "axolochismp:ch5_jewelers_touch",
+      "title": "Jeweler's Touch",
+      "description": "Craft and equip a magical ring or necklace in a Trinkets slot.",
+      "hint": "Jewelry needs Magic 25 (unique and netherite jewelry: 35).",
+      "icon": "jewelry:citrine_ring",
+      "chapter": "axolochismp:runes_relics_spellcraft",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "axolochismp:ch5_awakening_the_craft"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "axolochismp:ch5_jewelers_touch_1",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "jewelry:citrine_ring",
+            "count": 1
+          }
+        },
+        {
+          "id": "axolochismp:ch5_jewelers_touch_2",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "jewelry:citrine_necklace",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "axolochismp:ch5_jewelers_touch_reward_1",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "jewelry:citrine",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch5_jewelers_touch_reward_2",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "jewelry:jade",
+            "count": 2
+          }
+        },
+        {
+          "id": "axolochismp:ch5_jewelers_touch_reward_3",
           "type": "waybound:xp",
           "version": 1,
           "data": {

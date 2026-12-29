@@ -21,7 +21,7 @@ import json, os, re, sys, zipfile, urllib.request, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = json.load(open(os.path.join(ROOT, "tools", "item_index.json")))
 ITEMS = {ns: set(v) for ns, v in INDEX["items"].items()}
-MOD_VERSION = "1.1.0"
+MOD_VERSION = "1.2.0"
 SKILL_MAX_LEVEL = 100
 
 def has(item):
@@ -164,7 +164,7 @@ def spell_level(name):
         return 30
     return 20
 
-for ns, armor_hint in (("wizards", "robe"), ("paladins", "armor")):
+for ns, armor_hint in (("wizards", "robe"), ("paladins", "armor"), ("archers", "armor"), ("rogues", "armor")):
     for it in all_items(ns):
         name = it.split(":")[1]
         lvl = spell_level(name)
@@ -188,6 +188,31 @@ for ns, armor_hint in (("wizards", "robe"), ("paladins", "armor")):
             else:
                 put(it, "melee", 30 if lvl == 40 else 25, "spell_gear")
             continue
+        if ns == "archers":
+            if "armor" in name:
+                put(it, "defense", lvl, "spell_gear")
+            elif name.endswith(("_bow", "_crossbow", "_hook")) or "bow" in name or "crossbow" in name:
+                put(it, "archery", 30 if lvl == 40 else 25, "spell_gear")
+            elif "spear" in name:
+                put(it, "melee", 30 if lvl == 40 else 25, "spell_gear")
+            elif "quiver" in name:
+                put(it, "archery", 20, "spell_gear")
+            else:
+                put(it, "archery", 25, "spell_gear")
+            continue
+        if ns == "rogues":
+            if "armor" in name:
+                put(it, "defense", lvl, "spell_gear")
+            elif name.startswith("spell_"):
+                put(it, "magic", 25, "spell_gear")
+            else:
+                put(it, "melee", 30 if lvl == 40 else 25, "spell_gear")
+
+for it in all_items("jewelry"):
+    name = it.split(":")[1]
+    if name.endswith(("_ring", "_necklace")):
+        lvl = 35 if name.startswith("unique_") or name.startswith("netherite_") else 25
+        put(it, "magic", lvl, "jewelry")
 
 for it in all_items("runes"):
     name = it.split(":")[1]

@@ -1,12 +1,12 @@
 name = "AxolochiSMP"
 author = "Axellgamer"
-version = "1.1.0"
+version = "1.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "49f90636a6ff6e2421cbb3f2e772f02633ea3f27adbd914151e8abdda37f13ae"
+hash = "1462c74a3363c2371fc1a698e1ebf06d033fa2cfb542ab546a5f8fc51b9edd8b"
 
 [versions]
 minecraft = "26.3"

@@ -305,13 +305,50 @@ if book:
         fail("book is missing the ch7_the_illusioner quest")
     elif not any(o.get("type") == "waybound:kill" and o.get("data", {}).get("entity") == "illusioner:illusioner" for o in boss["objectives"]):
         fail("ch7_the_illusioner must have a kill objective for illusioner:illusioner")
-    gone = {"ch3_skyward_engineering", "ch5_keen_eye", "ch5_shadow_step", "ch5_jewelers_touch", "ch6_towers_and_towns",
-            "ch6_into_the_abyss", "ch9_horizons_of_better_end"}
+    gone = {"ch3_skyward_engineering", "ch6_towers_and_towns", "ch6_into_the_abyss", "ch9_horizons_of_better_end"}
     still = [q for q in qids if q.split(":", 1)[1] in gone]
     if still:
         fail(f"book still has quests for removed mods: {still}")
+    if "axolochismp:ch2_delightful_pantry" in qids:
+        fail("book still has the temporary ch2_delightful_pantry quest")
+    restored = {"ch2_rustic_pantry": ["cratedelight:apple_crate", "storagedelight:acacia_drawer"],
+                "ch5_keen_eye": ["archers:composite_longbow", "archers:heavy_crossbow"],
+                "ch5_shadow_step": ["rogues:iron_dagger", "rogues:assassin_armor_chest"],
+                "ch5_jewelers_touch": ["jewelry:citrine_ring", "jewelry:citrine_necklace"]}
+    for local, need_items in restored.items():
+        q = next((x for x in book.get("quests", []) if x["id"] == "axolochismp:" + local), None)
+        if not q:
+            fail(f"book is missing the restored quest {local}")
+            continue
+        obj_items = [o.get("data", {}).get("item") for o in q["objectives"]]
+        for it in need_items:
+            if it not in obj_items:
+                fail(f"restored quest {local} must have an objective for {it}")
     if len(fails) == book_fails_before:
-        ok(f"Waybound book: 9 chapters, {len(qids)} quests, 16/16 eye ledger entries, Illusioner boss quest, all item ids and prerequisites resolve")
+        ok(f"Waybound book: 9 chapters, {len(qids)} quests, 16/16 eye ledger entries, Illusioner boss quest, restored addon quests, all item ids and prerequisites resolve")
+
+# ------------------------------------------------------------------ 8b: big cuts stay out, addons are back
+present_files = {m.get("file") or m["name"] for m in mods}
+present_titles = {m["title"] for m in mods}
+for title, fname in [("Alex's Caves Continued", "alexscaves-1.1.3-fabric+26.3.jar"),
+                     ("BetterEnd", "better-end-26.303.0-fabric.jar"),
+                     ("Create Fly", "create-fly-26.3-6.0.9-3.jar"),
+                     ("Repurposed Structures - Fabric", "repurposed_structures-7.8.6+26.3-fabric.jar"),
+                     ("Towns and Towers", "t_and_t-fabric-neoforge-1.13.13.jar")]:
+    if fname in present_files or title in present_titles:
+        fail(f"big cut mod is still in the pack: {title} ({fname})")
+for title in ("Storage Delight", "Crate Delight", "Rustic Delight", "Archers (RPG Series)",
+              "Rogues & Warriors (RPG Series)", "Jewelry (RPG Series)"):
+    if title not in present_titles:
+        fail(f"addon missing from the pack: {title}")
+for title in ("Ranged Weapon API", "Bundle API", "Trinkets Updated"):
+    if title not in present_titles:
+        fail(f"restored library missing from the pack: {title}")
+for title in ("CodxLib", "Cristel Lib"):
+    if title in present_titles:
+        warn(f"{title} is in the pack but only the big cuts need it")
+if not any(("addon" in x or "library" in x or "big cut" in x) for x in fails):
+    ok("addons and their libraries are back; the 5 big cuts stay out")
 
 # ------------------------------------------------------------------ 9/10: LevelZ data + data mod jar
 src = os.path.join(ROOT, "data-mod", "src")
@@ -347,6 +384,11 @@ if any(v.get("level") != 100 or not v.get("replace") for v in skills.values()):
     fail("skill override must set replace=true and level=100")
 if "endrem:cryptic_eye" not in seen_items or "iceandfire_fabric:dragonsteel_fire_sword" not in seen_items:
     fail("expected key items missing from gating")
+for ns, expect in (("archers", {"archery", "defense", "melee"}), ("rogues", {"melee", "defense", "magic"}), ("jewelry", {"magic"})):
+    sk = {list(e["skills"])[0] for e in rest.values() for it in e["items"] if it.startswith(ns + ":")}
+    lvls = {l for e in rest.values() for sk2, l in e["skills"].items() for it in e["items"] if it.startswith(ns + ":")}
+    if not sk or not sk <= expect or not lvls or min(lvls) < 20 or max(lvls) > 40:
+        fail(f"LevelZ gating for {ns} items must sit in the 20-40 band on {sorted(expect)}, found skills {sorted(sk)} levels {sorted(lvls)}")
 if rest.get("magic_20_eye_ledger_boss", {}).get("items") != ["endrem:lost_eye"]:
     fail("Lost Eye must be gated at Magic 20 (group magic_20_eye_ledger_boss)")
 if not any("restriction" in x or "skill" in x or "item" in x for x in fails):

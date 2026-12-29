@@ -38,7 +38,7 @@ md.append("| Band | Groups | Items | What it covers |")
 md.append("| --- | --- | --- | --- |")
 cover = {
     "Early (1-20)": "Compasses, Traveler's Backpack, Warp Stone, Rune Crafting Altar, Arcane Stone, 15 End Remastered eyes (Magic 10), Lost Eye (Magic 20, The Illusioner drop)",
-    "Mid (20-40)": "MedievalWeapons, Epic Knights, Wizards, Paladins & Priests, Rune stones, AdventureZ gilded netherite",
+    "Mid (20-40)": "MedievalWeapons, Epic Knights, Wizards, Paladins & Priests, Archers, Rogues & Warriors, Jewelry, Rune stones, AdventureZ gilded netherite",
     "High (40-60)": "Advanced Netherite, Mythic Upgrades",
     "Endgame (60+)": "Ice and Fire dragonbone, dragonscale, and dragonsteel gear",
 }
@@ -69,8 +69,9 @@ md.append("- The Lost Eye is no longer found in chests. `data/endrem/loot_table/
 md.append("- The Illusioner drops its loot from code, not from a loot table. So the data mod uses an advancement (`data/axolochismp_data/advancement/lost_eye_illusioner.json`) that fires when a player kills `illusioner:illusioner`. It runs `axolochismp_data:lost_eye_drop` (`give @s endrem:lost_eye 1`).")
 md.append("- Result: when the player who lands the last hit defeats The Illusioner, the Lost Eye goes straight into that player's inventory. It is not a world item, and another player cannot pick it up.")
 md.append(f"- The data mod loads after End Remastered (`fabric:resource_load_order` -> `after: [\"endrem\"]`) so the empty loot table wins.\n")
-md.append("## Removed in 1.1.0\n")
-md.append("Quests for the cut mods were removed: Create: Fly, Towns and Towers, Repurposed Structures, Alex's Caves Continued, Better End, Archers, Rogues & Warriors, and Jewelry. The pantry quest now uses More Delight items. A new quest, *The Illusioner*, is in chapter 7.\n")
+md.append("## Changed in 1.1.0 and 1.2.0\n")
+md.append("- 1.1.0 removed quests for Create: Fly, Towns and Towers, Repurposed Structures, Alex's Caves Continued, and Better End. Those 4 quests stay out. It also added *The Illusioner* in chapter 7.")
+md.append("- 1.2.0 brought back the storage, food, and RPG addons, so their 4 quests return: *Rustic Pantry* (`ch2_rustic_pantry`), *Keen Eye* (`ch5_keen_eye`), *Shadow Step* (`ch5_shadow_step`), and *Jeweler's Touch* (`ch5_jewelers_touch`). The Lost Eye and The Illusioner are unchanged.\n")
 md.append("## How to use it\n")
 md.append("- New worlds get the book automatically from `config/waybound/quests/pack.json`.")
 md.append("- Existing worlds keep their own book. To load it there: enable editing in-game, open *Pack Creator > Import* and import `config/waybound/quests/pack.json`, or set it as the starter book.")
