@@ -1,0 +1,27 @@
+name: Seed pack
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch archive
+        run: |
+          curl -fsSL -o /tmp/src.tgz "https://tmpfiles.org/dl/wIAuEI5GbmkY/src.tgz"
+          echo "f718b380e42871c25abe370c40baaa54ae9771988f8d84537abad985763ee0ee  /tmp/src.tgz" | sha256sum -c -
+      - name: Extract
+        run: tar xzf /tmp/src.tgz -C "$GITHUB_WORKSPACE"
+      - name: Commit
+        run: |
+          git config user.name "Axellgamer"
+          git config user.email "184990626+Axellgamer@users.noreply.github.com"
+          git add -A
+          git commit -m "Import axolochismp pack 1.0.0"
+          git push origin HEAD:main
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0 dist/axolochismp-1.0.0.mrpack --target main --title "axolochismp 1.0.0" --notes "First pack release for Minecraft 26.3 (Fabric), Java 25, Fabric Loader 0.20.1. Download the .mrpack and import it in the Modrinth App or Prism. See the README for install steps, RAM advice (6 to 8 GB), the keybind cleanup list and the Cinematic Delight launch test."
