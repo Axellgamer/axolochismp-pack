@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "axolochismp:guild_journal",
-  "revision": 5,
+  "revision": 6,
   "title": "AxolochiSMP Guild Journal",
   "journals": {
     "story": true,
@@ -9828,176 +9828,6 @@
       ]
     },
     {
-      "id": "axolochismp:ch7_mutant_outbreak",
-      "title": "Mutant Outbreak",
-      "description": "Defeat a Mutant Zombie, Mutant Skeleton, or Mutant Creeper.",
-      "hint": "Mutant Monsters spawn from Chemical X. Craft some, then defeat any Mutant.",
-      "chapter": "axolochismp:monster_hunts_apex_bosses",
-      "ownership": "party",
-      "position": {
-        "x": -480,
-        "y": -480
-      },
-      "appearance": {
-        "icon": {
-          "kind": "item",
-          "resource": "mutantmonsters:chemical_x"
-        }
-      },
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch4_knight_of_the_realm"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch7_mutant_outbreak_1",
-          "type": "waybound:checkmark",
-          "version": 1,
-          "data": {
-            "count": 1
-          }
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch7_mutant_outbreak_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "mutantmonsters:chemical_x",
-            "count": 1
-          }
-        },
-        {
-          "id": "axolochismp:ch7_mutant_outbreak_reward_2",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 300
-          }
-        }
-      ]
-    },
-    {
-      "id": "axolochismp:ch7_mutant_hunter",
-      "title": "Mutant Hunter",
-      "description": "Defeat a Mutant Zombie and a Mutant Skeleton.",
-      "hint": "Use Chemical X to spawn them. Mutants hit hard, so bring good armor.",
-      "chapter": "axolochismp:monster_hunts_apex_bosses",
-      "ownership": "party",
-      "position": {
-        "x": -240,
-        "y": -480
-      },
-      "appearance": {
-        "icon": {
-          "kind": "item",
-          "resource": "mutantmonsters:chemical_x"
-        }
-      },
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch7_mutant_outbreak"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch7_mutant_hunter_1",
-          "type": "waybound:kill",
-          "version": 1,
-          "data": {
-            "entity": "mutantmonsters:mutant_zombie",
-            "count": 1
-          }
-        },
-        {
-          "id": "axolochismp:ch7_mutant_hunter_2",
-          "type": "waybound:kill",
-          "version": 1,
-          "data": {
-            "entity": "mutantmonsters:mutant_skeleton",
-            "count": 1
-          }
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch7_mutant_hunter_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "mutantmonsters:chemical_x",
-            "count": 2
-          }
-        },
-        {
-          "id": "axolochismp:ch7_mutant_hunter_reward_2",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 350
-          }
-        }
-      ]
-    },
-    {
-      "id": "axolochismp:ch7_mutant_creeper",
-      "title": "Mutant Creeper",
-      "description": "Defeat a Mutant Creeper.",
-      "hint": "Keep your distance. A Mutant Creeper explodes in a wide area.",
-      "chapter": "axolochismp:monster_hunts_apex_bosses",
-      "ownership": "party",
-      "position": {
-        "x": 0,
-        "y": -480
-      },
-      "appearance": {
-        "icon": {
-          "kind": "item",
-          "resource": "mutantmonsters:chemical_x"
-        }
-      },
-      "prerequisites": {
-        "mode": "all",
-        "quests": [
-          "axolochismp:ch7_mutant_outbreak"
-        ]
-      },
-      "objectives": [
-        {
-          "id": "axolochismp:ch7_mutant_creeper_1",
-          "type": "waybound:kill",
-          "version": 1,
-          "data": {
-            "entity": "mutantmonsters:mutant_creeper",
-            "count": 1
-          }
-        }
-      ],
-      "rewards": [
-        {
-          "id": "axolochismp:ch7_mutant_creeper_reward_1",
-          "type": "waybound:item",
-          "version": 1,
-          "data": {
-            "item": "mutantmonsters:chemical_x",
-            "count": 2
-          }
-        },
-        {
-          "id": "axolochismp:ch7_mutant_creeper_reward_2",
-          "type": "waybound:xp",
-          "version": 1,
-          "data": {
-            "points": 350
-          }
-        }
-      ]
-    },
-    {
       "id": "axolochismp:ch7_the_illusioner",
       "title": "The Illusioner",
       "description": "Find the hidden basement under a woodland mansion, start the boss fight, and defeat The Illusioner. He drops the Lost Eye.",
@@ -10005,7 +9835,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 240,
+        "x": -480,
         "y": -480
       },
       "appearance": {
@@ -10017,7 +9847,7 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch7_mutant_outbreak"
+          "axolochismp:ch4_knight_of_the_realm"
         ]
       },
       "objectives": [
@@ -10050,7 +9880,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 480,
+        "x": -240,
         "y": -480
       },
       "appearance": {
@@ -10104,8 +9934,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -480,
-        "y": -320
+        "x": 0,
+        "y": -480
       },
       "appearance": {
         "icon": {
@@ -10116,7 +9946,7 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch7_mutant_outbreak"
+          "axolochismp:ch4_knight_of_the_realm"
         ]
       },
       "objectives": [
@@ -10167,8 +9997,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -240,
-        "y": -320
+        "x": 240,
+        "y": -480
       },
       "appearance": {
         "icon": {
@@ -10221,8 +10051,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 0,
-        "y": -320
+        "x": 480,
+        "y": -480
       },
       "appearance": {
         "icon": {
@@ -10293,7 +10123,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 240,
+        "x": -480,
         "y": -320
       },
       "appearance": {
@@ -10355,7 +10185,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 480,
+        "x": -240,
         "y": -320
       },
       "appearance": {
@@ -10409,8 +10239,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -480,
-        "y": -160
+        "x": 0,
+        "y": -320
       },
       "appearance": {
         "icon": {
@@ -10463,8 +10293,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -240,
-        "y": -160
+        "x": 240,
+        "y": -320
       },
       "appearance": {
         "icon": {
@@ -10517,8 +10347,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 0,
-        "y": -160
+        "x": 480,
+        "y": -320
       },
       "appearance": {
         "icon": {
@@ -10589,7 +10419,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 240,
+        "x": -480,
         "y": -160
       },
       "appearance": {
@@ -10601,7 +10431,7 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch7_mutant_outbreak"
+          "axolochismp:ch4_knight_of_the_realm"
         ]
       },
       "objectives": [
@@ -10643,7 +10473,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 480,
+        "x": -240,
         "y": -160
       },
       "appearance": {
@@ -10697,8 +10527,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -480,
-        "y": 0
+        "x": 0,
+        "y": -160
       },
       "appearance": {
         "icon": {
@@ -10751,8 +10581,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -240,
-        "y": 0
+        "x": 240,
+        "y": -160
       },
       "appearance": {
         "icon": {
@@ -10805,8 +10635,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 0,
-        "y": 0
+        "x": 480,
+        "y": -160
       },
       "appearance": {
         "icon": {
@@ -10886,7 +10716,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 240,
+        "x": -480,
         "y": 0
       },
       "appearance": {
@@ -10898,7 +10728,7 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch7_mutant_outbreak"
+          "axolochismp:ch4_knight_of_the_realm"
         ]
       },
       "objectives": [
@@ -10940,7 +10770,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 480,
+        "x": -240,
         "y": 0
       },
       "appearance": {
@@ -10994,8 +10824,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -480,
-        "y": 160
+        "x": 0,
+        "y": 0
       },
       "appearance": {
         "icon": {
@@ -11048,8 +10878,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -240,
-        "y": 160
+        "x": 240,
+        "y": 0
       },
       "appearance": {
         "icon": {
@@ -11120,8 +10950,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 0,
-        "y": 160
+        "x": 480,
+        "y": 0
       },
       "appearance": {
         "icon": {
@@ -11132,7 +10962,7 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch7_mutant_outbreak"
+          "axolochismp:ch4_knight_of_the_realm"
         ]
       },
       "objectives": [
@@ -11183,7 +11013,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 240,
+        "x": -480,
         "y": 160
       },
       "appearance": {
@@ -11195,7 +11025,7 @@
       "prerequisites": {
         "mode": "all",
         "quests": [
-          "axolochismp:ch7_mutant_outbreak"
+          "axolochismp:ch4_knight_of_the_realm"
         ]
       },
       "objectives": [
@@ -11246,7 +11076,7 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": 480,
+        "x": -240,
         "y": 160
       },
       "appearance": {
@@ -11299,8 +11129,8 @@
       "chapter": "axolochismp:monster_hunts_apex_bosses",
       "ownership": "party",
       "position": {
-        "x": -480,
-        "y": 320
+        "x": 0,
+        "y": 160
       },
       "appearance": {
         "icon": {

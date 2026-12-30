@@ -864,26 +864,11 @@ add("ch6_wild_structure", "Structure Hunter", "minecraft:spyglass", "delving_wor
     "Count every village, ruin, dungeon, and tower you explore. Press Mark Done at ten.", ["ch6_ruins_of_the_past", "ch6_dungeons_deep"])
 
 # ---------------------------------------------------------------- Chapter 7
-add("ch7_mutant_outbreak", "Mutant Outbreak", "mutantmonsters:chemical_x", "monster_hunts_apex_bosses",
-    [("check", ())],
-    [("item", ("mutantmonsters:chemical_x", 1)), ("xp", (300,))],
-    "Defeat a Mutant Zombie, Mutant Skeleton, or Mutant Creeper.",
-    "Mutant Monsters spawn from Chemical X. Craft some, then defeat any Mutant.", ["ch4_knight_of_the_realm"])
-add("ch7_mutant_hunter", "Mutant Hunter", "mutantmonsters:chemical_x", "monster_hunts_apex_bosses",
-    [("kill", ("mutantmonsters:mutant_zombie", 1)), ("kill", ("mutantmonsters:mutant_skeleton", 1))],
-    [("item", ("mutantmonsters:chemical_x", 2)), ("xp", (350,))],
-    "Defeat a Mutant Zombie and a Mutant Skeleton.",
-    "Use Chemical X to spawn them. Mutants hit hard, so bring good armor.", ["ch7_mutant_outbreak"])
-add("ch7_mutant_creeper", "Mutant Creeper", "mutantmonsters:chemical_x", "monster_hunts_apex_bosses",
-    [("kill", ("mutantmonsters:mutant_creeper", 1))],
-    [("item", ("mutantmonsters:chemical_x", 2)), ("xp", (350,))],
-    "Defeat a Mutant Creeper.",
-    "Keep your distance. A Mutant Creeper explodes in a wide area.", ["ch7_mutant_outbreak"])
 add("ch7_the_illusioner", "The Illusioner", "endrem:lost_eye", "monster_hunts_apex_bosses",
     [("kill", ("illusioner:illusioner", 1))],
     [("xp", (600,))],
     "Find the hidden basement under a woodland mansion, start the boss fight, and defeat The Illusioner. He drops the Lost Eye.",
-    "Go to a woodland mansion. Find the room with sculk and right-click the note block under it to start the fight. The Illusioner has 2 phases and 15 attacks. The Lost Eye is yours when he dies.", ["ch7_mutant_outbreak"])
+    "Go to a woodland mansion. Find the room with sculk and right-click the note block under it to start the fight. The Illusioner has 2 phases and 15 attacks. The Lost Eye is yours when he dies.", ["ch4_knight_of_the_realm"])
 add("ch7_lost_eye_claimed", "The Lost Eye", "endrem:lost_eye", "monster_hunts_apex_bosses",
     [("have", ("endrem:lost_eye", 1))],
     [("item", ("minecraft:experience_bottle", 8)), ("xp", (400,))],
@@ -893,7 +878,7 @@ add("ch7_whispers_in_the_crypt", "Whispers in the Crypt", "graveyard:bone_dagger
     [("kill", ("graveyard:reaper", 1))],
     [("item", ("minecraft:iron_ingot", 16)), ("item", ("minecraft:gold_ingot", 8)), ("xp", (300,))],
     "Clear a Graveyard structure and defeat its undead guardian.",
-    "The Graveyard adds crypts, catacombs, and altars. Defeat the Reaper that guards them.", ["ch7_mutant_outbreak"])
+    "The Graveyard adds crypts, catacombs, and altars. Defeat the Reaper that guards them.", ["ch4_knight_of_the_realm"])
 add("ch7_graveyard_lich", "Crypt Lich", "graveyard:bone_dagger", "monster_hunts_apex_bosses",
     [("kill", ("graveyard:lich", 1))],
     [("item", ("graveyard:dark_iron_ingot", 4)), ("xp", (450,))],
@@ -933,7 +918,7 @@ add("ch7_the_night_lich", "The Night Lich", "minecraft:wither_skeleton_skull", "
     [("kill", ("bosses_of_mass_destruction:lich", 1))],
     [("item", ("bosses_of_mass_destruction:soul_star", 1)), ("xp", (500,))],
     "Track down the Lich Tower and defeat the Night Lich.",
-    "Bosses of Mass Destruction Reforged boss. Look for the Lich Tower in the overworld.", ["ch7_mutant_outbreak"])
+    "Bosses of Mass Destruction Reforged boss. Look for the Lich Tower in the overworld.", ["ch4_knight_of_the_realm"])
 add("ch7_nether_gauntlet", "The Nether Gauntlet", "minecraft:netherite_scrap", "monster_hunts_apex_bosses",
     [("kill", ("bosses_of_mass_destruction:gauntlet", 1))],
     [("item", ("minecraft:netherite_scrap", 2)), ("xp", (500,))],
@@ -958,7 +943,7 @@ add("ch7_trials_of_adventurez", "Trials of AdventureZ", "adventurez:gilded_nethe
     [("kill", ("adventurez:blackstone_golem", 1))],
     [("item", ("adventurez:gilded_netherite_fragment", 2)), ("xp", (300,))],
     "Hunt down a Blackstone Golem or another AdventureZ mini-boss.",
-    "Blackstone Golems roam the Nether. Gilded netherite gear needs level 35 in its skill.", ["ch7_mutant_outbreak"])
+    "Blackstone Golems roam the Nether. Gilded netherite gear needs level 35 in its skill.", ["ch4_knight_of_the_realm"])
 add("ch7_adventurez_soul_reaper", "Soul Reaper", "adventurez:source_stone", "monster_hunts_apex_bosses",
     [("kill", ("adventurez:soul_reaper", 1))],
     [("item", ("adventurez:source_stone", 2)), ("xp", (400,))],
@@ -978,12 +963,12 @@ add("ch7_friends_foes_hunt", "Friends & Foes Hunt", "friendsandfoes:totem_of_fre
     [("kill", ("friendsandfoes:iceologer", 1)), ("kill", ("friendsandfoes:wildfire", 1))],
     [("item", ("friendsandfoes:totem_of_freezing", 1)), ("xp", (400,))],
     "Defeat an Iceologer and a Wildfire from Friends&Foes.",
-    "Iceologers appear on mountains; Wildfires guard Nether fortresses.", ["ch7_mutant_outbreak"])
+    "Iceologers appear on mountains; Wildfires guard Nether fortresses.", ["ch4_knight_of_the_realm"])
 add("ch7_naturalist_hunt", "Naturalist Hunt", "minecraft:lead", "monster_hunts_apex_bosses",
     [("kill", ("naturalist:bear", 1)), ("kill", ("naturalist:lion", 1))],
     [("item", ("minecraft:cooked_beef", 8)), ("xp", (350,))],
     "Defeat a bear and a lion from Naturalist.",
-    "Bears live in forests and taiga. Lions live in savannas. Bring a shield.", ["ch7_mutant_outbreak"])
+    "Bears live in forests and taiga. Lions live in savannas. Bring a shield.", ["ch4_knight_of_the_realm"])
 add("ch7_boss_checklist", "Boss Checklist", "bosses_of_mass_destruction:soul_star", "monster_hunts_apex_bosses",
     [("check", ())],
     [("item", ("minecraft:experience_bottle", 8)), ("xp", (500,))],
@@ -1125,7 +1110,7 @@ add("ch9_void_conqueror", "Void Conqueror", "voidz:void_stone", "beyond_the_rift
 book = {
     "schema": 1,
     "id": BOOK_ID,
-    "revision": 5,
+    "revision": 6,
     "title": "AxolochiSMP Guild Journal",
     "journals": {"story": True, "quests": True},
     "chapters": [

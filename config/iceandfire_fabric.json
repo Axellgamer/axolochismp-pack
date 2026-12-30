@@ -1,0 +1,22 @@
+{
+  "hippogryphSpawnRate": 1,
+  "cockatriceSpawnRate": 1,
+  "amphithereSpawnRate": 1,
+  "trollSpawnRate": 1,
+  "lichSpawnRate": 1,
+  "spawnPixiesChance": 180,
+  "spawnWanderingCyclopsChance": 2700,
+  "spawnCyclopsCaveChance": 510,
+  "hippocampusSpawnChance": 120,
+  "deathWormSpawnRate": 90,
+  "deathWormSpawnCheckChance": 9,
+  "stymphalianBirdSpawnChance": 240,
+  "trollSpawnCheckChance": 6,
+  "seaSerpentSpawnChance": 750,
+  "lichSpawnChance": 90,
+  "generateDragonRoostChance": 1440,
+  "generateDragonDenChance": 780,
+  "generateDragonSkeletonChance": 900,
+  "skyDragonMinutes": 36,
+  "dragonWaveKills": 4
+}

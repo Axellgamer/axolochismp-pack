@@ -22,12 +22,13 @@ Format notes:
 - Result: when the player who lands the last hit defeats The Illusioner, the Lost Eye goes straight into that player's inventory. It is not a world item, and another player cannot pick it up.
 - The data mod loads after End Remastered (`fabric:resource_load_order` -> `after: ["endrem"]`) so the empty loot table wins.
 
-## Changed in 1.1.0, 1.2.0, 1.3.0 and 1.3.1
+## Changed in 1.1.0, 1.2.0, 1.3.0, 1.3.1 and 1.4.0
 
 - 1.1.0 removed quests for Create: Fly, Towns and Towers, Repurposed Structures, Alex's Caves Continued, and Better End. Those 4 quests stay out. It also added *The Illusioner* in chapter 7.
 - 1.2.0 brought back the storage, food, and RPG addons, so their 4 quests return: *Rustic Pantry* (`ch2_rustic_pantry`), *Keen Eye* (`ch5_keen_eye`), *Shadow Step* (`ch5_shadow_step`), and *Jeweler's Touch* (`ch5_jewelers_touch`). The Lost Eye and The Illusioner are unchanged.
 - 1.3.0 fixes the Waybound schema bug from 1.2.0: chapter `icon` and quest `icon` are no longer top-level fields. Icons moved to `appearance.icon`, every quest got a `position`, and `journals.story` is enabled. The book now has 205 quests across all 9 chapters, adds the early Traveler's Backpack quest, and drops the old better-nether chapter 9 quest. The Lost Eye, The Illusioner, and LevelZ gating are unchanged.
 - 1.3.1 fixes the remaining objective `count` schema error. `ObjectiveTypes.validate()` requires `data.count` for every objective; the 67 `waybound:checkmark` objectives in 1.3.0 had `data: {}`. All 446 objectives now have an integer `count`, and checkmark objectives have `count: 1`. The book revision is 5. Quest content is unchanged.
+- 1.4.0 removes Mutant Monsters from the pack. The 3 Mutant quests (`ch7_mutant_outbreak`, `ch7_mutant_hunter`, `ch7_mutant_creeper`) are gone. The 8 later chapter 7 quests that needed that quest now need `ch4_knight_of_the_realm` instead. Chapter 7 still has 23 quests. The book revision is 6. The 16-eye ledger, The Illusioner, and the Lost Eye drop are unchanged.
 
 ## How to use it
 
@@ -35,7 +36,7 @@ Format notes:
 - Existing worlds keep their own book. To load it there: enable editing in-game, open *Pack Creator > Import* and import `config/waybound/quests/pack.json`, or set it as the starter book.
 - To change quests, edit in-game in *Pack Creator* and publish to *This world and new worlds*, or edit the JSON and run `python3 tools/build_book.py` / `tools/pack_check.py`.
 
-Chapters: **9**. Quests: **205**.
+Chapters: **9**. Quests: **202**.
 
 ## First Steps & Homestead
 
@@ -229,12 +230,9 @@ Chapters: **9**. Quests: **205**.
 
 | Quest | Objectives | Rewards | Prerequisite |
 | --- | --- | --- | --- |
-| **Mutant Outbreak** (`ch7_mutant_outbreak`) | checkmark (press Mark Done) | `mutantmonsters:chemical_x` x1, 300 XP | `ch4_knight_of_the_realm` |
-| **Mutant Hunter** (`ch7_mutant_hunter`) | kill `mutantmonsters:mutant_zombie` x1; kill `mutantmonsters:mutant_skeleton` x1 | `mutantmonsters:chemical_x` x2, 350 XP | `ch7_mutant_outbreak` |
-| **Mutant Creeper** (`ch7_mutant_creeper`) | kill `mutantmonsters:mutant_creeper` x1 | `mutantmonsters:chemical_x` x2, 350 XP | `ch7_mutant_outbreak` |
-| **The Illusioner** (`ch7_the_illusioner`) | kill `illusioner:illusioner` x1 | 600 XP | `ch7_mutant_outbreak` |
+| **The Illusioner** (`ch7_the_illusioner`) | kill `illusioner:illusioner` x1 | 600 XP | `ch4_knight_of_the_realm` |
 | **The Lost Eye** (`ch7_lost_eye_claimed`) | have `endrem:lost_eye` x1 | `minecraft:experience_bottle` x8, 400 XP | `ch7_the_illusioner` |
-| **Whispers in the Crypt** (`ch7_whispers_in_the_crypt`) | kill `graveyard:reaper` x1 | `minecraft:iron_ingot` x16, `minecraft:gold_ingot` x8, 300 XP | `ch7_mutant_outbreak` |
+| **Whispers in the Crypt** (`ch7_whispers_in_the_crypt`) | kill `graveyard:reaper` x1 | `minecraft:iron_ingot` x16, `minecraft:gold_ingot` x8, 300 XP | `ch4_knight_of_the_realm` |
 | **Crypt Lich** (`ch7_graveyard_lich`) | kill `graveyard:lich` x1 | `graveyard:dark_iron_ingot` x4, 450 XP | `ch7_whispers_in_the_crypt` |
 | **Graveyard Gear** (`ch7_graveyard_gear`) | have `graveyard:dark_iron_ingot` x1; have `graveyard:corruption` x1; have `graveyard:bone_dagger` x1 | `minecraft:iron_ingot` x8, 250 XP | `ch7_whispers_in_the_crypt` |
 | **Dragon Slayer** (`ch7_dragon_slayer`) | checkmark (press Mark Done); kill `iceandfire_fabric:pixie` x1 | `minecraft:diamond` x4, 500 XP | `ch7_whispers_in_the_crypt` |
@@ -242,17 +240,17 @@ Chapters: **9**. Quests: **205**.
 | **Ice Dragon** (`ch7_ice_dragon`) | kill `iceandfire_fabric:ice_dragon` x1 | `iceandfire_fabric:ice_dragon_blood` x1, 600 XP | `ch7_dragon_slayer` |
 | **Lightning Dragon** (`ch7_lightning_dragon`) | kill `iceandfire_fabric:lightning_dragon` x1 | `iceandfire_fabric:lightning_dragon_blood` x1, 700 XP | `ch7_dragon_slayer` |
 | **Dragonbone Gear** (`ch7_dragonbone_gear`) | have `iceandfire_fabric:dragonbone` x1; have `iceandfire_fabric:dragonbone_sword` x1; have `iceandfire_fabric:dragonbone_pickaxe` x1 | `iceandfire_fabric:fire_dragon_blood` x1, 500 XP | `ch7_fire_dragon` |
-| **The Night Lich** (`ch7_the_night_lich`) | kill `bosses_of_mass_destruction:lich` x1 | `bosses_of_mass_destruction:soul_star` x1, 500 XP | `ch7_mutant_outbreak` |
+| **The Night Lich** (`ch7_the_night_lich`) | kill `bosses_of_mass_destruction:lich` x1 | `bosses_of_mass_destruction:soul_star` x1, 500 XP | `ch4_knight_of_the_realm` |
 | **The Nether Gauntlet** (`ch7_nether_gauntlet`) | kill `bosses_of_mass_destruction:gauntlet` x1 | `minecraft:netherite_scrap` x2, 500 XP | `ch7_the_night_lich` |
 | **The Void Blossom** (`ch7_void_blossom`) | kill `bosses_of_mass_destruction:void_blossom` x1 | `minecraft:experience_bottle` x8, 500 XP | `ch7_nether_gauntlet` |
 | **The Obsidilith** (`ch7_obsidilith`) | kill `bosses_of_mass_destruction:obsidilith` x1 | `bosses_of_mass_destruction:obsidian_heart` x1, 600 XP | `ch7_void_blossom` |
 | **Relics of Mass Destruction** (`ch7_bomd_relics`) | have `bosses_of_mass_destruction:soul_star` x1; have `bosses_of_mass_destruction:obsidian_heart` x1; have `bosses_of_mass_destruction:void_blossom` x1; have `bosses_of_mass_destruction:ancient_anima` x1 | `minecraft:experience_bottle` x8, 500 XP | `ch7_obsidilith` |
-| **Trials of AdventureZ** (`ch7_trials_of_adventurez`) | kill `adventurez:blackstone_golem` x1 | `adventurez:gilded_netherite_fragment` x2, 300 XP | `ch7_mutant_outbreak` |
+| **Trials of AdventureZ** (`ch7_trials_of_adventurez`) | kill `adventurez:blackstone_golem` x1 | `adventurez:gilded_netherite_fragment` x2, 300 XP | `ch4_knight_of_the_realm` |
 | **Soul Reaper** (`ch7_adventurez_soul_reaper`) | kill `adventurez:soul_reaper` x1 | `adventurez:source_stone` x2, 400 XP | `ch7_trials_of_adventurez` |
 | **Blaze Guardian** (`ch7_adventurez_blaze_guardian`) | kill `adventurez:blaze_guardian` x1 | `minecraft:blaze_rod` x8, 450 XP | `ch7_trials_of_adventurez` |
 | **VoidZ Preparation** (`ch7_voidz_prep`) | have `voidz:void_stone` x1; have `voidz:infested_void_stone` x1; have `voidz:void_portal` x1 | `minecraft:obsidian` x8, 400 XP | `ch7_obsidilith` |
-| **Friends & Foes Hunt** (`ch7_friends_foes_hunt`) | kill `friendsandfoes:iceologer` x1; kill `friendsandfoes:wildfire` x1 | `friendsandfoes:totem_of_freezing` x1, 400 XP | `ch7_mutant_outbreak` |
-| **Naturalist Hunt** (`ch7_naturalist_hunt`) | kill `naturalist:bear` x1; kill `naturalist:lion` x1 | `minecraft:cooked_beef` x8, 350 XP | `ch7_mutant_outbreak` |
+| **Friends & Foes Hunt** (`ch7_friends_foes_hunt`) | kill `friendsandfoes:iceologer` x1; kill `friendsandfoes:wildfire` x1 | `friendsandfoes:totem_of_freezing` x1, 400 XP | `ch4_knight_of_the_realm` |
+| **Naturalist Hunt** (`ch7_naturalist_hunt`) | kill `naturalist:bear` x1; kill `naturalist:lion` x1 | `minecraft:cooked_beef` x8, 350 XP | `ch4_knight_of_the_realm` |
 | **Boss Checklist** (`ch7_boss_checklist`) | checkmark (press Mark Done) | `minecraft:experience_bottle` x8, 500 XP | `ch7_the_night_lich` |
 | **Apex Gauntlet** (`ch7_apex_gauntlet`) | checkmark (press Mark Done) | `minecraft:enchanted_golden_apple` x2, 700 XP | `ch7_the_illusioner`, `ch7_obsidilith`, `ch7_lost_eye_claimed` |
 

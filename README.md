@@ -1,19 +1,34 @@
 # AxolochiSMP
 
-Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**. Version **1.3.1** fixes the remaining Waybound objective `count` error and keeps the 205-quest Guild Journal.
+Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**. Version **1.4.0** removes AmbientSounds and Mutant Monsters and lowers extra mob spawns with config only (no performance mods).
 
-- **113 mod files** downloaded by the pack: 107 from Modrinth and 6 from CurseForge.
+- **110 mod files** downloaded by the pack: 104 from Modrinth and 6 from CurseForge.
 - **1 data mod** made for this pack: `axolochismp-data-1.3.0.jar` (LevelZ gating + The Illusioner Lost Eye drop).
-- **Configs**: `config/levelz.json5`, `config/waybound/quests/pack.json`.
-- **Quest book**: 9 chapters, 205 quests, 16 End Remastered eye entries.
+- **Configs**: `config/levelz.json5`, `config/waybound/quests/pack.json`, plus spawn configs for Naturalist, The Graveyard, AdventureZ, Friends & Foes, and Ice and Fire.
+- **Quest book**: 9 chapters, 202 quests, 16 End Remastered eye entries.
 
 | Item | Value |
 | --- | --- |
 | Minecraft | 26.3 |
 | Fabric Loader | 0.20.1 (the newest stable for 26.3; Waybound 3.3 needs 0.20.1 or newer) |
 | Java | 25 |
-| Pack version | 1.3.1 |
+| Pack version | 1.4.0 |
 | Pack format | packwiz (`pack.toml`) and Modrinth `.mrpack` |
+
+## What changed in 1.4.0
+
+- **Removed for phone lag:** AmbientSounds (`AmbientSounds_FABRIC_v6.3.11_mc26.3.jar`), Mutant Monsters (`mutantmonsters-v26.3.4-mc26.3.x+fabric.jar`), and CreativeCore (`CreativeCore_FABRIC_v2.14.25_mc26.3.jar`), which only AmbientSounds needed. No other mod is removed. PuzzlesLib and ForgeConfigAPIPort stay because Easy Anvils and Traveler's Backpack need them.
+- **Waybound book:** the 3 Mutant quests (`ch7_mutant_outbreak`, `ch7_mutant_hunter`, `ch7_mutant_creeper`) are gone. The 8 later chapter 7 quests now need `ch4_knight_of_the_realm` instead. The book has **202 quests** in all 9 chapters, revision **6**. Chapter 7 still has 23 quests. The 16-eye ledger, The Illusioner, and the Lost Eye drop are unchanged. Every objective keeps a valid `data.count` (checkmark `count: 1`).
+- **LevelZ:** Mutant Monsters had no LevelZ gating entries, so the data mod and its item list stay unchanged.
+- **Spawn config (config only, no performance mods):**
+  - Naturalist `config/naturalist-server.properties`: `remove_all_bugs=true` (default `false`). Bugs and snails stop spawning; bears, lions, and other animals stay for the quests. Naturalist has no spawn rate or weight key.
+  - The Graveyard `config/graveyard.json5`: `general.structuresOnly=true` (default `false`). Graveyard mobs spawn only in Graveyard structures; the Reaper still spawns in crypts for the quest.
+  - AdventureZ `config/adventurez.toml`: `nightmare_spawn_weight`, `mini_blackstone_golem_spawn_weight`, `fungus_spawn_weight`, `orc_spawn_weight`, `ender_whale_spawn_weight`, `iguana_spawn_weight`, `deer_spawn_weight`, `skunk_spawn_weight`, and `crystal_beetle_spawn_weight` set to `1` (they were 5, 5, 8, 30, 5, 10, 6, 6, and 2). Blackstone Golem summoning is unchanged.
+  - Friends & Foes `config/friendsandfoes.json`: spawn weights set to `1` for barnacle (4), crab (14), glare (4), mauler desert/badlands/savanna (8/16/32), moobloom (4), penguin (4), and rascal (4). Crab, moobloom, and penguin group sizes set to 1-1 (were 2-4, 2-4, and 4-8). Iceologer, Wildfire, and Illusioner settings stay on.
+  - Ice and Fire `config/iceandfire_fabric.json`: biome spawn weights set to `1` for hippogryph (2), cockatrice (4), amphithere (50), troll (60), and dread lich (4). Rarer checks: `spawnPixiesChance` 60 to 180, `spawnWanderingCyclopsChance` 900 to 2700, `spawnCyclopsCaveChance` 170 to 510, `hippocampusSpawnChance` 40 to 120, `deathWormSpawnRate` 30 to 90, `deathWormSpawnCheckChance` 3 to 9, `stymphalianBirdSpawnChance` 80 to 240, `trollSpawnCheckChance` 2 to 6, `seaSerpentSpawnChance` 250 to 750, `lichSpawnChance` 30 to 90. Dragons stay possible but rarer: `generateDragonRoostChance` 480 to 1440, `generateDragonDenChance` 260 to 780, `generateDragonSkeletonChance` 300 to 900, `skyDragonMinutes` 12 to 36, `dragonWaveKills` 2 to 4. All spawn toggles stay on.
+  - Biomes O' Plenty: no mob spawn rate or natural spawn key exists in `biomesoplenty/gameplay.toml`; its config only has biome toggles and generation weights. It stays unchanged. For more spawn cuts, the next step is to cut whole spawn-heavy mods (Naturalist or The Graveyard) or lower vanilla mob caps with a mod.
+- **Simulation distance:** the pack does not ship a default `options.txt`, so no default simulation distance is set. Players on phones should lower it in video settings (4 to 6 chunks).
+- **Unchanged:** The Illusioner, the Lost Eye drop, LevelZ gating, and the rest of the mod set.
 
 ## What changed in 1.3.1
 
@@ -29,15 +44,15 @@ Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**. Version **
 - **Better Nether in chapter 9 dropped.** The old `ch9_depths_of_better_nether` quest is gone. Chapter 9 now covers VoidZ, Mythic Upgrades, Advanced Netherite, the End, the Ender Dragon, the Elytra, and netherite. Chapter 6 still has Better Nether biome quests.
 - **Unchanged:** the mod set from 1.2.0, LevelZ gating (1,183 items in 65 groups), The Illusioner, and the Lost Eye drop. No performance mods were added; the 5 big cuts stay out.
 
-| | 1.0.0 | 1.1.0 | 1.2.0 | 1.3.0 | Change 1.2.0 to 1.3.0 |
-| --- | --- | --- | --- | --- | --- |
-| Mod files | 119 | 104 | 113 | 113 | 0 |
-| Total download size | 655.5 MiB | 453.0 MiB | 459.4 MiB | 459.4 MiB | 0 |
-| Modrinth files | 114 | 98 | 107 | 107 | 0 |
-| CurseForge files | 5 | 6 | 6 | 6 | 0 |
-| Waybound quests | 68 | 62 | 65 | 205 | +140 |
-| LevelZ gated items | 1,192 | 1,033 | 1,183 | 1,183 | 0 |
-| LevelZ groups | 64 | 60 | 65 | 65 | 0 |
+| | 1.0.0 | 1.1.0 | 1.2.0 | 1.3.0 | 1.4.0 | Change 1.3.0 to 1.4.0 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mod files | 119 | 104 | 113 | 113 | 110 | -3 |
+| Total download size | 655.5 MiB | 453.0 MiB | 459.4 MiB | 459.4 MiB | 375.8 MiB | -83.6 MiB |
+| Modrinth files | 114 | 98 | 107 | 107 | 104 | -3 |
+| CurseForge files | 5 | 6 | 6 | 6 | 6 | 0 |
+| Waybound quests | 68 | 62 | 65 | 205 | 202 | -3 |
+| LevelZ gated items | 1,192 | 1,033 | 1,183 | 1,183 | 1,183 | 0 |
+| LevelZ groups | 64 | 60 | 65 | 65 | 65 | 0 |
 
 ### 1.2.0 addon restore (kept)
 
@@ -69,7 +84,7 @@ Not restored: **CodxLib** and **Cristel Lib**. Only the big cuts (Alex's Caves C
 | Repurposed Structures | `repurposed_structures-7.8.6+26.3-fabric.jar` | 8.5 MiB | Content cut for RAM (Dungeons and Taverns, ATi Structures, MVS stay) |
 | Towns and Towers | `t_and_t-fabric-neoforge-1.13.13.jar` | 3.0 MiB | Content cut for RAM |
 
-The full 1.1.0 cut list stays in `tools/mods.lock.json` under `removed_in_1_1`. The 1.2.0 and 1.3.0 cut list is under `removed_in_1_2`.
+The full 1.1.0 cut list stays in `tools/mods.lock.json` under `removed_in_1_1`. The 1.2.0 cut list is under `removed_in_1_2`. The 1.4.0 cut list (AmbientSounds, CreativeCore, Mutant Monsters) is under `removed_in_1_4`.
 
 ## The Illusioner and the Lost Eye (new in 1.1.0, unchanged in 1.2.0 and 1.3.0)
 
@@ -102,7 +117,7 @@ No performance mods are in this pack. The worldgen, biome, sound, and boss mods 
 
 ### Option A: Modrinth App or Prism (`.mrpack`)
 
-1. Download `axolochismp-1.3.1.mrpack` from the [Releases page](../../releases).
+1. Download `axolochismp-1.4.0.mrpack` from the [Releases page](../../releases).
 2. In the Modrinth App: **Create profile > Import from file** and pick the `.mrpack`.
    In Prism Launcher: **Add Instance > Import** and pick the `.mrpack`.
 3. Set the instance Java to **Java 25** and give it **4 GB** of RAM (6 GB is better).
@@ -184,19 +199,19 @@ The pack maps your bands onto the skill that matches the item:
 `config/waybound/quests/pack.json` is the ship-with-the-pack book for Waybound 3.3 (book schema 1, revision 5).
 
 - **Schema fixed in 1.3.0.** Chapter and quest icons are no longer top-level fields. They are `appearance.icon` -> `{"kind":"item","resource":"<item id>"}`. Every quest has `position` -> `{"x": int, "y": int}`. The book enables `journals.story` and `journals.quests`. Chapters have no icon, position, or other unknown fields. This was read from the classes inside the Waybound 3.3 Fabric jar, not guessed.
-- **205 quests in 9 chapters** (First Steps 30, Hearth & Harvest 34, Sky, Saddle & Motion 15, Steel & Combat 17, Runes, Relics & Spellcraft 22, Delving & World Discovery 26, Monster Hunts & Apex Bosses 26, The Sixteen Eyes Ledger 20, Beyond the Rift 15).
+- **202 quests in 9 chapters** (First Steps 30, Hearth & Harvest 34, Sky, Saddle & Motion 15, Steel & Combat 17, Runes, Relics & Spellcraft 22, Delving & World Discovery 26, Monster Hunts & Apex Bosses 23, The Sixteen Eyes Ledger 20, Beyond the Rift 15).
 - One ledger entry for each of the 16 End Remastered eyes, with its lore hint, source, or recipe. The Lost Eye entry points at the woodland mansion and The Illusioner.
 - **The Illusioner** in chapter 7 (kill `illusioner:illusioner`, reward 600 XP) and **The Lost Eye** claim quest (`ch7_lost_eye_claimed`) stay.
 - **Backpack Bound** (`ch1_backpack_bound`) is an early chapter 1 quest: craft and equip `travelersbackpack:standard`, then craft a Backpack Tank and Iron Tier Upgrade.
 - New early game quests cover wood, stone, iron, gold, and diamond tools and armor, first bed, first furnace, first diamond, first Nether trip, first enchant, first trade, Waystone, compasses, Carry On, VeinMiner, RightClickHarvest, Easy Anvils, Zoomify, and Falling Leaves.
 - New cooking and storage quests cover Farmer's Delight meals, Chef's Delight trading, More Delight, Ube's Delight, Rustic Delight, Storage Delight, Crate Delight, and 3D Placeable Food.
-- New mid and late quests cover Icy's Better Horses, Immersive Aircraft, Do a Barrel Roll, Punchy! and Punchy! Moves, Better Combat, MedievalWeapons, Epic Knights, Axes Are Weapons, Runes, Wizards, Paladins & Priests, Archers, Rogues & Warriors, Jewelry, Biomes O' Plenty biomes, ATi Structures, MVS, Dungeons and Taverns, Better Nether biomes, cave exploration, Mutant Monsters, The Graveyard, Ice and Fire dragons, Bosses of Mass Destruction, AdventureZ, VoidZ, Friends&Foes, Naturalist, Boss Checklist, VoidZ, Mythic Upgrades, Advanced Netherite, and the End.
+- New mid and late quests cover Icy's Better Horses, Immersive Aircraft, Do a Barrel Roll, Punchy! and Punchy! Moves, Better Combat, MedievalWeapons, Epic Knights, Axes Are Weapons, Runes, Wizards, Paladins & Priests, Archers, Rogues & Warriors, Jewelry, Biomes O' Plenty biomes, ATi Structures, MVS, Dungeons and Taverns, Better Nether biomes, cave exploration, The Graveyard, Ice and Fire dragons, Bosses of Mass Destruction, AdventureZ, VoidZ, Friends&Foes, Naturalist, Boss Checklist, VoidZ, Mythic Upgrades, Advanced Netherite, and the End.
 - Full list: [docs/WAYBOUND_BOOK.md](docs/WAYBOUND_BOOK.md).
 - New worlds load this book automatically. **Existing worlds keep their old book:** import `config/waybound/quests/pack.json` in **Pack Creator > Import**, or set it as the starter book. The old broken file does not update by itself.
 - Two blueprint quests are not in the book: Silent Gear (4.4, 4.5) and Paragliders (3.2). Those mods have no 26.3 Fabric build.
 - Blueprint text that named Terralith or Tectonic was changed to Biomes O' Plenty.
 
-### Quests changed in 1.1.0, 1.2.0, and 1.3.0
+### Quests changed in 1.1.0, 1.2.0, 1.3.0, and 1.4.0
 
 Quests that stay out because their mods stay cut:
 
@@ -225,7 +240,8 @@ Also:
 - *The Illusioner* quest and the Lost Eye ledger entry are unchanged in 1.2.0 and 1.3.0.
 - 1.3.0 fixes the Waybound schema (icons moved into `appearance.icon`, positions added, journals enabled), adds the backpack quest, drops the chapter 9 Better Nether quest, and expands the book to 205 quests.
 - 1.3.1 adds the required `count` to every objective (`count: 1` for checkmark) and bumps the book revision to 5. Quest content is unchanged.
-- Quest count: 68 in 1.0.0, 62 in 1.1.0, 65 in 1.2.0, 205 in 1.3.0 and 1.3.1.
+- 1.4.0 drops the 3 Mutant Monsters quests and points the 8 later chapter 7 prerequisites at `ch4_knight_of_the_realm`. The book revision is 6.
+- Quest count: 68 in 1.0.0, 62 in 1.1.0, 65 in 1.2.0, 205 in 1.3.0 and 1.3.1, 202 in 1.4.0.
 
 ## CurseForge picks (exact files)
 
@@ -264,16 +280,17 @@ Notes:
 python3 tools/pack_check.py --cache /tmp/mods --online
 ```
 
-Last run on 2026-12-29: **no failures**.
+Last run on 2026-12-30: **no failures**.
 
-- 113/113 mod files present, SHA-1, SHA-512, and size match, every jar is a Fabric mod.
-- All 113 download URLs answered.
+- 110/110 mod files present, SHA-1, SHA-512, and size match, every jar is a Fabric mod.
+- All 110 download URLs answered.
 - No missing required dependency.
 - No duplicate top-level mod id.
 - No 1.21 or NeoForge file. Three warnings: the universal MVS filename above, and nested `bundleapi` and `midnightlib` copies bundled by other jars while a top-level jar also ships them (Fabric Loader keeps one copy).
 - `.mrpack`, `index.toml`, and `pack.toml` hashes match.
-- Waybound book: 9 chapters, 205 quests, icons in `appearance.icon`, quest positions, zero unknown fields per the Waybound 3.3 validator, objective `data.count` present and valid (`count: 1` for checkmark), 16/16 eyes, Illusioner boss quest, backpack quest, the 4 restored addon quests, removed-mod quests absent, all ids resolve.
-- Addons and their libraries are in; the 5 big cuts stay out.
+- Waybound book: 9 chapters, 202 quests, icons in `appearance.icon`, quest positions, zero unknown fields per the Waybound 3.3 validator, objective `data.count` present and valid (`count: 1` for checkmark), 16/16 eyes, Illusioner boss quest, backpack quest, the 4 restored addon quests, removed-mod quests absent, no mutantmonsters content, all ids resolve.
+- Addons and their libraries are in; the 5 big cuts and the 3 mods cut in 1.4.0 stay out.
+- `.mrpack` carries all config overrides: LevelZ, Waybound, Naturalist, Graveyard, AdventureZ, Friends & Foes, and Ice and Fire.
 - LevelZ: 1,183 items, 65 groups, known skills only, real item ids, no item in two groups, Archers/Rogues/Jewelry gating in the 20 to 40 band, Lost Eye at Magic 20, Traveler's Backpack at Agility 5 (not blocked at start), skill cap raised to 100.
 - Lost Eye: End Remastered still injects `endrem:lost_eye` into `minecraft:chests/abandoned_mineshaft` at the exact table the data mod overrides with an empty table; the data jar has the empty loot table, the `illusioner:illusioner` kill advancement, the drop function, and loads after `endrem`.
 
@@ -297,11 +314,12 @@ python3 tools/pack_check.py --cache /tmp/mods --online
 ```
 pack.toml                     packwiz pack (MC 26.3, Fabric 0.20.1, Java 25)
 index.toml                    packwiz file index
-mods/*.pw.toml                113 mod files + the data mod
+mods/*.pw.toml                110 mod files + the data mod
 config/levelz.json5           LevelZ config
 config/waybound/quests/pack.json   Waybound Guild Journal
+config/naturalist-server.properties, config/graveyard.json5, config/adventurez.toml, config/friendsandfoes.json, config/iceandfire_fabric.json   spawn configs (1.4.0)
 data-mod/                     source and jars of axolochismp-data (1.3.0, plus 1.2.0, 1.1.0, and 1.0.0 for the old releases)
-dist/axolochismp-1.3.1.mrpack Modrinth pack file (release asset)
+dist/axolochismp-1.4.0.mrpack Modrinth pack file (release asset)
 docs/                         LevelZ gating table and full quest list
 tools/                        build and pack check scripts, mod lock, item index
 ```

@@ -1,0 +1,11 @@
+# AxolochiSMP 1.4.0: lower AdventureZ extra mob spawn weights.
+# These are biome spawn weights (default in parentheses). Blackstone Golem is summoned and stays as is.
+nightmare_spawn_weight = 1 # was 5
+mini_blackstone_golem_spawn_weight = 1 # was 5
+fungus_spawn_weight = 1 # was 8
+orc_spawn_weight = 1 # was 30
+ender_whale_spawn_weight = 1 # was 5
+iguana_spawn_weight = 1 # was 10
+deer_spawn_weight = 1 # was 6
+skunk_spawn_weight = 1 # was 6
+crystal_beetle_spawn_weight = 1 # was 2

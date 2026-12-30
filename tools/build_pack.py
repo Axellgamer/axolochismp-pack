@@ -9,7 +9,7 @@ Inputs:
 import json, os, hashlib, zipfile, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PACK_VERSION = "1.3.1"
+PACK_VERSION = "1.4.0"
 MC = "26.3"
 FABRIC = "0.20.1"
 JAVA = "25"
@@ -51,6 +51,13 @@ RESTORED_IN_1_2 = [
     "Bundle API", "Ranged Weapon API", "Trinkets Updated",
 ]
 REMOVED_IN_1_2 = [x for x in REMOVED_IN_1_1 if x["name"] not in RESTORED_IN_1_2]
+
+# Cut in 1.4.0 for phone lag: ambient sounds and Mutant Monsters.
+REMOVED_IN_1_4 = [
+    {"name": "AmbientSounds", "file": "AmbientSounds_FABRIC_v6.3.11_mc26.3.jar", "reason": "Ambient sound effects removed for phone performance."},
+    {"name": "CreativeCore", "file": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar", "reason": "Library: only AmbientSounds needed it."},
+    {"name": "Mutant Monsters", "file": "mutantmonsters-v26.3.4-mc26.3.x+fabric.jar", "reason": "Heavy Mutant mobs removed for phone lag and mob spawn load."},
+]
 
 mods = json.load(open("/tmp/all_mods.json"))["mods"]
 analysis = json.load(open("/tmp/analysis.json"))
@@ -107,6 +114,7 @@ lock = {
     "removed_in_1_1": REMOVED_IN_1_1,
     "restored_in_1_2": RESTORED_IN_1_2,
     "removed_in_1_2": REMOVED_IN_1_2,
+    "removed_in_1_4": REMOVED_IN_1_4,
     "mods": records,
 }
 os.makedirs(os.path.join(ROOT, "tools"), exist_ok=True)
@@ -277,11 +285,14 @@ mr_index = {
     "files": manifest_entries,
     "dependencies": {"minecraft": MC, "fabric-loader": FABRIC},
 }
-overrides = [
-    ("config/levelz.json5", os.path.join(ROOT, "config", "levelz.json5")),
-    ("config/waybound/quests/pack.json", os.path.join(ROOT, "config", "waybound", "quests", "pack.json")),
-    (f"mods/{DATA_MOD_FILE}", data_jar),
-]
+overrides = []
+for base, _, files in os.walk(os.path.join(ROOT, "config")):
+    for f in sorted(files):
+        full = os.path.join(base, f)
+        rel = os.path.relpath(full, ROOT).replace(os.sep, "/")
+        overrides.append((rel, full))
+overrides.sort()
+overrides.append((f"mods/{DATA_MOD_FILE}", data_jar))
 with zipfile.ZipFile(mrpack_path, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("modrinth.index.json", json.dumps(mr_index, indent=2))
     for arc, full in overrides:

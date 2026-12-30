@@ -1,0 +1,7 @@
+{
+  // AxolochiSMP 1.4.0: Graveyard mobs spawn only from Graveyard structures.
+  // The Reaper still spawns in crypts, so the Whispers in the Crypt quest works.
+  "general": {
+    "structuresOnly": true
+  }
+}

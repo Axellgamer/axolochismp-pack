@@ -258,9 +258,12 @@ else:
                 fail(f"mrpack url/size mismatch for {f}")
             if e["env"] != ({"client": "required", "server": "unsupported"} if m["side"] == "client" else {"client": "required", "server": "required"}):
                 fail(f"mrpack env mismatch for {f}")
-        for arc, repo_rel in [("overrides/config/levelz.json5", "config/levelz.json5"),
-                              ("overrides/config/waybound/quests/pack.json", "config/waybound/quests/pack.json"),
-                              (f"overrides/mods/{LOCK['data_mod']['file']}", LOCK["data_mod"]["path"])]:
+        repo_configs = []
+        for base, _, files in os.walk(os.path.join(ROOT, "config")):
+            for f in files:
+                full = os.path.join(base, f)
+                repo_configs.append(("overrides/" + os.path.relpath(full, ROOT).replace(os.sep, "/"), os.path.relpath(full, ROOT).replace(os.sep, "/")))
+        for arc, repo_rel in sorted(repo_configs) + [(f"overrides/mods/{LOCK['data_mod']['file']}", LOCK["data_mod"]["path"])]:
             if arc not in names:
                 fail(f"mrpack missing {arc}")
             elif z.read(arc) != open(os.path.join(ROOT, repo_rel), "rb").read():
@@ -269,7 +272,7 @@ else:
         if extra:
             fail(f"mrpack carries unexpected mod jars: {extra[:3]}")
     if not any("mrpack" in x for x in fails):
-        ok(f"mrpack: dist/axolochismp-{LOCK['version']}.mrpack ({len(mods)} remote files + 3 overrides) matches lock")
+        ok(f"mrpack: dist/axolochismp-{LOCK['version']}.mrpack ({len(mods)} remote files + {len(repo_configs) + 1} overrides) matches lock")
 
 # ------------------------------------------------------------------ 8: Waybound book
 book_path = os.path.join(ROOT, "config", "waybound", "quests", "pack.json")
@@ -457,7 +460,8 @@ if book:
     elif not any(o.get("type") == "waybound:kill" and o.get("data", {}).get("entity") == "illusioner:illusioner" for o in boss["objectives"]):
         fail("ch7_the_illusioner must have a kill objective for illusioner:illusioner")
     gone = {"ch3_skyward_engineering", "ch6_towers_and_towns", "ch6_into_the_abyss",
-            "ch9_horizons_of_better_end", "ch9_depths_of_better_nether"}
+            "ch9_horizons_of_better_end", "ch9_depths_of_better_nether",
+            "ch7_mutant_outbreak", "ch7_mutant_hunter", "ch7_mutant_creeper"}
     still = [q for q in qids if q.split(":", 1)[1] in gone]
     if still:
         fail(f"book still has quests for removed mods: {still}")
@@ -466,6 +470,8 @@ if book:
         fail("book is missing the early backpack quest for travelersbackpack:standard")
     elif backpack_q.get("chapter") != "axolochismp:first_steps":
         fail("backpack quest must be in chapter 1 (first_steps)")
+    if "mutantmonsters:" in json.dumps(book):
+        fail("book still references mutantmonsters content")
     if "axolochismp:ch2_delightful_pantry" in qids:
         fail("book still has the temporary ch2_delightful_pantry quest")
     restored = {"ch2_rustic_pantry": ["cratedelight:apple_crate", "storagedelight:acacia_drawer"],
@@ -504,8 +510,13 @@ for title in ("Ranged Weapon API", "Bundle API", "Trinkets Updated"):
 for title in ("CodxLib", "Cristel Lib"):
     if title in present_titles:
         warn(f"{title} is in the pack but only the big cuts need it")
+for title, fname in [("AmbientSounds", "AmbientSounds_FABRIC_v6.3.11_mc26.3.jar"),
+                     ("CreativeCore", "CreativeCore_FABRIC_v2.14.25_mc26.3.jar"),
+                     ("Mutant Monsters", "mutantmonsters-v26.3.4-mc26.3.x+fabric.jar")]:
+    if fname in present_files or title in present_titles:
+        fail(f"1.4.0 removed mod is still in the pack: {title} ({fname})")
 if not any(("addon" in x or "library" in x or "big cut" in x) for x in fails):
-    ok("addons and their libraries are back; the 5 big cuts stay out")
+    ok("addons and their libraries are back; the 5 big cuts and the 3 mods cut in 1.4.0 stay out")
 
 # ------------------------------------------------------------------ 9/10: LevelZ data + data mod jar
 src = os.path.join(ROOT, "data-mod", "src")

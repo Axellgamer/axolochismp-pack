@@ -1,12 +1,32 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/adventurez.toml"
+hash = "b47ed19c4eadf299d05631250760b23a3bf6de82e2bc5ddfc900e0f5111be208"
+
+[[files]]
+file = "config/friendsandfoes.json"
+hash = "79a9ce45c205bda77af4ab378cdcfce7946e7b2f0c71c20edfaaf8f58eb64933"
+
+[[files]]
+file = "config/graveyard.json5"
+hash = "a3b39f3b364f646ec0ec8c435c4b96abdf3c941cc5cdbed729812fdcfb2a3028"
+
+[[files]]
+file = "config/iceandfire_fabric.json"
+hash = "51a708c3713f6b53715b78ecdd85f337ec80ceaf4f608b5a6f34301a4081c840"
+
+[[files]]
 file = "config/levelz.json5"
 hash = "82d01e507a6df81daff97d697caaadaca44631766ef49e89b2ff32bcf24d378a"
 
 [[files]]
+file = "config/naturalist-server.properties"
+hash = "3b58a4e2fdf88625b5f4a74e7a7c5aafa8a63c267555487ccc70697f8c00f774"
+
+[[files]]
 file = "config/waybound/quests/pack.json"
-hash = "6f9366a3c7e4f6119fd79067cac3b3755a725a226322c8269a9175a4c2370b03"
+hash = "26b8efca5cca50dec7270e62a56ac189a76dd345b56ce95bd81f26279fa63ff8"
 
 [[files]]
 file = "mods/3d_placeable_food-3.0.2-fabric-26.2-26.3.jar.pw.toml"
@@ -21,11 +41,6 @@ metafile = true
 [[files]]
 file = "mods/AdvancementPlaques-26.3-fabric-1.7.3.jar.pw.toml"
 hash = "2f779d4a54dd4e680772eebdde318c7a6d665558748c4ed661baaa213269971e"
-metafile = true
-
-[[files]]
-file = "mods/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar.pw.toml"
-hash = "788df3fb1f95db45009d0822bf16ed48cfcb20ddbd38dbdf8fab7ef789243c0a"
 metafile = true
 
 [[files]]
@@ -46,11 +61,6 @@ metafile = true
 [[files]]
 file = "mods/Cinematic Interaction-Fabric-26.3-0.18.30.jar.pw.toml"
 hash = "2d6ac33c0f00cc46d8d2ebe96d3dc268a9fd0c9d44a7de18a65c30ec714901c7"
-metafile = true
-
-[[files]]
-file = "mods/CreativeCore_FABRIC_v2.14.25_mc26.3.jar.pw.toml"
-hash = "74e8f0e7bf47910fa053d660c7ef46999a34f0c65cbc92a011398dcfc0ad2be3"
 metafile = true
 
 [[files]]
@@ -406,11 +416,6 @@ metafile = true
 [[files]]
 file = "mods/moredelight-26.12.22-26.3-fabric.jar.pw.toml"
 hash = "3105b9432b995ada8f8dfeaaef07cc7e29d28c51c61777b86ecf14d153131928"
-metafile = true
-
-[[files]]
-file = "mods/mutantmonsters-v26.3.4-mc26.3.x+fabric.jar.pw.toml"
-hash = "cfa48bc763e34e6e36deec2a16f2ed89f8cd7327e9e5e15dc310063cc6326e16"
 metafile = true
 
 [[files]]

@@ -1,0 +1,17 @@
+{
+  "barnacleSpawnWeight": 1,
+  "crabSpawnWeight": 1,
+  "crabSpawnMinGroupSize": 1,
+  "crabSpawnMaxGroupSize": 1,
+  "glareSpawnWeight": 1,
+  "maulerDesertSpawnWeight": 1,
+  "maulerBadlandsSpawnWeight": 1,
+  "maulerSavannaSpawnWeight": 1,
+  "moobloomSpawnWeight": 1,
+  "moobloomSpawnMinGroupSize": 1,
+  "moobloomSpawnMaxGroupSize": 1,
+  "penguinSpawnWeight": 1,
+  "penguinSpawnMinGroupSize": 1,
+  "penguinSpawnMaxGroupSize": 1,
+  "rascalSpawnWeight": 1
+}
