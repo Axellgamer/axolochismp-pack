@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "axolochismp:guild_journal",
-  "revision": 4,
+  "revision": 5,
   "title": "AxolochiSMP Guild Journal",
   "journals": {
     "story": true,
@@ -150,7 +150,9 @@
           "id": "axolochismp:ch1_open_the_ledger_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1029,7 +1031,9 @@
           "id": "axolochismp:ch1_first_nether_trip_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1098,7 +1102,9 @@
           "id": "axolochismp:ch1_first_enchant_3",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1149,7 +1155,9 @@
           "id": "axolochismp:ch1_first_trade_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1200,7 +1208,9 @@
           "id": "axolochismp:ch1_waystone_network_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1332,7 +1342,9 @@
           "id": "axolochismp:ch1_backpack_bound_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1500,7 +1512,9 @@
           "id": "axolochismp:ch1_lift_and_carry_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1560,7 +1574,9 @@
           "id": "axolochismp:ch1_veinminer_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1620,7 +1636,9 @@
           "id": "axolochismp:ch1_rightclick_harvest_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1680,7 +1698,9 @@
           "id": "axolochismp:ch1_easy_anvils_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1731,7 +1751,9 @@
           "id": "axolochismp:ch1_zoomify_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1782,7 +1804,9 @@
           "id": "axolochismp:ch1_falling_leaves_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1842,7 +1866,9 @@
           "id": "axolochismp:ch1_grindstone_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -1947,7 +1973,9 @@
           "id": "axolochismp:ch1_first_guild_contract_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -2763,7 +2791,9 @@
           "id": "axolochismp:ch2_chefs_apprentice_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -3534,7 +3564,9 @@
           "id": "axolochismp:ch2_rustic_pantry_3",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -4449,7 +4481,9 @@
           "id": "axolochismp:ch2_supply_the_guild_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -4501,7 +4535,9 @@
           "id": "axolochismp:ch2_tavern_night_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -4552,7 +4588,9 @@
           "id": "axolochismp:ch3_saddle_up_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -4837,7 +4875,9 @@
           "id": "axolochismp:ch3_horse_bond_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -5230,7 +5270,9 @@
           "id": "axolochismp:ch3_ace_pilot_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -5281,7 +5323,9 @@
           "id": "axolochismp:ch3_do_a_barrel_roll_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -5404,7 +5448,9 @@
           "id": "axolochismp:ch3_waystone_hop_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -5455,7 +5501,9 @@
           "id": "axolochismp:ch3_sky_high_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -5515,7 +5563,9 @@
           "id": "axolochismp:ch4_feel_the_impact_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -5629,7 +5679,9 @@
           "id": "axolochismp:ch4_punchy_moves_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -6391,7 +6443,9 @@
           "id": "axolochismp:ch4_axes_are_weapons_3",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -6451,7 +6505,9 @@
           "id": "axolochismp:ch4_easy_maintenance_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -6511,7 +6567,9 @@
           "id": "axolochismp:ch4_grindstone_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -6571,7 +6629,9 @@
           "id": "axolochismp:ch4_smithing_table_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -6694,7 +6754,9 @@
           "id": "axolochismp:ch5_first_rune_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -7186,7 +7248,9 @@
           "id": "axolochismp:ch5_cast_ten_spells_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8074,7 +8138,9 @@
           "id": "axolochismp:ch5_enchant_gear_3",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8197,7 +8263,9 @@
           "id": "axolochismp:ch6_cartographers_tour_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8248,7 +8316,9 @@
           "id": "axolochismp:ch6_ten_biomes_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8299,7 +8369,9 @@
           "id": "axolochismp:ch6_twenty_biomes_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8593,7 +8665,9 @@
           "id": "axolochismp:ch6_ruins_of_the_past_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8653,7 +8727,9 @@
           "id": "axolochismp:ch6_ati_structures_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8704,7 +8780,9 @@
           "id": "axolochismp:ch6_mvs_voyage_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8755,7 +8833,9 @@
           "id": "axolochismp:ch6_tavern_crawler_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8806,7 +8886,9 @@
           "id": "axolochismp:ch6_dungeons_deep_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8866,7 +8948,9 @@
           "id": "axolochismp:ch6_explorers_compass_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8926,7 +9010,9 @@
           "id": "axolochismp:ch6_natures_compass_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -8977,7 +9063,9 @@
           "id": "axolochismp:ch6_nether_biomes_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9190,7 +9278,9 @@
           "id": "axolochismp:ch6_cave_dweller_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9241,7 +9331,9 @@
           "id": "axolochismp:ch6_lush_caves_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9292,7 +9384,9 @@
           "id": "axolochismp:ch6_ancient_city_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9343,7 +9437,9 @@
           "id": "axolochismp:ch6_woodland_mansion_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9394,7 +9490,9 @@
           "id": "axolochismp:ch6_village_visit_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9454,7 +9552,9 @@
           "id": "axolochismp:ch6_shipwreck_treasure_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9505,7 +9605,9 @@
           "id": "axolochismp:ch6_wild_encounters_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9565,7 +9667,9 @@
           "id": "axolochismp:ch6_naturalist_safari_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9698,7 +9802,9 @@
           "id": "axolochismp:ch6_wild_structure_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -9749,7 +9855,9 @@
           "id": "axolochismp:ch7_mutant_outbreak_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -10205,7 +10313,9 @@
           "id": "axolochismp:ch7_dragon_slayer_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         },
         {
           "id": "axolochismp:ch7_dragon_slayer_2",
@@ -11156,7 +11266,9 @@
           "id": "axolochismp:ch7_boss_checklist_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -11209,7 +11321,9 @@
           "id": "axolochismp:ch7_apex_gauntlet_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -11254,7 +11368,9 @@
           "id": "axolochismp:ch8_first_glimmers_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -11314,7 +11430,9 @@
           "id": "axolochismp:ch8_halfway_to_the_void_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -11365,7 +11483,9 @@
           "id": "axolochismp:ch8_portal_calls_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -11425,7 +11545,9 @@
           "id": "axolochismp:ch8_eye_ledger_complete_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -12217,7 +12339,9 @@
           "id": "axolochismp:ch9_mythic_ascension_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -12358,7 +12482,9 @@
           "id": "axolochismp:ch9_mythic_tools_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -12409,7 +12535,9 @@
           "id": "axolochismp:ch9_beyond_netherite_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -12685,7 +12813,9 @@
           "id": "axolochismp:ch9_find_the_stronghold_1",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -12745,7 +12875,9 @@
           "id": "axolochismp:ch9_enter_the_end_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [
@@ -12859,7 +12991,9 @@
           "id": "axolochismp:ch9_elytra_2",
           "type": "waybound:checkmark",
           "version": 1,
-          "data": {}
+          "data": {
+            "count": 1
+          }
         }
       ],
       "rewards": [

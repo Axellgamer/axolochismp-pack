@@ -6,7 +6,7 @@ hash = "82d01e507a6df81daff97d697caaadaca44631766ef49e89b2ff32bcf24d378a"
 
 [[files]]
 file = "config/waybound/quests/pack.json"
-hash = "c987575be424556fd0aa44dbbf0abc29124dc2913f87940ced8af21fcdd09bfc"
+hash = "6f9366a3c7e4f6119fd79067cac3b3755a725a226322c8269a9175a4c2370b03"
 
 [[files]]
 file = "mods/3d_placeable_food-3.0.2-fabric-26.2-26.3.jar.pw.toml"

@@ -22,11 +22,12 @@ Format notes:
 - Result: when the player who lands the last hit defeats The Illusioner, the Lost Eye goes straight into that player's inventory. It is not a world item, and another player cannot pick it up.
 - The data mod loads after End Remastered (`fabric:resource_load_order` -> `after: ["endrem"]`) so the empty loot table wins.
 
-## Changed in 1.1.0, 1.2.0 and 1.3.0
+## Changed in 1.1.0, 1.2.0, 1.3.0 and 1.3.1
 
 - 1.1.0 removed quests for Create: Fly, Towns and Towers, Repurposed Structures, Alex's Caves Continued, and Better End. Those 4 quests stay out. It also added *The Illusioner* in chapter 7.
 - 1.2.0 brought back the storage, food, and RPG addons, so their 4 quests return: *Rustic Pantry* (`ch2_rustic_pantry`), *Keen Eye* (`ch5_keen_eye`), *Shadow Step* (`ch5_shadow_step`), and *Jeweler's Touch* (`ch5_jewelers_touch`). The Lost Eye and The Illusioner are unchanged.
 - 1.3.0 fixes the Waybound schema bug from 1.2.0: chapter `icon` and quest `icon` are no longer top-level fields. Icons moved to `appearance.icon`, every quest got a `position`, and `journals.story` is enabled. The book now has 205 quests across all 9 chapters, adds the early Traveler's Backpack quest, and drops the old better-nether chapter 9 quest. The Lost Eye, The Illusioner, and LevelZ gating are unchanged.
+- 1.3.1 fixes the remaining objective `count` schema error. `ObjectiveTypes.validate()` requires `data.count` for every objective; the 67 `waybound:checkmark` objectives in 1.3.0 had `data: {}`. All 446 objectives now have an integer `count`, and checkmark objectives have `count: 1`. The book revision is 5. Quest content is unchanged.
 
 ## How to use it
 

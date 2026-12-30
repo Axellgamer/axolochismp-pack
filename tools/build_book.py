@@ -44,7 +44,9 @@ def craft(item, count=1):
 def kill(entity, count=1):
     return {"type": "waybound:kill", "version": 1, "data": {"entity": entity, "count": count}}
 def check():
-    return {"type": "waybound:checkmark", "version": 1, "data": {}}
+    # ObjectiveTypes.validate always requires data.count (1..2147483647), and
+    # checkmark is an event objective whose count must be exactly 1.
+    return {"type": "waybound:checkmark", "version": 1, "data": {"count": 1}}
 def item_reward(item, count=1):
     return {"type": "waybound:item", "version": 1, "data": {"item": item, "count": count}}
 def xp(points):
@@ -1123,7 +1125,7 @@ add("ch9_void_conqueror", "Void Conqueror", "voidz:void_stone", "beyond_the_rift
 book = {
     "schema": 1,
     "id": BOOK_ID,
-    "revision": 4,
+    "revision": 5,
     "title": "AxolochiSMP Guild Journal",
     "journals": {"story": True, "quests": True},
     "chapters": [
@@ -1153,6 +1155,10 @@ for q in Q:
     for o in q["objectives"]:
         for k in o["data"]:
             assert k in ("item", "count", "entity"), (q["id"], k)
+        c = o["data"].get("count")
+        assert type(c) is int and 1 <= c <= 2147483647, (q["id"], c)
+        if o["type"] == "waybound:checkmark":
+            assert set(o["data"]) == {"count"} and c == 1, (q["id"], o["data"])
 
 out = os.path.join(ROOT, "config", "waybound", "quests", "pack.json")
 os.makedirs(os.path.dirname(out), exist_ok=True)

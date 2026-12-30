@@ -9,7 +9,7 @@ Inputs:
 import json, os, hashlib, zipfile, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PACK_VERSION = "1.3.0"
+PACK_VERSION = "1.3.1"
 MC = "26.3"
 FABRIC = "0.20.1"
 JAVA = "25"

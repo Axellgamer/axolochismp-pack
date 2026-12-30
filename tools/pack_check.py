@@ -103,6 +103,11 @@ OBJ_FIELDS = {"id", "type", "version", "data", "stage", "bonus_rewards", "entity
 REWARD_FIELDS = {"id", "type", "version", "data", "exclude_from_claim_all", "auto_claim",
                  "team_reward", "claim_group", "label", "appearance"}
 
+MAX_COUNT = 2147483647
+# ObjectiveTypes.validate() always calls integer(data, "count", 1, maxCount, errors).
+# Event objectives (checkmark, item_use, dimension_transition, ...) must also use count 1.
+OBJECTIVE_COUNT_ONE = {"waybound:checkmark"}
+
 HEX = re.compile(r"^[0-9a-f]+$")
 
 # ------------------------------------------------------------------ 1,3,4,5: lock sanity
@@ -355,33 +360,54 @@ if book:
                     fail(f"quest {q['id']} has unknown prerequisite {p}")
         if not q.get("objectives"):
             fail(f"quest {q['id']} has no objectives")
+        obj_ids = [o.get("id") for o in q.get("objectives", [])]
+        if len(obj_ids) != len(set(obj_ids)):
+            fail(f"quest {q['id']} has duplicate objective ids")
         for o in q.get("objectives", []):
             for k in o:
                 if k not in OBJ_FIELDS:
                     fail(f"quest {q['id']} objective has unknown Waybound field {k}")
             t = o.get("type")
-            d = o.get("data", {})
+            d = o.get("data")
+            if not isinstance(d, dict):
+                fail(f"quest {q['id']} objective {o.get('id')} data must be an object")
+                d = {}
+            # The real validator defaults nothing: data.count must be present and a real integer.
+            c = d.get("count")
+            if type(c) is not int or not (1 <= c <= MAX_COUNT):
+                fail(f"quest {q['id']} objective {o.get('id')} data.count must be an integer from 1 to {MAX_COUNT} (found {c!r})")
+            elif t in OBJECTIVE_COUNT_ONE and c != 1:
+                fail(f"quest {q['id']} objective {o.get('id')} count must be 1 for {t}")
             if t == "waybound:have" or t == "waybound:craft":
                 if not item_exists(d.get("item", "")):
                     fail(f"quest {q['id']} objective uses unknown item {d.get('item')}")
-                if not isinstance(d.get("count", 1), int) or d.get("count", 1) < 1:
-                    fail(f"quest {q['id']} objective bad count")
+                if type(c) is int and c > 1000000:
+                    fail(f"quest {q['id']} objective {o.get('id')} item count must be at most 1000000")
+                allowed = {"item", "count"}
             elif t == "waybound:kill":
                 if not entity_exists(d.get("entity", "")):
                     fail(f"quest {q['id']} objective uses unknown entity {d.get('entity')}")
+                allowed = {"entity", "count"}
             elif t == "waybound:checkmark":
-                pass
+                allowed = {"count"}
             else:
                 fail(f"quest {q['id']} uses unsupported objective type {t}")
+                allowed = {"item", "count", "entity"}
             for key in d:
-                if key not in ("item", "count", "entity"):
-                    fail(f"quest {q['id']} objective has unexpected data key {key}")
+                if key not in allowed:
+                    fail(f"quest {q['id']} objective {o.get('id')} has unexpected data key {key} for {t}")
+        rew_ids = [r.get("id") for r in q.get("rewards", [])]
+        if len(rew_ids) != len(set(rew_ids)):
+            fail(f"quest {q['id']} has duplicate reward ids")
         for r in q.get("rewards", []):
             for k in r:
                 if k not in REWARD_FIELDS:
                     fail(f"quest {q['id']} reward has unknown Waybound field {k}")
             t = r.get("type")
-            d = r.get("data", {})
+            d = r.get("data")
+            if not isinstance(d, dict):
+                fail(f"quest {q['id']} reward {r.get('id')} data must be an object")
+                d = {}
             if t == "waybound:item":
                 if not item_exists(d.get("item", "")):
                     fail(f"quest {q['id']} reward uses unknown item {d.get('item')}")
@@ -395,6 +421,24 @@ if book:
                     fail(f"quest {q['id']} reward has unexpected data key {key}")
         if q["chapter"] == "axolochismp:sixteen_eyes_ledger" and q["id"].startswith("axolochismp:eye_"):
             eye_quests.append(q)
+    # PackValidator.validateLinks(): prerequisites must exist, no self link, no cycles.
+    prereq_map = {q["id"]: list(q.get("prerequisites", {}).get("quests", [])) for q in book.get("quests", [])}
+    visiting, done = set(), set()
+    def has_prereq_cycle(n):
+        if n in done:
+            return False
+        if n in visiting:
+            return True
+        visiting.add(n)
+        for p in prereq_map.get(n, []):
+            if has_prereq_cycle(p):
+                return True
+        visiting.remove(n)
+        done.add(n)
+        return False
+    cyclic = sorted(n for n in prereq_map if has_prereq_cycle(n))
+    if cyclic:
+        fail(f"book prerequisites have a cycle: {cyclic[:5]}")
     empty_ch = [c for c in cids if per_chapter[c] == 0]
     if empty_ch:
         fail(f"chapters with no quests: {sorted(empty_ch)}")
@@ -438,7 +482,7 @@ if book:
             if it not in obj_items:
                 fail(f"restored quest {local} must have an objective for {it}")
     if len(fails) == book_fails_before:
-        ok(f"Waybound book: 9 chapters, {len(qids)} quests, icons in appearance.icon, quest positions, zero unknown fields per Waybound 3.3 validator, 16/16 eye ledger entries, Illusioner boss quest, backpack quest, restored addon quests, all item ids and prerequisites resolve")
+        ok(f"Waybound book: 9 chapters, {len(qids)} quests, icons in appearance.icon, quest positions, zero unknown fields per Waybound 3.3 validator, objective data.count present and valid (checkmark count 1), 16/16 eye ledger entries, Illusioner boss quest, backpack quest, restored addon quests, all item ids and prerequisites resolve")
 
 # ------------------------------------------------------------------ 8b: big cuts stay out, addons are back
 present_files = {m.get("file") or m["name"] for m in mods}

@@ -1,6 +1,6 @@
 # AxolochiSMP
 
-Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**. Version **1.3.0** fixes the Waybound book schema and grows the Guild Journal to 205 quests.
+Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**. Version **1.3.1** fixes the remaining Waybound objective `count` error and keeps the 205-quest Guild Journal.
 
 - **113 mod files** downloaded by the pack: 107 from Modrinth and 6 from CurseForge.
 - **1 data mod** made for this pack: `axolochismp-data-1.3.0.jar` (LevelZ gating + The Illusioner Lost Eye drop).
@@ -12,8 +12,14 @@ Modpack for Axell's SMP. Minecraft **26.3**, **Fabric**, Java **25**. Version **
 | Minecraft | 26.3 |
 | Fabric Loader | 0.20.1 (the newest stable for 26.3; Waybound 3.3 needs 0.20.1 or newer) |
 | Java | 25 |
-| Pack version | 1.3.0 |
+| Pack version | 1.3.1 |
 | Pack format | packwiz (`pack.toml`) and Modrinth `.mrpack` |
+
+## What changed in 1.3.1
+
+- **Objective count fixed.** Waybound 3.3 `ObjectiveTypes.validate()` requires an integer `data.count` (1 to 2147483647) on every objective. In 1.3.0 the 67 `waybound:checkmark` objectives had `"data": {}`, so the journal showed `$.quests[0].objectives[0].data count must be an integer from 1 to 2147483647`. All 446 objectives now have a valid `count`, and the 67 checkmark objectives have `count: 1`. The book revision is 5.
+- **Pack check tightened.** `tools/pack_check.py` no longer defaults a missing count to 1. It now requires a real integer `count` in 1..2147483647 on every objective, requires `count == 1` for checkmark, and checks objective data keys, duplicate objective/reward ids, and prerequisite cycles.
+- **Unchanged:** the 205 quests, mod set, LevelZ gating, The Illusioner, and the Lost Eye drop.
 
 ## What changed in 1.3.0
 
@@ -96,7 +102,7 @@ No performance mods are in this pack. The worldgen, biome, sound, and boss mods 
 
 ### Option A: Modrinth App or Prism (`.mrpack`)
 
-1. Download `axolochismp-1.3.0.mrpack` from the [Releases page](../../releases).
+1. Download `axolochismp-1.3.1.mrpack` from the [Releases page](../../releases).
 2. In the Modrinth App: **Create profile > Import from file** and pick the `.mrpack`.
    In Prism Launcher: **Add Instance > Import** and pick the `.mrpack`.
 3. Set the instance Java to **Java 25** and give it **4 GB** of RAM (6 GB is better).
@@ -175,7 +181,7 @@ The pack maps your bands onto the skill that matches the item:
 
 ## Waybound Guild Journal
 
-`config/waybound/quests/pack.json` is the ship-with-the-pack book for Waybound 3.3 (book schema 1, revision 4).
+`config/waybound/quests/pack.json` is the ship-with-the-pack book for Waybound 3.3 (book schema 1, revision 5).
 
 - **Schema fixed in 1.3.0.** Chapter and quest icons are no longer top-level fields. They are `appearance.icon` -> `{"kind":"item","resource":"<item id>"}`. Every quest has `position` -> `{"x": int, "y": int}`. The book enables `journals.story` and `journals.quests`. Chapters have no icon, position, or other unknown fields. This was read from the classes inside the Waybound 3.3 Fabric jar, not guessed.
 - **205 quests in 9 chapters** (First Steps 30, Hearth & Harvest 34, Sky, Saddle & Motion 15, Steel & Combat 17, Runes, Relics & Spellcraft 22, Delving & World Discovery 26, Monster Hunts & Apex Bosses 26, The Sixteen Eyes Ledger 20, Beyond the Rift 15).
@@ -218,7 +224,8 @@ Also:
 - Chapter 5 intro names Archers, Rogues & Warriors, and magical jewelry again.
 - *The Illusioner* quest and the Lost Eye ledger entry are unchanged in 1.2.0 and 1.3.0.
 - 1.3.0 fixes the Waybound schema (icons moved into `appearance.icon`, positions added, journals enabled), adds the backpack quest, drops the chapter 9 Better Nether quest, and expands the book to 205 quests.
-- Quest count: 68 in 1.0.0, 62 in 1.1.0, 65 in 1.2.0, 205 in 1.3.0.
+- 1.3.1 adds the required `count` to every objective (`count: 1` for checkmark) and bumps the book revision to 5. Quest content is unchanged.
+- Quest count: 68 in 1.0.0, 62 in 1.1.0, 65 in 1.2.0, 205 in 1.3.0 and 1.3.1.
 
 ## CurseForge picks (exact files)
 
@@ -265,7 +272,7 @@ Last run on 2026-12-29: **no failures**.
 - No duplicate top-level mod id.
 - No 1.21 or NeoForge file. Three warnings: the universal MVS filename above, and nested `bundleapi` and `midnightlib` copies bundled by other jars while a top-level jar also ships them (Fabric Loader keeps one copy).
 - `.mrpack`, `index.toml`, and `pack.toml` hashes match.
-- Waybound book: 9 chapters, 205 quests, icons in `appearance.icon`, quest positions, zero unknown fields per the Waybound 3.3 validator, 16/16 eyes, Illusioner boss quest, backpack quest, the 4 restored addon quests, removed-mod quests absent, all ids resolve.
+- Waybound book: 9 chapters, 205 quests, icons in `appearance.icon`, quest positions, zero unknown fields per the Waybound 3.3 validator, objective `data.count` present and valid (`count: 1` for checkmark), 16/16 eyes, Illusioner boss quest, backpack quest, the 4 restored addon quests, removed-mod quests absent, all ids resolve.
 - Addons and their libraries are in; the 5 big cuts stay out.
 - LevelZ: 1,183 items, 65 groups, known skills only, real item ids, no item in two groups, Archers/Rogues/Jewelry gating in the 20 to 40 band, Lost Eye at Magic 20, Traveler's Backpack at Agility 5 (not blocked at start), skill cap raised to 100.
 - Lost Eye: End Remastered still injects `endrem:lost_eye` into `minecraft:chests/abandoned_mineshaft` at the exact table the data mod overrides with an empty table; the data jar has the empty loot table, the `illusioner:illusioner` kill advancement, the drop function, and loads after `endrem`.
@@ -294,7 +301,7 @@ mods/*.pw.toml                113 mod files + the data mod
 config/levelz.json5           LevelZ config
 config/waybound/quests/pack.json   Waybound Guild Journal
 data-mod/                     source and jars of axolochismp-data (1.3.0, plus 1.2.0, 1.1.0, and 1.0.0 for the old releases)
-dist/axolochismp-1.3.0.mrpack Modrinth pack file (release asset)
+dist/axolochismp-1.3.1.mrpack Modrinth pack file (release asset)
 docs/                         LevelZ gating table and full quest list
 tools/                        build and pack check scripts, mod lock, item index
 ```
